@@ -1,0 +1,85 @@
+# Veil
+
+**English** · [Українська](README.uk.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.22.0](NOTES.md)
+
+A reviewer needs one fuel calculation. The repository also contains dispatch addresses, customer contacts and internal names. Use Veil to pick a commit, share only the code you choose and review proposed edits with the real names restored.
+
+Veil works on its own. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) adds session monitoring, snapshots and rollback.
+
+![Selecting one file, masking it, reviewing the multiplier and preparing a handoff](media/veil-flow-en.gif)
+
+*Moonpost is a fictional delivery service. These are real Veil screens. The example uses local file edits and a simulated Guard receiver. You can repeat it without sending code to any model.*
+
+**No automated check guarantees 100% privacy.** Inspect every outgoing file and the task yourself. A local agent with access to the original folder may still read it.
+
+## Start with a privacy check
+
+Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later. Drag **Veil** into Applications and open it. The [home screen](media/veil-home-en.png) offers a separate **Privacy Check** before you create a copy.
+
+- Choose a folder to include current files, hidden items and local edits. Choose a local Git branch to inspect its committed files. The branch option leaves uncommitted edits out.
+- Add private terms such as the product name. Open a finding to review it locally. Inspect skipped files and limits even if the scan found nothing.
+- Export selected sections or the summary as a PDF or TXT report. Read the report before sharing it. A completed check does not certify the project as safe.
+
+![Four files flagged after adding Moonpost to the local search](media/veil-audit-en.png)
+
+## Try one reversible edit
+
+[Download the seven sample files](examples/moonpost.zip) and follow [the local Git setup](examples/README.md). Use a fresh directory outside existing repositories.
+
+1. Scan `flight/reserve` with `Moonpost` as a custom term. Four of seven files should be flagged. You only need `Reserve.swift` to change the landing reserve.
+2. Open that branch for masking. [Select this file alone](media/veil-scope-en.png), choose **Per Agent → Antigravity** and enable **Ultra**. No agent is launched by this choice.
+3. [Compare both versions](media/veil-compare-en.png) in Veil. The names `landingReserve`, `usableFuel` and `safetyMargin` should be absent from the [masked copy](media/veil-ultra-en.png). The multiplier should still be visible.
+4. Export to a new folder outside the repository. In the exported Swift file, change only `0.05` to `0.08` with a text editor.
+5. Choose **Check edits**. Read the diff with original names, select `Reserve.swift` and choose **Save Separately…**. Compare the saved proposal with the original. The repository should still say `0.05`.
+
+![Reviewing the proposed change with the function names restored](media/veil-review-en.png)
+
+## Compare three proposals
+
+Use **Per Session** for a fresh set of aliases each time. Choose **Per Agent** to give each recipient a separate copy and dictionary. Keep each proposal with its own dictionary. Save encrypted copies of the dictionaries before closing a session or transferring work.
+
+![Separate copies for Codex, Claude Code and Antigravity](media/veil-agents-en.png)
+
+The sample assigns 7% to Codex, 9% to Claude Code and 8% to Antigravity. These are test inputs. Compare the proposals against the same starting commit. Pick the 8% change and run the project’s tests before committing.
+
+### Does Ultra use fewer tokens?
+
+Open [the token comparison](media/veil-tokens-en.png). Compare Ultra with standard masking **and** the original. Shorter aliases can reduce the cost of masking, yet a small file can still take more tokens than its original. Counts vary by tokenizer and aliases. They do not measure provider charges or answer quality.
+
+## Protect the session with Guard
+
+1. Open compatible versions of both apps under the same macOS user. Prepare the masked copy outside the source repository.
+2. Choose **Protect this session with Guard**. Wait for confirmation and match the session ID in Agent Pulse. Check the actual snapshot status before relying on recovery.
+3. For a [handoff](media/veil-guard-en.png), save other active dictionaries first. Choose **Transfer to Guard**. The receiving app reuses the copy and the aliases. Review your selection again. Permission to write does not transfer.
+4. Review the proposed changes in Guard. Check the paths and backup before approving a write, or save separately. If space is low or the original has changed, stop and reassess.
+
+## Terminal and MCP
+
+From the extracted Moonpost folder, after creating the demo branch, run these local checks.
+
+```sh
+veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+"$veil" connected
+"$veil" mcp-config
+```
+
+The CLI example uses the built-in rules and flags three files. The fourth match in the screenshot comes from adding the name `Moonpost`.
+
+Use `"$veil" --help` for scope selection, encrypted packages, reviewing proposals, reporting and recovery. The CLI keeps separate session records from the app. A basic MCP configuration does not grant access to arbitrary folders.
+
+For a protected task, connect the client through Guard’s **Health Check → Set up MCP**, restart the client and check `guard_preflight` and `veil_connected`. Workflow mode supports a local approval window. For Antigravity, Claude Code, Gemini CLI or Kiro, `veil run` creates a one-time handoff. Check the code, recipient, masked task and files before approving. An unanswered prompt expires after 120 seconds. Cancel an unexpected request.
+
+## Continue after a break
+
+Use **Health Check** to check Git, local policies, the tokenizer and recovery before a long task. In **Tools → Masking policy → Advanced privacy**, choose how names are assigned. A new preparation generates fresh aliases. Reopen an existing session to keep its dictionary.
+
+In **Tools → Manage data…**, export the vault and keep the key separately. Verify the archive before clearing data. If a session was interrupted, reopen its receipt and check the commit and workspace before importing edits.
+
+## Limits and recovery
+
+- This workflow targets selected Swift and TypeScript files from one commit. Git history, unrelated files and media stay out of the masked copy. Never send the dictionary, original comparison, local paths or unreviewed instructions with the copy.
+- Names can change while structure, numbers, dependencies and behavior remain identifiable. Masked code may not compile. Review restored code and test it locally.
+- A masked folder cannot isolate a process from the rest of the Mac. Use a separate guest with access only to the reviewed copy when isolation matters.
+- A lost dictionary can make it impossible to recover the original names.
