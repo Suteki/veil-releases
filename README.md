@@ -2,7 +2,9 @@
 
 **English** · [Українська](README.uk.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.22.0](NOTES.md)
 
-A reviewer needs one fuel calculation. The repository also contains dispatch addresses, customer contacts and internal names. Use Veil to pick a commit, share only the code you choose and review proposed edits with the real names restored.
+**Veil** is a macOS app that helps you mask internal names and share only the code an AI agent needs.
+
+Select Swift or TypeScript files from a single Git commit. Veil creates a separate copy on your Mac and replaces file, function and variable names with aliases. When the agent returns its edits, Veil restores the original names for review. You decide what goes into the repository.
 
 Veil works on its own. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) adds session monitoring, snapshots and rollback.
 
@@ -24,10 +26,12 @@ Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later
 
 ## Try one reversible edit
 
+The task is to raise the fuel reserve for a Moonpost flight from 5% to 8%. The agent only needs `Reserve.swift`. Contact details and dispatch addresses can stay out of the copy.
+
 [Download the seven sample files](examples/moonpost.zip) and follow [the local Git setup](examples/README.md). Use a fresh directory outside existing repositories.
 
-1. Scan `flight/reserve` with `Moonpost` as a custom term. Four of seven files should be flagged. You only need `Reserve.swift` to change the landing reserve.
-2. Open that branch for masking. [Select this file alone](media/veil-scope-en.png), choose **Per Agent → Antigravity** and enable **Ultra**. No agent is launched by this choice.
+1. Scan `flight/reserve` with `Moonpost` as a custom term. Four of seven files should be flagged.
+2. Open that branch for masking. [Select only `Reserve.swift`](media/veil-scope-en.png), choose **Per Agent → Antigravity** and enable **Ultra**. No agent is launched by this choice.
 3. [Compare both versions](media/veil-compare-en.png) in Veil. The names `landingReserve`, `usableFuel` and `safetyMargin` should be absent from the [masked copy](media/veil-ultra-en.png). The multiplier should still be visible.
 4. Export to a new folder outside the repository. In the exported Swift file, change only `0.05` to `0.08` with a text editor.
 5. Choose **Check edits**. Read the diff with original names, select `Reserve.swift` and choose **Save Separately…**. Compare the saved proposal with the original. The repository should still say `0.05`.
