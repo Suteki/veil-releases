@@ -1,6 +1,6 @@
 # Moonpost
 
-[Українська](#українська) · [Download the seven sample files](moonpost.zip)
+[Українська](#українська) · [Español](#español) · [Deutsch](#deutsch) · [Download the seven sample files](moonpost.zip)
 
 A lunar delivery team wants to raise its landing fuel reserve from 5% to 8%. The archive contains fictional Swift and TypeScript files, configuration and contact details. All addresses use reserved domains. It contains no credentials or Git history.
 
@@ -37,3 +37,49 @@ Automated screening cannot guarantee privacy. Read the copy yourself. A local ag
 4. Перевір правки у Veil. Переконайся, що імена функцій та змінних відновлено, вибери `Reserve.swift` і збережи результат окремо. В оригінальному репозиторії має залишитися `0.05`.
 
 Автоматична перевірка не дає 100% гарантії приватності. Переглянь копію вручну. Локальний агент із правами на читання файлів може мати доступ і до оригіналу.
+
+## Español
+
+[Descarga los siete archivos](moonpost.zip). Una empresa ficticia de reparto quiere subir del 5 % al 8 % la reserva de combustible para el aterrizaje. El ZIP contiene archivos Swift y TypeScript, datos de configuración y contactos con dominios reservados. No contiene credenciales ni historial de Git.
+
+### Prepara la rama
+
+Extrae el ZIP en un directorio nuevo fuera de otros repositorios. Con Git instalado, abre la carpeta `Moonpost` en Terminal y ejecuta los siguientes comandos. La identidad de prueba solo se aplica a este commit.
+
+```sh
+git init -b flight/reserve
+git add -- Contacts.md Dispatch.ts FlightPlan.swift Payload.swift Reserve.swift Settings.json Telemetry.swift
+git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review landing reserve'
+```
+
+### Comprueba el resultado
+
+1. En **Comprobación de privacidad**, elige la rama local `flight/reserve` y añade `Moonpost` como término. De los siete archivos, cuatro deberían quedar marcados, incluido el que contiene la dirección del equipo de reparto.
+2. Inicia una sesión en esa rama, selecciona solo `Reserve.swift`, elige **Por agente → Antigravity** y activa **Ultra**. Compara el original y la copia antes de exportarla.
+3. Abre el único archivo Swift exportado en un editor de texto, cambia `0.05` por `0.08` y guarda el archivo.
+4. Pulsa **Comprobar cambios**. Comprueba los nombres originales de las funciones y variables. Selecciona `Reserve.swift` y guarda el resultado por separado. En el repositorio debe seguir figurando `0.05`.
+
+Ningún análisis garantiza el 100 % de privacidad. Lee la copia tú mismo. Un agente local con permisos suficientes aún puede acceder al original.
+
+## Deutsch
+
+[Lade die sieben Dateien](moonpost.zip). Ein fiktiver Lieferdienst will die Treibstoffreserve für die Landung von 5 % auf 8 % erhöhen. Das ZIP enthält Swift- und TypeScript-Dateien, Konfiguration und Kontaktdaten mit reservierten Domains. Es enthält weder Zugangsdaten noch einen Git-Verlauf.
+
+### Richte den Branch ein
+
+Entpacke das ZIP in einem neuen Ordner außerhalb bestehender Repositorys. Du brauchst Git. Öffne den Ordner `Moonpost` im Terminal und führe dort die folgenden Befehle aus. Die Testidentität gilt nur für diesen Commit.
+
+```sh
+git init -b flight/reserve
+git add -- Contacts.md Dispatch.ts FlightPlan.swift Payload.swift Reserve.swift Settings.json Telemetry.swift
+git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review landing reserve'
+```
+
+### Prüfe das Ergebnis
+
+1. Wähle in der **Datenschutzprüfung** den lokalen Branch `flight/reserve` und füge `Moonpost` als Suchbegriff hinzu. Vier der sieben Dateien sollten markiert werden, darunter die mit der Adresse der Einsatzleitung.
+2. Starte eine Sitzung auf diesem Branch. Wähle nur `Reserve.swift`, dann **Pro Agent → Antigravity** und **Ultra**. Vergleiche das Original vor dem Export mit der maskierten Kopie.
+3. Öffne die einzige exportierte Swift-Datei in einem Texteditor. Ersetze `0.05` durch `0.08` und sichere die Datei.
+4. Wähle **Bearbeitungen prüfen**. Prüfe die ursprünglichen Funktions- und Variablennamen. Wähle `Reserve.swift` und sichere das Ergebnis separat. Im Repository sollte weiterhin `0.05` stehen.
+
+Keine automatische Prüfung garantiert vollständigen Datenschutz. Lies die Kopie selbst durch. Ein lokaler Agent mit ausreichenden Rechten kann weiterhin auf das Original zugreifen.

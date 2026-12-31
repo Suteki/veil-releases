@@ -1,6 +1,6 @@
 # Veil
 
-**English** · [Українська](README.uk.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.22.0](NOTES.md)
+**English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.22.1](NOTES.md)
 
 **Veil** is a macOS app that helps you mask internal names and share only the code an AI agent needs.
 
@@ -16,7 +16,7 @@ Veil works on its own. [AI Integrity Guard](https://github.com/Suteki/ai-integri
 
 ## Start with a privacy check
 
-Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later. Drag **Veil** into Applications and open it. The [home screen](media/veil-home-en.png) offers a separate **Privacy Check** before you create a copy.
+Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later. Drag **Veil** into Applications and open it. The [home screen](media/veil-home-en.png) offers a separate **Privacy Check** before you create a copy. To change the language, open the globe menu in the toolbar.
 
 - Choose a folder to include current files, hidden items and local edits. Choose a local Git branch to inspect its committed files. The branch option leaves uncommitted edits out.
 - Add private terms such as the product name. Open a finding to review it locally. Inspect skipped files and limits even if the scan found nothing.

@@ -1,0 +1,89 @@
+# Veil
+
+[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.22.1](NOTES.de.md)
+
+**Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
+
+Wähle Swift- oder TypeScript-Dateien aus einem einzelnen Git-Commit aus. Veil legt auf deinem Mac eine separate Kopie an und ersetzt Datei-, Funktions- und Variablennamen durch Aliase. Wenn du die Änderungen zurückbekommst, stellt Veil die ursprünglichen Namen für die Prüfung wieder her. Du entscheidest, was ins Repository kommt.
+
+Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) kannst du zusätzlich die Sitzung überwachen, Schnappschüsse erstellen und Änderungen rückgängig machen.
+
+![Eine Datei auswählen, Namen maskieren, Berechnung prüfen und Übergabe vorbereiten](media/veil-flow-de.gif)
+
+*Moonpost ist ein fiktiver Lieferdienst. Die Aufnahmen zeigen die echte Oberfläche von Veil. Die Dateien werden lokal bearbeitet, der Empfang durch Guard ist simuliert. Du kannst die Übung wiederholen, ohne Code an ein Modell zu senden.*
+
+**Keine automatische Prüfung garantiert vollständigen Datenschutz.** Lies die Aufgabe und jede Datei vor der Weitergabe selbst durch. Ein lokaler Agent mit Zugriff auf den Originalordner kann dessen Inhalt weiterhin lesen.
+
+## Prüfe zuerst, welche Daten du weitergibst
+
+Öffne das signierte und notarisierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Ziehe **Veil** in den Ordner „Programme“ und öffne die App. Auf der [Startseite](media/veil-home-de.png) kannst du die **Datenschutzprüfung** schon vor dem Erstellen einer Kopie ausführen. Wähle die Sprache über das Globussymbol in der Symbolleiste.
+
+- Wähle einen Ordner, um auch versteckte Dateien und lokale Änderungen zu prüfen. Bei einem lokalen Git-Branch prüft Veil den Stand des Commits. Noch nicht eingecheckte Änderungen bleiben außen vor.
+- Füge interne Begriffe wie den Produktnamen hinzu. Öffne die Treffer zur Prüfung auf deinem Mac. Prüfe auch bei einer leeren Trefferliste, welche Dateien übersprungen wurden und welche Grenzen für die Suche galten.
+- Exportiere ausgewählte Abschnitte oder die Zusammenfassung als PDF oder TXT. Lies den Bericht vor der Weitergabe. Eine abgeschlossene Prüfung ist kein Sicherheitsnachweis.
+
+![Vier markierte Dateien nach der Suche nach Moonpost](media/veil-audit-de.png)
+
+## Probiere eine Änderung an einer Kopie aus
+
+Die Treibstoffreserve eines Moonpost-Flugs soll von 5 % auf 8 % steigen. Dafür braucht der Agent nur `Reserve.swift`. Kontaktdaten und Adressen der Einsatzleitung können im Repository bleiben.
+
+[Lade die sieben Beispieldateien](examples/moonpost.zip) und [richte den lokalen Branch ein](examples/README.md#deutsch). Verwende einen neuen Ordner außerhalb bestehender Repositorys.
+
+1. Prüfe `flight/reserve` mit `Moonpost` als zusätzlichem Suchbegriff. Vier der sieben Dateien sollten markiert sein.
+2. Öffne den Branch zum Maskieren. [Wähle nur `Reserve.swift` aus](media/veil-scope-de.png), dann **Pro Agent → Antigravity** und **Ultra**. Die Auswahl startet keinen Agenten.
+3. [Vergleiche beide Versionen](media/veil-compare-de.png). In der [maskierten Kopie](media/veil-ultra-de.png) sollten `landingReserve`, `usableFuel` und `safetyMargin` nicht mehr vorkommen. Der Faktor bleibt sichtbar.
+4. Exportiere die Kopie in einen neuen Ordner außerhalb des Repositorys. Ersetze in der exportierten Swift-Datei mit einem Texteditor nur `0.05` durch `0.08`.
+5. Wähle **Bearbeitungen prüfen**. Vergleiche die Änderungen mit den ursprünglichen Namen, wähle `Reserve.swift` und klicke auf **Separat sichern…**. Vergleiche den Entwurf mit dem Original. Im Repository sollte weiterhin `0.05` stehen.
+
+![Vorgeschlagene Änderung mit wiederhergestellten Funktionsnamen](media/veil-review-de.png)
+
+## Vergleiche drei Vorschläge
+
+Mit **Pro Sitzung** erhältst du jedes Mal neue Aliase. Mit **Pro Agent** bekommt jeder Empfänger eine eigene Kopie und ein eigenes Wörterbuch. Bewahre jeden Vorschlag zusammen mit seinem Wörterbuch auf. Sichere die Wörterbücher verschlüsselt, bevor du eine Sitzung schließt oder die Arbeit übergibst.
+
+![Getrennte Kopien für Codex, Claude Code und Antigravity](media/veil-agents-de.png)
+
+Im Beispiel sind für Codex 7 %, für Claude Code 9 % und für Antigravity 8 % vorgegeben. Vergleiche diese Testwerte mit demselben Ausgangscommit. Wähle die Änderung auf 8 % und führe vor dem Commit die Projekttests aus.
+
+### Braucht Ultra weniger Tokens?
+
+Öffne den [Tokenvergleich](media/veil-tokens-de.png). Vergleiche Ultra mit der Standardmaskierung und dem Original. Kürzere Aliase können den Mehraufwand beim Maskieren verringern. Eine kleine Datei kann trotzdem mehr Tokens benötigen als das Original. Die Zahl hängt vom Tokenizer und den Aliasen ab. Sie sagt nichts über die Rechnung des Anbieters oder die Antwortqualität aus.
+
+## Schütze die Sitzung mit Guard
+
+1. Öffne kompatible Versionen beider Apps unter demselben macOS-Benutzerkonto. Bereite die maskierte Kopie außerhalb des Quellrepositorys vor.
+2. Wähle **Diese Sitzung mit Guard schützen**. Warte auf die Bestätigung und vergleiche die Sitzungs-ID in Agent Pulse. Prüfe den Status des Schnappschusses, bevor du dich auf die Wiederherstellung verlässt.
+3. Sichere vor der [Übergabe](media/veil-guard-de.png) die übrigen aktiven Wörterbücher. Wähle **An Guard übergeben**. Guard verwendet die Kopie und ihre Aliase weiter. Prüfe deine Auswahl erneut. Schreibrechte werden nicht übertragen.
+4. Prüfe die Vorschläge in Guard. Kontrolliere vor der Schreibfreigabe die Pfade und das Backup oder sichere die Änderungen separat. Halte bei wenig Speicherplatz oder einem geänderten Original an und prüfe den Stand erneut.
+
+## Terminal und MCP
+
+Führe nach dem Anlegen des Demo-Branches diese lokalen Prüfungen im entpackten Ordner Moonpost aus.
+
+```sh
+veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+"$veil" connected
+"$veil" mcp-config
+```
+
+Die CLI markiert mit den eingebauten Regeln drei Dateien. Der vierte Treffer auf dem Bildschirm stammt vom zusätzlichen Suchbegriff `Moonpost`.
+
+Mit `"$veil" --help` findest du die Befehle für Dateiauswahl, verschlüsselte Pakete, Prüfung von Vorschlägen, Berichte und Wiederherstellung. CLI und App führen getrennte Sitzungsverläufe. Die MCP-Grundkonfiguration gewährt keinen Zugriff auf beliebige Ordner.
+
+Verbinde für eine geschützte Aufgabe den Client in Guard über **Systemprüfung → MCP einrichten**. Starte den Client neu und prüfe `guard_preflight` und `veil_connected`. Im Workflow-Modus kannst du Anfragen lokal bestätigen. Für Antigravity, Claude Code, Gemini CLI oder Kiro erzeugt `veil run` eine einmalige Übergabe. Prüfe Bestätigungscode, Empfänger, maskierte Aufgabe und Dateien. Nach 120 Sekunden ohne Antwort verfällt die Anfrage. Brich unerwartete Anfragen ab.
+
+## Setze deine Arbeit fort
+
+Prüfe vor einer längeren Aufgabe mit **Systemprüfung** Git, lokale Richtlinien, Tokenizer und Wiederherstellung. Unter **Werkzeuge → Maskierungsrichtlinie → Erweiterter Datenschutz** legst du die Namensvergabe fest. Jede neue Vorbereitung erzeugt neue Aliase. Öffne die bestehende Sitzung erneut, um ihr Wörterbuch weiterzuverwenden.
+
+Exportiere den Tresor unter **Werkzeuge → Daten verwalten…** und bewahre den Schlüssel separat auf. Prüfe das Archiv vor dem Löschen von Daten. Öffne nach einem Abbruch den Sitzungsbeleg und prüfe Commit und Arbeitsordner, bevor du Änderungen importierst.
+
+## Grenzen und Wiederherstellung
+
+- Die Kopie enthält ausgewählte Swift- und TypeScript-Dateien aus einem Commit. Git-Verlauf, andere Dateien und Medien bleiben außen vor. Gib niemals das Wörterbuch, den Vergleich mit dem Original, lokale Pfade oder ungeprüfte Anweisungen weiter.
+- Struktur, Zahlen, Abhängigkeiten und Verhalten können trotz geänderter Namen Rückschlüsse auf das Projekt zulassen. Maskierter Code lässt sich möglicherweise nicht kompilieren. Prüfe und teste den wiederhergestellten Code lokal.
+- Der maskierte Ordner isoliert einen Prozess nicht vom übrigen Mac. Ist eine Isolation nötig, verwende ein Gastsystem, das nur auf die geprüfte Kopie zugreifen kann.
+- Ohne Wörterbuch lassen sich die ursprünglichen Namen unter Umständen nicht wiederherstellen.

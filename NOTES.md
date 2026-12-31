@@ -1,6 +1,6 @@
-# Veil 0.22.0
+# Veil 0.22.1
 
-[Українська](NOTES.uk.md) · [Guide and demo](README.md)
+**English** · [Українська](NOTES.uk.md) · [Español](NOTES.es.md) · [Deutsch](NOTES.de.md) · [Guide and demo](README.md)
 
 Veil prepares a copy of selected Swift and TypeScript files from one Git commit. Give an agent the masked copy, then review its edits with the original names restored.
 
@@ -21,12 +21,16 @@ Veil prepares a copy of selected Swift and TypeScript files from one Git commit.
 
 Use the [seven Moonpost files](examples/moonpost.zip) to audit a branch, mask one calculation and compare three proposals. The guide explains how to keep the dictionary, transfer a session and save a proposal without changing the source.
 
+## Languages
+
+The interface, warnings, reports and Moonpost demos are available in English, Ukrainian, Spanish and German.
+
 ## Install
 
 Use the signed DMG on Apple silicon with macOS 14 or later. The app also uses the DMG for automatic updates. The ZIP contains the same app for manual installation. To verify the disk image, download `SHA256SUMS` into the same folder and run this command there.
 
 ```sh
-grep '  Veil-0.22.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 No scan guarantees 100% privacy. Read the masked code and task yourself before sharing.
