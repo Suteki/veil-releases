@@ -85,7 +85,8 @@ for (const picker of [$('#lang'),$('#version')]) {
     const key=location.hash.slice(1) || 'overview';
     const v=$('#version').value;
     const valid=chapters.some(c => c.id===key.split('--')[0]) &&
-      !(v==='0.22.1' && ['offline','v-updates'].includes(key));
+      !(v==='0.22.1' && ['offline','v-updates'].includes(key.split('--')[0])) &&
+      !(['0.22.1','0.23.0.1','0.23.1.1'].includes(v) && ['replay','review-changes','accessibility'].includes(key.split('--')[0]));
     location.assign('../../'+v+'/'+$('#lang').value+'/#'+(valid?key:'overview'));
   };
 }

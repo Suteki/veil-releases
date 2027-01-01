@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[Gebruikershandleiding](https://suteki.github.io/veil-releases/0.22.1/nl/) · [Download voor Mac](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[Gebruikershandleiding](https://suteki.github.io/veil/0.22.1/nl/) · Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 
 ### Aan de slag
@@ -66,8 +66,7 @@ Veil werkt op zijn eigen. [AI Integrity Guard](https://suteki.github.io/ai-integ
 
 ## Begin met een privacycontrole
 
-[Download voor Mac · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 Open het gesigneerde en ge-notariseerde DMG op een Mac met Apple silicon en macOS 14 of nieuwer. Sleep **Veil** naar de Applications map en open het. De [home screen](../media/veil-home-en.png) biedt een aparte **Privacy Check** voordat je een kopie maakt. Om de taal te veranderen, open je het wereldkaartmenu in de balk.
 
@@ -624,10 +623,6 @@ Vervang de argumenten in de bestaande vermelding zonder een tweede server toe te
 
 ## Versie-informatie
 
-[Versie-informatie · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 Deze versie van de app en de schermafbeeldingen zijn beschikbaar in het Engels, Oekraïens, Duits en Spaans.
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

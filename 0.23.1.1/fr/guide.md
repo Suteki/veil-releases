@@ -1,6 +1,6 @@
 # Veil · 0.23.1.1
 
-[Guide d’utilisation](https://suteki.github.io/veil-releases/0.23.1.1/fr/) · [Télécharger pour Mac](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
+[Guide d’utilisation](https://suteki.github.io/veil/0.23.1.1/fr/) · Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 
 ### Premiers pas
@@ -68,8 +68,7 @@ Veil fonctionne seul. [AI Integrity Guard](https://suteki.github.io/ai-integrity
 
 ## Commencez par un contrôle de confidentialité
 
-[Télécharger pour Mac · 0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Sur un Mac avec puce Apple et macOS 14 ou ultérieur, ouvrez le DMG signé et notarié. Glissez **Veil** dans Applications, puis ouvrez-le. L’[écran d’accueil](../media/veil-home-fr.png) propose un **contrôle de confidentialité** avant la création d’une copie. Pour changer de langue, ouvrez le menu du globe dans la barre d’outils.
 
@@ -648,20 +647,6 @@ Active-le séparément dans chaque application. Il ne désactive pas d'autres ag
 
 ## Notes de version
 
-[Notes de version · v0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Choisissez parmi 15 langues dans le menu Globe. Cette mise à jour ajoute le français, le japonais, le portugais brésilien, le chinois simplifié, le coréen, l’italien, la polonaise, le chinois traditionnel, le turc, l’arabe et le néerlandais. L’arabe utilise un alignement de gauche à droite. Les commandes et le code conservent leur direction d’origine.
-
-
-
-### Installer
-
-
-Utilisez le DMG signé sur Apple Silicon avec macOS 14 ou une version ultérieure. L'application utilise également le DMG pour les mises à jour automatiques. Le ZIP contient la même application pour une installation manuelle. Pour vérifier l'image de disque, téléchargez `SHA256SUMS` dans le même dossier et exécutez cette commande depuis ce dossier.
-
-```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-Aucune analyse ne garantit une confidentialité à 100 %. Relisez vous-même le code masqué et la consigne avant de les partager.

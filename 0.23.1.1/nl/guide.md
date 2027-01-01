@@ -1,6 +1,6 @@
 # Veil · 0.23.1.1
 
-[Gebruikershandleiding](https://suteki.github.io/veil-releases/0.23.1.1/nl/) · [Download voor Mac](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
+[Gebruikershandleiding](https://suteki.github.io/veil/0.23.1.1/nl/) · Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 
 ### Aan de slag
@@ -68,8 +68,7 @@ Veil werkt op zijn eigen. [AI Integrity Guard](https://suteki.github.io/ai-integ
 
 ## Begin met een privacycontrole
 
-[Download voor Mac · 0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 Open het gesigneerde en ge-notariseerde DMG op een Mac met Apple silicon en macOS 14 of nieuwer. Sleep **Veil** naar de Applications map en open het. De [home screen](../media/veil-home-nl.png) biedt een aparte **Privacy Check** voordat je een kopie maakt. Om de taal te veranderen, open je het wereldkaartmenu in de balk.
 
@@ -648,20 +647,6 @@ Schakel het per app apart in. Het isolateert andere agents, browsers of systeemd
 
 ## Versie-informatie
 
-[Versie-informatie · v0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Gearchiveerde editie. Het installatieprogramma en het verificatierapport zijn ingetrokken.
 
 Kies uit 15 talen in het wereldmenu. Deze update voegt Frans, Japanse, Braziliaanse Portugees, vereenvoudigd Chinees, Koreaans, Italiaans, Pools, traditioneel Chinees, Turkse, Arabische en Nederlands toe. Arabisch gebruikt een rechts-naar-links layout. Opdrachten en code behouden hun oorspronkelijke richting.
-
-
-
-### Installeer
-
-
-Gebruik de gesigneerde DMG op Apple silicon met macOS 14 of nieuwer. De app gebruikt de DMG ook voor automatische updates. De ZIP bevat dezelfde app voor handmatige installatie. Om de disk image te controleren, download `SHA256SUMS` in dezelfde map en voer dan deze opdracht uit in die map.
-
-```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-Geen enkele scan garandeert 100% privacy. Controleer zelf de gemaskeerde code en de opdracht voordat je ze deelt.

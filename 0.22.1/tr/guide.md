@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[Kullanım kılavuzu](https://suteki.github.io/veil-releases/0.22.1/tr/) · [Mac için indir](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[Kullanım kılavuzu](https://suteki.github.io/veil/0.22.1/tr/) · Arşivlenmiş sürüm. Yükleyici ve doğrulama raporu kaldırıldı.
 
 
 ### İlk adımlar
@@ -66,8 +66,7 @@ Veil bağımsız olarak çalışır. [AI Integrity Guard](https://suteki.github.
 
 ## Gizlilik kontrolüyle başlayın
 
-[Mac için indir · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+Arşivlenmiş sürüm. Yükleyici ve doğrulama raporu kaldırıldı.
 
 Apple çipli ve macOS 14 veya daha yeni bir sürüm kullanan Mac’te imzalı ve onaylı DMG dosyasını açın. **Veil** uygulamasını Uygulamalar’a sürükleyip açın. Kopya oluşturmadan önce [ana ekrandan](../media/veil-home-en.png) ayrı bir **Gizlilik denetimi** yapabilirsiniz. Dili değiştirmek için araç çubuğundaki küre menüsünü açın.
 
@@ -624,10 +623,6 @@ Bu ayarlar yalnızca bu sunucu için geçerlidir. İstemcinin diğer dosya ve ka
 
 ## Sürüm notları
 
-[Sürüm notları · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+Arşivlenmiş sürüm. Yükleyici ve doğrulama raporu kaldırıldı.
 
 Bu uygulama sürümü ve ekran görüntüleri İngilizce, Ukraynaca, Almanca ve İspanyolca olarak sunulur.
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

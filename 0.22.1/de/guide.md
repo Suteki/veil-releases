@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[Benutzerhandbuch](https://suteki.github.io/veil-releases/0.22.1/de/) · [Für Mac laden](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[Benutzerhandbuch](https://suteki.github.io/veil/0.22.1/de/) · Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 
 ### Erste Schritte
@@ -66,8 +66,7 @@ Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://suteki.github.
 
 ## Prüfe zuerst, welche Daten du weitergibst
 
-[Für Mac laden · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Öffne das signierte und notarisierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Ziehe **Veil** in den Ordner „Programme“ und öffne die App. Auf der [Startseite](../media/veil-home-de.png) kannst du die **Datenschutzprüfung** schon vor dem Erstellen einer Kopie ausführen. Wähle die Sprache über das Globussymbol in der Symbolleiste.
 
@@ -624,10 +623,6 @@ Ersetze die Argumente im vorhandenen Eintrag, ohne einen zweiten Server anzulege
 
 ## Versionshinweise
 
-[Versionshinweise · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Diese App-Version und ihre Bildschirmfotos sind auf Englisch, Ukrainisch, Deutsch und Spanisch verfügbar.
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

@@ -1,6 +1,6 @@
 # Veil · 0.23.1.1
 
-[User guide](https://suteki.github.io/veil-releases/0.23.1.1/en/) · [Download for Mac](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
+[User guide](https://suteki.github.io/veil/0.23.1.1/en/) · Archived edition. The installer and verification report have been withdrawn.
 
 
 ### Getting started
@@ -68,8 +68,7 @@ Veil works on its own. [AI Integrity Guard](https://suteki.github.io/ai-integrit
 
 ## Start with a privacy check
 
-[Download for Mac · 0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Archived edition. The installer and verification report have been withdrawn.
 
 Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later. Drag **Veil** into Applications and open it. The [home screen](../media/veil-home-en.png) offers a separate **Privacy Check** before you create a copy. To change the language, open the globe menu in the toolbar.
 
@@ -650,20 +649,6 @@ Enable it separately in each app. It does not isolate other agents, browsers or 
 
 ## Release notes
 
-[Release notes · v0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Archived edition. The installer and verification report have been withdrawn.
 
 Choose from 15 languages in the globe menu. This update adds French, Japanese, Brazilian Portuguese, Simplified Chinese, Korean, Italian, Polish, Traditional Chinese, Turkish, Arabic and Dutch. Arabic uses a right-to-left layout. Commands and code keep their original direction.
-
-
-
-### Install
-
-
-Use the signed DMG on Apple silicon with macOS 14 or later. The app also uses the DMG for automatic updates. The ZIP contains the same app for manual installation. To verify the disk image, download `SHA256SUMS` into the same folder and run this command there.
-
-```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-No scan guarantees 100% privacy. Read the masked code and task yourself before sharing.

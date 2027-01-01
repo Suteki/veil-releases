@@ -1,6 +1,6 @@
 # Veil · 0.23.0.1
 
-[Guía de uso](https://suteki.github.io/veil-releases/0.23.0.1/es/) · [Descargar para Mac](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1)
+[Guía de uso](https://suteki.github.io/veil/0.23.0.1/es/) · Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 
 ### Primeros pasos
@@ -68,8 +68,7 @@ Veil funciona por sí solo. Con [AI Integrity Guard](https://suteki.github.io/ai
 
 ## Comprueba el proyecto antes de compartirlo
 
-[Descargar para Mac · 0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1)
-
+Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 Abre el DMG firmado y notarizado en un Mac con chip de Apple y macOS 14 o posterior. Arrastra **Veil** a Aplicaciones y ábrelo. En la [pantalla de inicio](../media/veil-home-es.png) puedes usar **Comprobación de privacidad** antes de crear una copia. Para cambiar el idioma, abre el menú del globo terráqueo en la barra de herramientas.
 
@@ -648,15 +647,6 @@ Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni se
 
 ## Notas de la versión
 
-[Notas de la versión · v0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1)
+Edición archivada. Se retiraron el instalador y el informe de verificación.
 
 Esta versión de la aplicación y sus capturas están disponibles en inglés, ucraniano, alemán y español.
-
-
-Abre el DMG firmado en un Mac con chip de Apple y macOS 14 o posterior. Las actualizaciones automáticas usan el DMG. El ZIP contiene la misma app para la instalación manual. Para verificar la imagen, descarga `SHA256SUMS` en la misma carpeta y ejecuta este comando allí.
-
-```sh
-grep '  Veil-0.23.0.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-Ningún análisis garantiza el 100 % de privacidad. Lee el código enmascarado y la tarea antes de compartirlos.

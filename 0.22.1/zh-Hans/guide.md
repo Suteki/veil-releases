@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[使用手册](https://suteki.github.io/veil-releases/0.22.1/zh-Hans/) · [下载 Mac 版](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[使用手册](https://suteki.github.io/veil/0.22.1/zh-Hans/) · 归档版本。安装程序和验证报告已下架。
 
 
 ### 快速入门
@@ -66,8 +66,7 @@ Veil 独立运行。[AI Integrity Guard](https://suteki.github.io/ai-integrity-g
 
 ## 从一次隐私检查开始
 
-[下载 Mac 版 · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+归档版本。安装程序和验证报告已下架。
 
 在运行 macOS 14 或更高版本的 Apple 芯片 Mac 上打开已签名并通过公证的 DMG。将 **Veil** 拖入“应用程序”并打开。在[主屏幕](../media/veil-home-en.png)上，可在创建副本前单独运行 **隐私检查**。要切换语言，请打开工具栏上的地球图标菜单。
 
@@ -624,10 +623,6 @@ args = ["--workflow", "mcp"]
 
 ## 版本说明
 
-[版本说明 · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+归档版本。安装程序和验证报告已下架。
 
 此版本的应用和屏幕截图提供英语、乌克兰语、德语和西班牙语版本。
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

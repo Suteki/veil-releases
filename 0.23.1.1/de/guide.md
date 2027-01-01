@@ -1,6 +1,6 @@
 # Veil · 0.23.1.1
 
-[Benutzerhandbuch](https://suteki.github.io/veil-releases/0.23.1.1/de/) · [Für Mac laden](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
+[Benutzerhandbuch](https://suteki.github.io/veil/0.23.1.1/de/) · Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 
 ### Erste Schritte
@@ -68,8 +68,7 @@ Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://suteki.github.
 
 ## Prüfe zuerst, welche Daten du weitergibst
 
-[Für Mac laden · 0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Öffne das signierte und notarisierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Ziehe **Veil** in den Ordner „Programme“ und öffne die App. Auf der [Startseite](../media/veil-home-de.png) kannst du die **Datenschutzprüfung** schon vor dem Erstellen einer Kopie ausführen. Wähle die Sprache über das Globussymbol in der Symbolleiste.
 
@@ -648,20 +647,6 @@ Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser un
 
 ## Versionshinweise
 
-[Versionshinweise · v0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+Archivierte Version. Installationsdatei und Prüfbericht wurden zurückgezogen.
 
 Im Globusmenü stehen jetzt 15 Sprachen zur Auswahl. Neu sind Französisch, Japanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch, Koreanisch, Italienisch, Polnisch, traditionelles Chinesisch, Türkisch, Arabisch und Niederländisch. Die arabische Oberfläche läuft von rechts nach links. Befehle und Code behalten ihre Leserichtung.
-
-
-
-### Installation
-
-
-Öffne das signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Automatische Updates verwenden das DMG. Das ZIP enthält dieselbe App für die manuelle Installation. Lade zur Prüfung des Images die Datei `SHA256SUMS` in denselben Ordner und führe dort diesen Befehl aus.
-
-```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-Keine automatische Prüfung garantiert vollständigen Datenschutz. Lies den maskierten Code und die Aufgabe vor der Weitergabe selbst durch.

@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[Guide d’utilisation](https://suteki.github.io/veil-releases/0.22.1/fr/) · [Télécharger pour Mac](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[Guide d’utilisation](https://suteki.github.io/veil/0.22.1/fr/) · Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 
 ### Premiers pas
@@ -66,8 +66,7 @@ Veil fonctionne seul. [AI Integrity Guard](https://suteki.github.io/ai-integrity
 
 ## Commencez par un contrôle de confidentialité
 
-[Télécharger pour Mac · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Sur un Mac avec puce Apple et macOS 14 ou ultérieur, ouvrez le DMG signé et notarié. Glissez **Veil** dans Applications, puis ouvrez-le. L’[écran d’accueil](../media/veil-home-en.png) propose un **contrôle de confidentialité** avant la création d’une copie. Pour changer de langue, ouvrez le menu du globe dans la barre d’outils.
 
@@ -624,10 +623,6 @@ Remplacez les arguments de l’entrée existante sans ajouter de deuxième serve
 
 ## Notes de version
 
-[Notes de version · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+Version archivée. Le programme d’installation et le rapport de vérification ont été retirés.
 
 Cette version de l’application et ses captures existent en anglais, ukrainien, allemand et espagnol.
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

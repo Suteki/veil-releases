@@ -1,6 +1,6 @@
 # Veil · 0.23.0.1
 
-[使用手冊](https://suteki.github.io/veil-releases/0.23.0.1/zh-Hant/) · [下載 Mac 版](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1)
+[使用手冊](https://suteki.github.io/veil/0.23.0.1/zh-Hant/) · 封存版本。安裝程式和驗證報告已下架。
 
 
 ### 快速入門
@@ -68,8 +68,7 @@ Veil 單獨運作。[AI Integrity Guard](https://suteki.github.io/ai-integrity-g
 
 ## 從隱私檢查開始
 
-[下載 Mac 版 · 0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1)
-
+封存版本。安裝程式和驗證報告已下架。
 
 在搭載 Apple 晶片且執行 macOS 14 或以上版本的 Mac 上開啟已簽署並通過公證的 DMG。將 **Veil** 拖入「應用程式」後開啟。你可以在[主畫面](../media/veil-home-en.png)上先執行 **隱私權檢查**，再建立副本。若要更改語言，請開啟工具列的地球圖示選單。
 
@@ -648,15 +647,6 @@ args = ["--workflow", "mcp"]
 
 ## 版本說明
 
-[版本說明 · v0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1)
+封存版本。安裝程式和驗證報告已下架。
 
 此版本的應用程式與螢幕截圖提供英文、烏克蘭文、德文與西班牙文版本。
-
-
-使用已簽署的 DMG 檔案於 Apple Silicon 與 macOS 14 或更新版本上。該應用程式亦會使用 DMG 檔案進行自動更新。ZIP 檔案則包含相同應用程式，供手動安裝使用。若要驗證磁碟映像，請將 `SHA256SUMS` 下載至相同資料夾內，並在該資料夾中執行下列指令。
-
-```sh
-grep '  Veil-0.23.0.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-掃描無法 100% 保證隱私安全。分享前，請親自檢查遮罩後的程式碼與工作說明。

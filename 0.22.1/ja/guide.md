@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[ユーザガイド](https://suteki.github.io/veil-releases/0.22.1/ja/) · [Mac 版をダウンロード](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[ユーザガイド](https://suteki.github.io/veil/0.22.1/ja/) · アーカイブ版です。インストーラと検証レポートの配布は終了しました。
 
 
 ### はじめに
@@ -66,8 +66,7 @@ Veilは独自に動作します。[AI Integrity Guard](https://suteki.github.io/
 
 ## プライバシーチェックから始めましょう
 
-[Mac 版をダウンロード · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+アーカイブ版です。インストーラと検証レポートの配布は終了しました。
 
 Apple シリコン搭載の Mac（macOS 14 以降）で、署名・公証済みの DMG を開きます。**Veil** を「アプリケーション」にドラッグして起動します。[ホーム画面](../media/veil-home-en.png)ではコピーを作成する前に **プライバシーチェック** を個別に実行できます。言語を変更するにはツールバーの地球儀メニューを開きます。
 
@@ -624,10 +623,6 @@ args = ["--workflow", "mcp"]
 
 ## リリースノート
 
-[リリースノート · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+アーカイブ版です。インストーラと検証レポートの配布は終了しました。
 
 このバージョンのアプリと画面例は英語、ウクライナ語、ドイツ語、スペイン語で利用できます。
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

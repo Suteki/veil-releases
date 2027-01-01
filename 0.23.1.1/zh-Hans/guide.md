@@ -1,6 +1,6 @@
 # Veil · 0.23.1.1
 
-[使用手册](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hans/) · [下载 Mac 版](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
+[使用手册](https://suteki.github.io/veil/0.23.1.1/zh-Hans/) · 归档版本。安装程序和验证报告已下架。
 
 
 ### 快速入门
@@ -68,8 +68,7 @@ Veil 独立运行。[AI Integrity Guard](https://suteki.github.io/ai-integrity-g
 
 ## 从一次隐私检查开始
 
-[下载 Mac 版 · 0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+归档版本。安装程序和验证报告已下架。
 
 在运行 macOS 14 或更高版本的 Apple 芯片 Mac 上打开已签名并通过公证的 DMG。将 **Veil** 拖入“应用程序”并打开。在[主屏幕](../media/veil-home-zh-Hans.png)上，可在创建副本前单独运行 **隐私检查**。要切换语言，请打开工具栏上的地球图标菜单。
 
@@ -648,20 +647,6 @@ args = ["--workflow", "mcp"]
 
 ## 版本说明
 
-[版本说明 · v0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+归档版本。安装程序和验证报告已下架。
 
 在全局菜单中选择 15 种语言。本次更新新增了法语、日语、巴西葡萄牙语、简体中文、韩语、意大利语、波兰语、繁体中文、土耳其语、阿拉伯语和荷兰语。阿拉伯语采用从右到左的布局，命令和代码保持原始方向。
-
-
-
-### 安装
-
-
-使用带有数字签名的 DMG 文件在 Apple 芯片（Apple silicon）上运行 macOS 14 或更高版本。该应用还使用 DMG 文件实现自动更新。ZIP 文件中包含适用于手动安装的相同应用。要验证磁盘镜像，请将 `SHA256SUMS` 文件下载到同一文件夹中，并在此文件夹中运行以下命令。
-
-```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-扫描无法 100% 保证隐私安全。分享前，请亲自检查脱敏后的代码和任务说明。

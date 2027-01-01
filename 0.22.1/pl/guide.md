@@ -1,6 +1,6 @@
 # Veil · 0.22.1
 
-[Podręcznik użytkownika](https://suteki.github.io/veil-releases/0.22.1/pl/) · [Pobierz na Maca](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+[Podręcznik użytkownika](https://suteki.github.io/veil/0.22.1/pl/) · Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 
 ### Pierwsze kroki
@@ -66,8 +66,7 @@ Veil działa samodzielnie. [AI Integrity Guard](https://suteki.github.io/ai-inte
 
 ## Zacznij od sprawdzenia prywatności
 
-[Pobierz na Maca · 0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
-
+Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 Na Macu z układem Apple i systemem macOS 14 lub nowszym otwórz podpisany i poświadczony obraz DMG. Przeciągnij **Veil** do folderu Aplikacje i otwórz program. Na [ekranie głównym](../media/veil-home-en.png) możesz osobno uruchomić **kontrolę prywatności** przed utworzeniem kopii. Język zmienisz w menu globusa na pasku narzędzi.
 
@@ -624,10 +623,6 @@ Zastąp argumenty w obecnym wpisie bez dodawania drugiego serwera. Uruchom ponow
 
 ## Informacje o wersji
 
-[Informacje o wersji · v0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1)
+Wersja archiwalna. Instalator i raport weryfikacji zostały wycofane.
 
 Ta wersja aplikacji i zrzuty ekranu są dostępne po angielsku, ukraińsku, niemiecku i hiszpańsku.
-
-```sh
-grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```

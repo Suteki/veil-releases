@@ -1,6 +1,6 @@
 # Veil · 0.23.1.1
 
-[사용 설명서](https://suteki.github.io/veil-releases/0.23.1.1/ko/) · [Mac용 다운로드](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
+[사용 설명서](https://suteki.github.io/veil/0.23.1.1/ko/) · 보관된 버전입니다. 설치 프로그램과 검증 보고서 배포가 종료되었습니다.
 
 
 ### 시작하기
@@ -68,8 +68,7 @@ Veil는 자체적으로 작동합니다. [AI Integrity Guard](https://suteki.git
 
 ## 개인정보 점검부터 시작하세요
 
-[Mac용 다운로드 · 0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+보관된 버전입니다. 설치 프로그램과 검증 보고서 배포가 종료되었습니다.
 
 Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를 여세요. **Veil**을 응용 프로그램 폴더로 드래그한 뒤 실행하세요. [홈 화면](../media/veil-home-ko.png)에서 복사본을 만들기 전에 **개인정보 보호 검사**를 따로 실행할 수 있습니다. 언어는 도구 막대의 지구본 메뉴에서 변경하세요.
 
@@ -648,20 +647,6 @@ args = ["--workflow", "mcp"]
 
 ## 릴리스 노트
 
-[릴리스 노트 · v0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1)
-
+보관된 버전입니다. 설치 프로그램과 검증 보고서 배포가 종료되었습니다.
 
 글로벌 메뉴에서 15개의 언어를 선택할 수 있습니다. 이번 업데이트에서는 프랑스어, 일본어, 브라질 포르투갈어, 간체중국어, 한국어, 이탈리아어, 폴란드어, 전통 중국어, 터키어, 아랍어, 네덜란드어를 추가했습니다. 아랍어는 오른쪽에서 왼쪽으로 레이아웃을 사용합니다. 명령어와 코드는 원래 방향을 유지합니다.
-
-
-
-### 설치
-
-
-Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명된 DMG를 사용하세요. 자동 업데이트에도 DMG가 사용됩니다. 수동 설치용 ZIP에는 동일한 앱이 들어 있습니다. 디스크 이미지를 확인하려면 같은 폴더에 `SHA256SUMS`를 내려받고 해당 폴더에서 다음 명령을 실행하세요.
-
-```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
-```
-
-어떤 검사도 개인정보 보호를 100% 보장할 수 없습니다. 공유하기 전에 마스킹된 코드와 작업 내용을 직접 확인하세요.
