@@ -1,22 +1,26 @@
-# Veil 0.23.1.1
+# Veil 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · **简体中文** · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[使用手册](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hans/)** · [README](README.zh-Hans.md)
+**[使用手册](https://suteki.github.io/veil/0.24.2.1/zh-Hans/)** · [README](README.zh-Hans.md)
 
 Veil 为选定的 Swift 和 TypeScript 文件从一个 Git 提交中准备一份副本。向代理提供掩码版本，然后使用原始文件名恢复，审查其修改内容。
 
-## 0.23.1.1 新增功能
+## 0.24.2.1 更新内容
 
-在全局菜单中选择 15 种语言。本次更新新增了法语、日语、巴西葡萄牙语、简体中文、韩语、意大利语、波兰语、繁体中文、土耳其语、阿拉伯语和荷兰语。阿拉伯语采用从右到左的布局，命令和代码保持原始方向。
+- 审阅时能看到不可见字符和仅涉及空白的修改。可用箭头在文件或修改位置之间跳转。
+- 可选择整个文件或单独的修改片段。重命名文件时，新旧路径会一起选中。
+- 在 **主题 → 辅助功能** 中可选择三种适合不同色觉的配色方案或单色模式。可以启用图案或增强对比度。进度指示器遵循 macOS 的“减弱动态效果”设置。
+- 再次打开 Veil 会回到当前工作区。可以取消保险库视图的刷新或关闭面板，正在写入的数据不会中断。
+- 报告的访问权限仅授予所有者。Veil 在导出完成后才替换原文件。报告不会加密。
+
+如果旧版找不到此次更新，请保存词典并退出 Veil。下载此版本的 DMG，替换“应用程序”中的 Veil 并重新打开。以后可使用应用内更新功能。
 
 ## 安全与隐私检查
 
-**Swift 测试** · 139 项通过 · 5 已跳过
+**测试** · 165 项通过 · 5 已跳过
 
-**安全与隐私** · 8/8 · `veil-privacy-0.23.1.1.zip`
-
-已签名报告包含 Swift 测试统计数据。检查范围和验证方法见指南。
+**安全与隐私** · 8/8 · `veil-privacy-0.24.2.1.zip`
 
 ## 选择要分享的内容
 
@@ -44,7 +48,7 @@ Veil 为选定的 Swift 和 TypeScript 文件从一个 Git 提交中准备一份
 使用带有数字签名的 DMG 文件在 Apple 芯片（Apple silicon）上运行 macOS 14 或更高版本。该应用还使用 DMG 文件实现自动更新。ZIP 文件中包含适用于手动安装的相同应用。要验证磁盘镜像，请将 `SHA256SUMS` 文件下载到同一文件夹中，并在此文件夹中运行以下命令。
 
 ```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.24.2.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 扫描无法 100% 保证隐私安全。分享前，请亲自检查脱敏后的代码和任务说明。

@@ -1,18 +1,20 @@
 # Veil
 
-[![Sürüm 0.23.1.1](badges/tr/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift testleri 139 başarılı](badges/tr/swift.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![Sürüm 0.24.2.1](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Testler 165 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/veil-releases/0.23.1.1/tr/)** · [Mac için indir](https://github.com/Suteki/veil-releases/releases) · [Sürüm notları · 0.23.1.1](NOTES.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/veil/0.24.2.1/tr/)** · [Mac için indir](https://github.com/Suteki/veil/releases) · [Sürüm notları · 0.24.2.1](NOTES.tr.md)
 
 **Veil**, dahili adları maskelemenize ve yalnızca yapay zekâ ajanının ihtiyaç duyduğu kodu paylaşmanıza yardımcı olan bir macOS uygulamasıdır.
 
 Bir Git işleminden Swift veya TypeScript dosyalarını seçin. Veil, Mac'inizde ayrı bir kopya oluşturur ve dosya, fonksiyon ve değişken adlarını aliaslarla değiştirir. Agent'in düzenlemelerini döndürdüğünde, Veil orijinal adları geri yükler ve inceleyebilirsiniz. Ne kadarı repo'ya eklenir, sizin kararınıza bağlıdır.
 
 Veil bağımsız olarak çalışır. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) oturum izleme, anlık görüntü ve geri alma özellikleri ekler.
+
+[İlk açılış](#gizlilik-kontrolüyle-başlayın) · [Kullanım örnekleri](#i̇nceleme-için-kod-paylaşma) · [Moonpost denemesi](#geri-alınabilir-bir-değişikliği-dene) · [Veil + Guard](#bir-oturumu-guard-ile-koru) · [CLI / MCP](#terminal-ve-mcp)
 
 ![Bir dosya seçme, dosyayı maskleme, çarpanı inceleme ve elden geçişi hazırlama](media/veil-flow-tr.gif)
 
@@ -24,11 +26,25 @@ Veil bağımsız olarak çalışır. [AI Integrity Guard](https://github.com/Sut
 
 Apple çipli ve macOS 14 veya daha yeni bir sürüm kullanan Mac’te imzalı ve onaylı DMG dosyasını açın. **Veil** uygulamasını Uygulamalar’a sürükleyip açın. Kopya oluşturmadan önce [ana ekrandan](media/veil-home-tr.png) ayrı bir **Gizlilik denetimi** yapabilirsiniz. Dili değiştirmek için araç çubuğundaki küre menüsünü açın.
 
+Eski bir sürüm bu güncellemeyi bulamazsa sözlükleri kaydedip Veil’den çıkın. Bu sürümün DMG dosyasını indirin, Uygulamalar’daki Veil’i bir kez elle değiştirip yeniden açın. Sonraki güncellemeleri uygulama içinden yapın.
+
 - Mevcut dosyalar, görünmeyen öğeler ve yerel düzenlemeleri içermek üzere bir klasör seçin. İncelemek istediğiniz yerel Git dalını seçin. Dal seçeneği, henüz kaydedilmemiş düzenlemeleri dışlar.
 - Özel terimler ekleyin, örneğin ürün adı. Bir bulgu açın ve bunu yerel olarak inceleyin. Atlanan dosyaları kontrol edin ve tarama hiçbir şey bulmamış olmasına rağmen sınırlarını kontrol edin.
 - Seçilen bölümler veya özetin PDF veya TXT rapor olarak dışa aktarılabilir. Raporu paylaşmadan önce okunmalıdır. Tamamlanmış bir kontrol, projeyi güvenli olarak tanımlamaz.
 
 ![Dört dosya, Moonpost'u yerel aramaya ekledikten sonra işaretlendi](media/veil-audit-tr.png)
+
+## İnceleme için kod paylaşma
+
+**Son değişikliklerimde müşteri adı geçiyor mu?** Müşteri adını arama terimi olarak ekleyip klasörde [gizlilik kontrolü](media/veil-audit-tr.png) çalıştır. Aynı işlemi dalda tekrarla. Yalnızca klasördeki bir eşleşme henüz kayda alınmamış bir değişiklik olabilir. Her iki taramada atlanan dosyalara bak.
+
+**İndirim formülü gizli.** [Maskelenmiş kopyayı](media/veil-compare-tr.png) oku. `0.17` anlaşmadaki oranı açığa çıkarıyorsa formülü dışarıda bırak. Ajana kurgusal oranlarla ayrı bir test ver ve görev metnini de kontrol et.
+
+**İki bağımsız öneri istiyorum.** Aynı commit üzerinden [Codex ve Claude Code](media/veil-agents-tr.png) için ayrı kopyalar oluştur. Her kopyanın sözlüğünü sakla. Adları geri yükle ve karar vermeden önce her iki öneride de aynı testleri çalıştır.
+
+**Ajan çalışırken bir ekip arkadaşım dosyayı düzeltti.** [Değişiklikleri incele](media/veil-review-tr.png) ve öneriyi ayrı kaydet. Güncel dosyayla karşılaştırıp yalnızca eksik değişikliği uygula. Böylece arkadaşının düzeltmesi korunur.
+
+**Satırlar aynı görünüyor. Ne değişti?** İnceleme sırasında **Boşlukları göster** seçeneğini açın. Nokta boşluğu, ⇥ sekmeyi, ↵ satır sonunu gösterir. Değişikliği kabul etmeden önce Unicode kodlarını inceleyin. İşaretler yalnızca önizlemede görünür.
 
 ## Çevrimdışı modu
 
@@ -38,29 +54,28 @@ Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya 
 
 ## Güvenlik ve şeffaflık
 
-Geliştirici Swift testlerini çalıştırır ve atlananları ayrı gösterir. Sekiz denetim Swift kodunu, kaynak dosyalarındaki ve Git geçmişindeki gizli bilgileri, bağımlılıkların bilinen açıklarını, hassas çağrılardaki değişiklikleri, gizlilik bildirimini, yalıtılmış ortamda CLI ve MCP davranışını, Apple imzasını ve onayını kapsar.
+Geliştirici bu yükleyicinin test sayılarını, yük testlerini, güvenlik ve gizlilik kontrollerini özetleyen raporu imzalar. Atlanan testler ayrı sayılır.
 
 Geliştirici denetimleri yalnızca belirtilen derlemeleri ve senaryoları kapsar. Şifreli trafiğin içeriği incelenmemiştir. Diğer iş akışlarında veri aktarımı olasılığı göz ardı edilemez. Sonuçlar bağımsız bir sertifika niteliği taşımaz.
 
-| Sürüm | Derleme | Swift testleri · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
+| Sürüm | Derleme | Testler · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Rapor yayımlanmadı |
-
-PDF, iki uygulamanın sonuçlarını özetler. ZIP bu uygulamanın imzalı raporlarını içerir.
-
-0.23.0.1 için Swift test sayıları son test günlüklerinden alınmıştır. PDF her iki uygulamayı özetler. ZIP sekiz denetimin imzalı raporlarını içerir.
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | Rapor yayımlanmadı |
 
 ### Yükleme dosyasını doğrulayın
 
-DMG ve `veil-privacy-0.23.1.1.zip` dosyasını aynı yayınlamadan indirin. ZIP dosyasını DMG'ye yanına çıkarın. Klasör, imzalı PDF ve JSON raporları, yazılım listesi ve ayrı bir doğrulayıcı içermektedir. Public anahtar parmak izini, ayrı bir güvenilir kanal aracılığıyla doğrulayın. Terminal'de `verify.py` içeren klasörü açın ve Python 3.10 veya sonraki bir sürümle aşağıdaki komutu çalıştırın.
+Aynı sürüme ait DMG ve `veil-privacy-0.24.2.1.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
-## Bir geri alımlı düzenleme deneyin
+## Geri alınabilir bir değişikliği dene
 
 Görev, Moonpost uçuşunun yakıt rezervini 5%’den 8%’e çıkarmaktır. Agent sadece `Reserve.swift` dosyasını ihtiyaç duyar. İletişim bilgileri ve tahliye adresleri metin içinde yer almayabilir.
 
@@ -109,7 +124,9 @@ CLI örneği, yerleşik kuralları ve üç dosya adı ile kullanır. Ekran gör�
 
 `"$veil" --help` komutu ile kapsam seçimi, şifreli paketler, önerilerin incelemesi, bildirme ve geri kazanma işlemleri yapılabilir. CLI, uygulama ile ayrı ayrı oturum kayıtları tutar. Temel bir MCP yapılandırması, herhangi bir klasöre erişim sağlar.
 
-Bir korunmuş görev için, müşteriyi Guard’ın **Sağlık Kontrolü → MCP Ayarla** üzerinden bağlayın, müşteriyi yeniden başlatın ve `guard_preflight` ve `veil_connected` değerlerini kontrol edin. İş akışı modu, yerel onay penceresi destekler. Antigravity, Claude Code, Gemini CLI ya da Kiro için `veil run` komutu, tek bir geçiş oluşturur. Onay öncesinde kodu, alıcıyı, gizlendirilmiş görevi ve dosyaları kontrol edin. Cevaplanmamış bir istek 120 saniye sonra süresi dolur. Beklenmeyen bir istek iptal edilir.
+Guard içinde **Ayarlar → Durum denetimi → MCP'yi kur** bölümünü aç ve aynı istemci için Guard ile Veil’i ayrı ayrı yapılandır. İstemciyi yeniden başlatıp `guard_status` ve `veil_status` ile kontrol et. Korumalı aktarım için her iki sunucuda **Onayla birlikte korunmuş görevler** seçeneğini aç, istemciyi yeniden başlat ve `guard_preflight` ile `veil_connected` çağrılarını kontrol et.
+
+Antigravity, Claude Code, Gemini CLI ya da Kiro için `veil run` komutu, tek bir geçiş oluşturur. Onay öncesinde kodu, alıcıyı, gizlendirilmiş görevi ve dosyaları kontrol edin. Cevaplanmamış bir istek 120 saniye sonra süresi dolur. Beklenmeyen bir istek iptal edilir.
 
 ## Bir ara sonra devam et
 

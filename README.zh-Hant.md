@@ -1,18 +1,20 @@
 # Veil
 
-[![版本 0.23.1.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift 測試 139 項通過](badges/zh-Hant/swift.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![版本 0.24.2.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![測試 165 項通過](badges/zh-Hant/tests.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [開發者檢查與版本記錄](#安全性與透明度)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **繁體中文** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[使用手冊](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/veil-releases/releases) · [版本說明 · 0.23.1.1](NOTES.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/veil/0.24.2.1/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/veil/releases) · [版本說明 · 0.24.2.1](NOTES.zh-Hant.md)
 
 **Veil** 是一款 macOS 應用程式，可遮罩專案中的內部名稱，讓你只與 AI 代理分享必要的程式碼。
 
 從單一 Git 提交中選擇 Swift 或 TypeScript 檔案。Veil 會在您的 Mac 上建立一個獨立的副本，並將檔案、函數與變數名稱取代為別名。當代理返回其編輯內容時，Veil 會恢復原始名稱以便審查。您決定哪些內容會進入倉庫。
 
 Veil 單獨運作。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) 提供會話監控、快照與回滾功能。
+
+[首次使用](#從隱私檢查開始) · [使用情境](#分享程式碼以供審查) · [試用 Moonpost](#試一個可逆編輯) · [Veil + Guard](#使用-guard-保護會話) · [CLI / MCP](#terminal-與-mcp)
 
 ![選擇一個檔案、遮罩它、檢視乘數並準備移交](media/veil-flow-zh-Hant.gif)
 
@@ -24,11 +26,25 @@ Veil 單獨運作。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-
 
 在搭載 Apple 晶片且執行 macOS 14 或以上版本的 Mac 上開啟已簽署並通過公證的 DMG。將 **Veil** 拖入「應用程式」後開啟。你可以在[主畫面](media/veil-home-zh-Hant.png)上先執行 **隱私權檢查**，再建立副本。若要更改語言，請開啟工具列的地球圖示選單。
 
+若舊版找不到此次更新，請儲存字典並結束 Veil。下載此版本的 DMG，取代「應用程式」中的 Veil 並重新開啟。往後可使用 App 內建的更新功能。
+
 - 選擇一個資料夾以包含目前的檔案、隱藏項目以及本地編輯。選擇一個本地 Git 分支來檢視其已提交的檔案。分支選項會忽略未提交的編輯。
 - 新增私人項目，例如產品名稱。開啟一個檢測項目以當地審查。檢查已跳過的檔案，並確認即使掃描未發現任何問題，仍會有相關限制。
 - 導出所選區段或摘要為 PDF 或 TXT 報告。分享前請先閱讀報告。完成檢查並不代表該專案已安全。
 
 ![四個檔案被標記為已偵測到加入 Moonpost 至本地搜尋](media/veil-audit-zh-Hant.png)
+
+## 分享程式碼以供審查
+
+**最近的修改是否包含客戶名稱？** 將客戶名稱加入搜尋詞，對資料夾執行[隱私權檢查](media/veil-audit-zh-Hant.png)，再檢查分支。若只有資料夾出現相符結果，可能是尚未提交的修改。請查看兩次掃描略過的檔案。
+
+**折扣公式屬於機密。** 閱讀[遮罩後的副本](media/veil-compare-zh-Hant.png)。若 `0.17` 仍會透露約定的折扣率，請排除該公式。另用虛構的折扣率撰寫測試交給代理程式，也要檢查工作說明。
+
+**我需要兩份獨立的提案。** 從同一次提交為 [Codex 和 Claude Code](media/veil-agents-zh-Hant.png) 分別建立副本。保留每份副本對應的字典。還原名稱後，對兩份提案執行相同測試再做選擇。
+
+**代理程式工作期間，同事已修正檔案。** [審查修改內容](media/veil-review-zh-Hant.png)並另存提案。與最新檔案比較，只合併缺少的變更，保留同事的修正。
+
+**兩行看起來一樣，改了哪裡？** 審閱時開啟 **顯示空白字元**。圓點表示空格，⇥ 表示定位字元，↵ 表示換行。接受修改前請核對 Unicode 碼位。這些標記只會出現在預覽畫面。
 
 ## 離線模式
 
@@ -38,26 +54,25 @@ Veil 單獨運作。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-
 
 ## 安全性與透明度
 
-開發者會執行 Swift 測試，並另外列出略過的測試數量。八項檢查涵蓋 Swift 程式碼分析、原始檔與 Git 記錄中的敏感憑證、相依套件的已知漏洞、敏感呼叫的變更、隱私權清單、隔離環境中的 CLI 與 MCP 行為，以及 Apple 簽章與公證。
+開發者會簽署此安裝程式的測試統計、壓力測試、安全性與隱私權檢查摘要。略過的測試會分開統計。
 
 開發者的檢查僅涵蓋列出的建置版本與情境。檢查未分析加密流量的內容，也無法排除其他流程中傳輸資料的可能性。這些結果不代表獨立認證。
 
-| 版本 | 建置版本 | Swift 測試 · 項通過 | 已略過 | 安全性與隱私權 | 報告 |
+| 版本 | 建置版本 | 測試 · 項通過 | 已略過 | 安全性與隱私權 | 報告 |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | 未發佈報告 |
-
-PDF 彙整兩款應用程式的結果。ZIP 包含此應用程式的已簽署報告。
-
-0.23.0.1 的 Swift 測試數量取自最終測試記錄。PDF 彙整兩款應用程式的結果，ZIP 則包含八項檢查的已簽署報告。
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | 未發佈報告 |
 
 ### 確認安裝程式
 
-下載 DMG 檔案以及同一次發布中的 `veil-privacy-0.23.1.1.zip`。將 ZIP 檔案解壓縮至 DMG 旁邊。該資料夾內包含已簽署的 PDF 與 JSON 報告、軟體清單以及獨立驗證工具。請透過其他受信通訊管道確認公鑰指紋。在 Terminal 中，開啟包含 `verify.py` 的資料夾，並使用 Python 3.10 或更新版本執行下列指令。
+下載同一版本的 DMG 和 `veil-privacy-0.24.2.1.zip`。將 ZIP 解壓縮至空白檔案夾，並將 DMG 放入其中。透過另一個可信管道核對公開金鑰指紋。在「終端機」中進入該檔案夾並執行下列指令。如有任何檢查失敗，請停止操作。
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## 試一個可逆編輯
@@ -109,7 +124,9 @@ CLI 之範例使用內建規則並傳入三個檔案。圖示中的第四個匹�
 
 使用 `"$veil" --help` 來選擇範圍、加密套件、檢視提案、報告及恢復。CLI 會維護與應用程式分離的會話記錄。基本的 MCP 佈署不會授予對任意資料夾的存取權。
 
-對於受保護的任務，請透過 Guard 的 **健康檢查 → 設定 MCP** 連接客戶端，然後重新啟動客戶端，並檢查 `guard_preflight` 與 `veil_connected`。工作流程模式支援本地審批窗口。針對 Antigravity、Claude Code、Gemini CLI 或 Kiro，執行 `veil run` 會產生一次性的交遞。審批前請確認程式碼、收件人、掩碼任務及檔案內容。未回應的提示將在 120 秒後過期。若遇到意外請求，請立即中止。
+在 Guard 中開啟 **設定 → 健康檢查 → 設定 MCP**，為同一個用戶端分別設定 Guard 和 Veil。重新啟動用戶端，檢查 `guard_status` 和 `veil_status`。若要進行受保護的交接，請在兩個伺服器上啟用 **有批准的保護任務**，重新啟動用戶端並檢查 `guard_preflight` 和 `veil_connected`。
+
+針對 Antigravity、Claude Code、Gemini CLI 或 Kiro，執行 `veil run` 會產生一次性的交遞。審批前請確認程式碼、收件人、掩碼任務及檔案內容。未回應的提示將在 120 秒後過期。若遇到意外請求，請立即中止。
 
 ## 續接一段休息後
 

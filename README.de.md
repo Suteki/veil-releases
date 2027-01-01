@@ -1,18 +1,20 @@
 # Veil
 
-[![Version 0.23.1.1](badges/de/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift-Tests 139 bestanden](badges/de/swift.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![Version 0.24.2.1](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Tests 165 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
 [English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/veil-releases/0.23.1.1/de/)** · [Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.23.1.1](NOTES.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/veil/0.24.2.1/de/)** · [Für Mac laden](https://github.com/Suteki/veil/releases) · [Versionshinweise zu 0.24.2.1](NOTES.de.md)
 
 **Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
 
 Wähle Swift- oder TypeScript-Dateien aus einem einzelnen Git-Commit aus. Veil legt auf deinem Mac eine separate Kopie an und ersetzt Datei-, Funktions- und Variablennamen durch Aliase. Wenn du die Änderungen zurückbekommst, stellt Veil die ursprünglichen Namen für die Prüfung wieder her. Du entscheidest, was ins Repository kommt.
 
 Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) kannst du zusätzlich die Sitzung überwachen, Schnappschüsse erstellen und Änderungen rückgängig machen.
+
+[Erster Start](#prüfe-zuerst-welche-daten-du-weitergibst) · [Praxisbeispiele](#code-zur-prüfung-weitergeben) · [Moonpost ausprobieren](#probiere-eine-änderung-an-einer-kopie-aus) · [Veil + Guard](#schütze-die-sitzung-mit-guard) · [CLI / MCP](#terminal-und-mcp)
 
 ![Eine Datei auswählen, Namen maskieren, Berechnung prüfen und Übergabe vorbereiten](media/veil-flow-de.gif)
 
@@ -24,11 +26,25 @@ Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://github.com/Sut
 
 Öffne das signierte und notarisierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Ziehe **Veil** in den Ordner „Programme“ und öffne die App. Auf der [Startseite](media/veil-home-de.png) kannst du die **Datenschutzprüfung** schon vor dem Erstellen einer Kopie ausführen. Wähle die Sprache über das Globussymbol in der Symbolleiste.
 
+Falls eine ältere Version dieses Update nicht findet, sichere die Wörterbücher und beende Veil. Lade das DMG dieser Version, ersetze Veil einmalig unter „Programme“ und öffne es erneut. Nutze danach die integrierte Aktualisierung.
+
 - Wähle einen Ordner, um auch versteckte Dateien und lokale Änderungen zu prüfen. Bei einem lokalen Git-Branch prüft Veil den Stand des Commits. Noch nicht eingecheckte Änderungen bleiben außen vor.
 - Füge interne Begriffe wie den Produktnamen hinzu. Öffne die Treffer zur Prüfung auf deinem Mac. Prüfe auch bei einer leeren Trefferliste, welche Dateien übersprungen wurden und welche Grenzen für die Suche galten.
 - Exportiere ausgewählte Abschnitte oder die Zusammenfassung als PDF oder TXT. Lies den Bericht vor der Weitergabe. Eine abgeschlossene Prüfung ist kein Sicherheitsnachweis.
 
 ![Vier markierte Dateien nach der Suche nach Moonpost](media/veil-audit-de.png)
+
+## Code zur Prüfung weitergeben
+
+**Steht der Kundenname in meinen letzten Änderungen?** Starte die [Datenschutzprüfung](media/veil-audit-de.png) im Ordner mit dem Kundennamen als Suchbegriff. Wiederhole sie für den Branch. Ein Treffer nur im Ordner kann auf eine lokale Änderung hindeuten. Prüfe beide Listen übersprungener Dateien.
+
+**Die Rabattformel ist vertraulich.** Lies die [maskierte Kopie](media/veil-compare-de.png). Verrät `0.17` noch den vereinbarten Satz, lass die Formel weg. Gib dem Agenten einen separaten Test mit erfundenen Werten und prüfe auch den Aufgabentext.
+
+**Ich brauche zwei unabhängige Lösungsvorschläge.** Erstelle für [Codex und Claude Code](media/veil-agents-de.png) getrennte Kopien desselben Commits. Bewahre das jeweilige Wörterbuch auf. Stelle die Namen wieder her und teste beide Vorschläge mit denselben Tests.
+
+**Eine Kollegin hat die Datei inzwischen korrigiert.** [Prüfe die Änderungen](media/veil-review-de.png) und speichere den Vorschlag separat. Vergleiche ihn mit der aktuellen Datei und übernimm nur die fehlende Änderung. So bleibt die Korrektur erhalten.
+
+**Die Zeilen sehen gleich aus. Was hat sich geändert?** Aktiviere **Leerraum anzeigen** in der Prüfung. Ein Punkt steht für ein Leerzeichen, ⇥ für einen Tabulator und ↵ für einen Zeilenumbruch. Prüfe vor der Übernahme die Unicode-Codes. Die Markierungen erscheinen nur in der Vorschau.
 
 ## Offlinemodus
 
@@ -38,26 +54,25 @@ Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser un
 
 ## Sicherheit und Transparenz
 
-Der Entwickler führt die Swift-Tests aus und zählt übersprungene Tests separat. Die acht Prüfungen umfassen Swift-Analyse, die Suche nach Geheimnissen in Dateien und im Git-Verlauf, bekannte Schwachstellen in Abhängigkeiten, Änderungen an sensiblen API-Aufrufen, das Datenschutzmanifest, CLI und MCP in einer isolierten Umgebung sowie Signatur und Notarisierung durch Apple.
+Der Entwickler signiert eine Zusammenfassung der Tests, Lasttests sowie Sicherheits- und Datenschutzprüfungen für dieses Installationspaket. Übersprungene Tests werden separat gezählt.
 
 Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prüfen keine verschlüsselten Inhalte und schließen Datenübertragungen in anderen Abläufen nicht aus. Eine unabhängige Zertifizierung liegt damit nicht vor.
 
-| Version | Build | Swift-Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
+| Version | Build | Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Kein Bericht veröffentlicht |
-
-Das PDF fasst beide Apps zusammen. Die ZIP-Datei enthält signierte Berichte zu dieser App.
-
-Für 0.23.0.1 stammen die Swift-Zahlen aus den letzten Testläufen. Das PDF fasst beide Apps zusammen. Das ZIP enthält die signierten Berichte zu den acht Prüfungen.
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | Kein Bericht veröffentlicht |
 
 ### Installationsdatei prüfen
 
-Lade das DMG und `veil-privacy-0.23.1.1.zip` aus demselben Release herunter. Entpacke das ZIP neben dem DMG. Es enthält signierte PDF- und JSON-Berichte, eine Komponentenliste und ein separates Prüfprogramm. Vergleiche den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Öffne im Terminal den Ordner mit `verify.py` und führe den Befehl mit Python 3.10 oder neuer aus.
+Lade DMG und `veil-privacy-0.24.2.1.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Probiere eine Änderung an einer Kopie aus
@@ -109,7 +124,9 @@ Die CLI markiert mit den eingebauten Regeln drei Dateien. Der vierte Treffer auf
 
 Mit `"$veil" --help` findest du die Befehle für Dateiauswahl, verschlüsselte Pakete, Prüfung von Vorschlägen, Berichte und Wiederherstellung. CLI und App führen getrennte Sitzungsverläufe. Die MCP-Grundkonfiguration gewährt keinen Zugriff auf beliebige Ordner.
 
-Verbinde für eine geschützte Aufgabe den Client in Guard über **Systemprüfung → MCP einrichten**. Starte den Client neu und prüfe `guard_preflight` und `veil_connected`. Im Workflow-Modus kannst du Anfragen lokal bestätigen. Für Antigravity, Claude Code, Gemini CLI oder Kiro erzeugt `veil run` eine einmalige Übergabe. Prüfe Bestätigungscode, Empfänger, maskierte Aufgabe und Dateien. Nach 120 Sekunden ohne Antwort verfällt die Anfrage. Brich unerwartete Anfragen ab.
+Öffne in Guard **Einstellungen → Systemprüfung → MCP einrichten** und richte Guard und Veil einzeln für denselben Client ein. Starte ihn neu und prüfe `guard_status` und `veil_status`. Aktiviere für die geschützte Übergabe auf beiden Servern **Geschützte Aufgaben mit Freigabe**, starte den Client neu und prüfe `guard_preflight` und `veil_connected`.
+
+Für Antigravity, Claude Code, Gemini CLI oder Kiro erzeugt `veil run` eine einmalige Übergabe. Prüfe Bestätigungscode, Empfänger, maskierte Aufgabe und Dateien. Nach 120 Sekunden ohne Antwort verfällt die Anfrage. Brich unerwartete Anfragen ab.
 
 ## Setze deine Arbeit fort
 

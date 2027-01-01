@@ -1,18 +1,20 @@
 # Veil
 
-[![Versão 0.23.1.1](badges/pt-BR/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Testes Swift 139 aprovados](badges/pt-BR/swift.svg)](#segurança-e-transparência) [![Ignorados 5](badges/pt-BR/skips.svg)](#segurança-e-transparência) [![Segurança e privacidade 8/8](badges/pt-BR/checks.svg)](#segurança-e-transparência) [![macOS Autenticado](badges/pt-BR/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Relatórios Assinados](badges/pt-BR/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![Versão 0.24.2.1](badges/pt-BR/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Testes 165 aprovados](badges/pt-BR/tests.svg)](#segurança-e-transparência) [![Ignorados 5](badges/pt-BR/skips.svg)](#segurança-e-transparência) [![Segurança e privacidade 8/8](badges/pt-BR/checks.svg)](#segurança-e-transparência) [![macOS Autenticado](badges/pt-BR/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Relatórios Assinados](badges/pt-BR/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [Verificações do desenvolvedor e histórico de versões](#segurança-e-transparência)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **Português do Brasil** · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Guia do usuário](https://suteki.github.io/veil-releases/0.23.1.1/pt-BR/)** · [Baixar para Mac](https://github.com/Suteki/veil-releases/releases) · [Notas da versão · 0.23.1.1](NOTES.pt-BR.md)
+**[Guia do usuário](https://suteki.github.io/veil/0.24.2.1/pt-BR/)** · [Baixar para Mac](https://github.com/Suteki/veil/releases) · [Notas da versão · 0.24.2.1](NOTES.pt-BR.md)
 
 O **Veil** para macOS ajuda a ocultar nomes internos e compartilhar apenas o código necessário para o agente de IA.
 
 Selecione arquivos Swift ou TypeScript de um único commit do Git. O Veil cria uma cópia separada no seu Mac e substitui os nomes de arquivos, funções e variáveis por aliases. Quando o agente retornar as edições, o Veil restaura os nomes originais para revisão. É você quem decide o que entra no repositório.
 
 Veil funciona sozinho. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) adiciona monitoramento de sessão, instantâneos e reverter.
+
+[Primeiro acesso](#comece-com-uma-verificação-de-privacidade) · [Casos práticos](#compartilhar-código-para-revisão) · [Testar o Moonpost](#tente-uma-edição-reversível) · [Veil + Guard](#proteja-a-sessão-com-o-guard) · [CLI / MCP](#terminal-e-mcp)
 
 ![Selecionando um arquivo, mascarando-o, revisando o multiplicador e preparando a entrega](media/veil-flow-pt-BR.gif)
 
@@ -24,11 +26,25 @@ Veil funciona sozinho. [AI Integrity Guard](https://github.com/Suteki/ai-integri
 
 Em um Mac com Apple Silicon e macOS 14 ou posterior, abra o DMG assinado e autenticado. Arraste o **Veil** para Aplicativos e abra-o. Na [tela inicial](media/veil-home-pt-BR.png), use a **Verificação de privacidade** antes de criar uma cópia. Para mudar o idioma, abra o menu do globo na barra de ferramentas.
 
+Se uma versão antiga não encontrar a atualização, salve os dicionários e encerre o Veil. Baixe o DMG desta versão, substitua o Veil em Aplicativos e abra o app de novo. Para as próximas atualizações, use a função integrada.
+
 - Escolha uma pasta para incluir os arquivos atuais, itens ocultos e edições locais. Escolha uma ramificação do Git local para inspecionar seus arquivos commitados. A opção de ramificação exclui edições não commitadas.
 - Adicione termos privados, como o nome do produto. Abra uma análise para revisá-la localmente. Verifique arquivos pulados e limite mesmo que a varredura não tenha encontrado nada.
 - Exporte as seções selecionadas ou o resumo como um relatório em PDF ou TXT. Leia o relatório antes de compartilhá-lo. Um check concluído não certifica o projeto como seguro.
 
 ![Quatro arquivos marcados após adicionar o Moonpost à pesquisa local](media/veil-audit-pt-BR.png)
+
+## Compartilhar código para revisão
+
+**Minhas últimas alterações incluem o nome do cliente?** Execute a [verificação de privacidade](media/veil-audit-pt-BR.png) na pasta usando o nome como termo de busca. Repita na branch. Se o nome aparecer só na pasta, pode estar em alterações locais. Confira os arquivos ignorados nas duas verificações.
+
+**A fórmula de desconto é confidencial.** Leia a [cópia mascarada](media/veil-compare-pt-BR.png). Se `0.17` revelar a taxa negociada, exclua a fórmula da seleção. Forneça ao agente um teste separado com taxas fictícias e revise também o texto da tarefa.
+
+**Preciso de duas propostas independentes.** Crie cópias separadas para [Codex e Claude Code](media/veil-agents-pt-BR.png) a partir do mesmo commit. Guarde o dicionário de cada cópia. Restaure os nomes e execute os mesmos testes nas duas propostas antes de escolher.
+
+**Um colega corrigiu o arquivo enquanto o agente trabalhava.** [Revise as alterações](media/veil-review-pt-BR.png) e salve a proposta separadamente. Compare com o arquivo atual e incorpore apenas o que falta para preservar a correção do colega.
+
+**As linhas parecem iguais. O que mudou?** Na revisão, ative **Mostrar espaços em branco**. Um ponto indica um espaço, ⇥ uma tabulação e ↵ uma quebra de linha. Confira os códigos Unicode antes de aceitar a edição. Essas marcas aparecem apenas na prévia.
 
 ## Modo offline
 
@@ -38,26 +54,25 @@ Habilite-o separadamente em cada aplicativo. Ele não isolará outros agentes, n
 
 ## Segurança e transparência
 
-O desenvolvedor executa os testes Swift e informa separadamente os testes ignorados. As oito verificações abrangem o código Swift, segredos nos arquivos e no histórico do Git, vulnerabilidades conhecidas das dependências, mudanças em chamadas sensíveis, o manifesto de privacidade, o comportamento da CLI e do MCP em ambiente isolado, a assinatura e a autenticação da Apple.
+O desenvolvedor assina um resumo dos testes, dos testes de carga e das verificações de segurança e privacidade deste instalador. Os testes ignorados são contados separadamente.
 
 As verificações do desenvolvedor abrangem apenas as compilações e os cenários indicados. Não analisam o conteúdo criptografado nem descartam transferências em outros fluxos. Não constituem uma certificação independente.
 
-| Versão | Compilação | Testes Swift · aprovados | Ignorados | Segurança e privacidade | Relatórios |
+| Versão | Compilação | Testes · aprovados | Ignorados | Segurança e privacidade | Relatórios |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Sem relatório publicado |
-
-O PDF resume os dois apps. O ZIP contém os relatórios assinados deste app.
-
-Na versão 0.23.0.1, os números do Swift vêm dos registros dos testes finais. O PDF resume os dois apps. O ZIP contém os relatórios assinados das oito verificações.
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | Sem relatório publicado |
 
 ### Verifique o instalador
 
-Baixe o DMG e `veil-privacy-0.23.1.1.zip` da mesma release. Extraia o ZIP ao lado do DMG. O diretório contém relatórios assinados em PDF e JSON, um inventário de software e um verificador independente. Confirme o print de chave pública por meio de um canal de confiança separado. No Terminal, abra o diretório contendo `verify.py` e execute este comando com Python 3.10 ou posterior.
+Baixe o DMG e o `veil-privacy-0.24.2.1.zip` da mesma versão. Extraia o ZIP em uma pasta vazia e coloque o DMG nessa pasta. Confirme a impressão digital da chave pública por outro canal confiável. Execute os comandos nessa pasta pelo Terminal. Pare se alguma verificação falhar.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Tente uma edição reversível
@@ -109,7 +124,9 @@ O exemplo do CLI utiliza as regras integradas e marca três arquivos. O quarto m
 
 Use `"$veil" --help` para seleção de escopo, pacotes criptografados, revisão de propostas, relatórios e recuperação. O CLI mantém registros de sessão separados do aplicativo. Uma configuração básica do MCP não concede acesso a pastas arbitrárias.
 
-Para proteger uma tarefa, conecte o cliente em **Verificação de integridade → Configurar MCP** no Guard. Reinicie o cliente e confira `guard_preflight` e `veil_connected`. O modo de fluxo de trabalho permite aprovar a solicitação em uma janela local. Para Antigravity, Claude Code, Gemini CLI ou Kiro, `veil run` prepara uma transferência de uso único. Confira o código, o destinatário, a tarefa mascarada e os arquivos antes de aprovar. Sem resposta, a solicitação expira em 120 segundos. Cancele solicitações inesperadas.
+No Guard, abra **Ajustes → Diagnóstico → Configurar o MCP** e configure Guard e Veil separadamente para o mesmo cliente. Reinicie o cliente e confira `guard_status` e `veil_status`. Para uma transferência protegida, ative **Tarefas protegidas com aprovação** nos dois servidores, reinicie o cliente e confira `guard_preflight` e `veil_connected`.
+
+Para Antigravity, Claude Code, Gemini CLI ou Kiro, `veil run` prepara uma transferência de uso único. Confira o código, o destinatário, a tarefa mascarada e os arquivos antes de aprovar. Sem resposta, a solicitação expira em 120 segundos. Cancele solicitações inesperadas.
 
 ## Continue após uma pausa
 

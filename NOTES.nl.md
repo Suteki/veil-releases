@@ -1,22 +1,26 @@
-# Veil 0.23.1.1
+# Veil 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/veil-releases/0.23.1.1/nl/)** · [README](README.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/veil/0.24.2.1/nl/)** · [README](README.nl.md)
 
 Veil bereedt een kopie van geselecteerde Swift- en TypeScript-bestanden uit een Git-commit. Geef de agent de gecodeerde kopie, en bekijk daarna de bewerkingen met de oorspronkelijke namen hersteld.
 
-## Nieuw in 0.23.1.1
+## Nieuw in 0.24.2.1
 
-Kies uit 15 talen in het wereldmenu. Deze update voegt Frans, Japanse, Braziliaanse Portugees, vereenvoudigd Chinees, Koreaans, Italiaans, Pools, traditioneel Chinees, Turkse, Arabische en Nederlands toe. Arabisch gebruikt een rechts-naar-links layout. Opdrachten en code behouden hun oorspronkelijke richting.
+- Veil markeert onzichtbare tekens en wijzigingen die alleen witruimte betreffen. Blader met de pijlen door bestanden en wijzigingen.
+- Kies een heel bestand of afzonderlijke wijzigingen. Bij het hernoemen van een bestand blijven het oude en het nieuwe pad samen geselecteerd.
+- Onder **Thema → Toegankelijkheid** vind je drie profielen voor kleurenblindheid en een monochroom palet. Schakel patronen in of verhoog het contrast. De voortgangsweergave volgt de instelling ‘Verminder beweging’.
+- Als je Veil opnieuw opent, ga je terug naar de actieve werkruimte. Je kunt het vernieuwen van het kluisoverzicht annuleren of het paneel sluiten zonder een schrijfbewerking te onderbreken.
+- Veil geeft alleen de eigenaar toegangsrechten tot een rapport en vervangt een bestaand bestand pas als de export gereed is. Rapporten blijven onversleuteld.
+
+Vindt een oudere versie deze update niet? Bewaar je woordenboeken en stop Veil. Download de DMG van deze versie, vervang Veil eenmalig in Apps en open de app opnieuw. Gebruik daarna de ingebouwde updater.
 
 ## Beveiligings- en privacycontroles
 
-**Swift-tests** · 139 geslaagd · 5 overgeslagen
+**Tests** · 165 geslaagd · 5 overgeslagen
 
-**Beveiliging en privacy** · 8/8 · `veil-privacy-0.23.1.1.zip`
-
-De ondertekende rapporten bevatten de Swift-testresultaten. De handleiding beschrijft de reikwijdte en de verificatie.
+**Beveiliging en privacy** · 8/8 · `veil-privacy-0.24.2.1.zip`
 
 ## Kies wat je deelt
 
@@ -44,7 +48,7 @@ De interface, waarschuwingen, rapportages, gidsen en Moonpost-demos zijn beschik
 Gebruik de gesigneerde DMG op Apple silicon met macOS 14 of nieuwer. De app gebruikt de DMG ook voor automatische updates. De ZIP bevat dezelfde app voor handmatige installatie. Om de disk image te controleren, download `SHA256SUMS` in dezelfde map en voer dan deze opdracht uit in die map.
 
 ```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.24.2.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 Geen enkele scan garandeert 100% privacy. Controleer zelf de gemaskeerde code en de opdracht voordat je ze deelt.

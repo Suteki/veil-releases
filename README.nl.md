@@ -1,18 +1,20 @@
 # Veil
 
-[![Versie 0.23.1.1](badges/nl/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift-tests 139 geslaagd](badges/nl/swift.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![Versie 0.24.2.1](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Tests 165 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [Controles door de ontwikkelaar en versiegeschiedenis](#beveiliging-en-transparantie)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/veil-releases/0.23.1.1/nl/)** · [Download voor Mac](https://github.com/Suteki/veil-releases/releases) · [Versienotities · 0.23.1.1](NOTES.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/veil/0.24.2.1/nl/)** · [Download voor Mac](https://github.com/Suteki/veil/releases) · [Versienotities · 0.24.2.1](NOTES.nl.md)
 
 Met **Veil** voor macOS maskeer je interne namen en deel je alleen de code die een AI-agent nodig heeft.
 
 Kies Swift- of TypeScript-bestanden uit een enkele Git-commit. Veil maakt een aparte kop op uw Mac aan en vervangt naam van bestanden, functies en variabelen door alias. Wanneer de agent zijn wijzigingen terugstuurt, herstelt Veil de oorspronkelijke namen voor review. U bepaalt zelf wat in de repository komt.
 
 Veil werkt op zijn eigen. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) voegt sessiecontrole, schermen en herstel toe.
+
+[Eerste gebruik](#begin-met-een-privacycontrole) · [Praktijkvoorbeelden](#code-delen-voor-beoordeling) · [Moonpost proberen](#probeer-een-herstelbare-bewerking) · [Veil + Guard](#de-sessie-beveiligen-met-guard) · [CLI / MCP](#terminal-en-mcp)
 
 ![Een bestand selecteren, het maskeren, de vermenigvuldiger controleren en een handover voorbereiden](media/veil-flow-nl.gif)
 
@@ -24,11 +26,25 @@ Veil werkt op zijn eigen. [AI Integrity Guard](https://github.com/Suteki/ai-inte
 
 Open het gesigneerde en ge-notariseerde DMG op een Mac met Apple silicon en macOS 14 of nieuwer. Sleep **Veil** naar de Applications map en open het. De [home screen](media/veil-home-nl.png) biedt een aparte **Privacy Check** voordat je een kopie maakt. Om de taal te veranderen, open je het wereldkaartmenu in de balk.
 
+Vindt een oudere versie deze update niet? Bewaar je woordenboeken en stop Veil. Download de DMG van deze versie, vervang Veil eenmalig in Apps en open de app opnieuw. Gebruik daarna de ingebouwde updater.
+
 - Kies een map om huidige bestanden, verborgen items en lokale wijzigingen te inclusief te maken. Kies een lokale Git-branch om de gecommitted bestanden te inspecteren. De optie branch neemt ongecommitted wijzigingen niet op.
 - Voeg privé-terms toe, zoals de productnaam. Open een finding om het lokaal te bekijken. Controleer geïgnoreerde bestanden en beperkingen, zelfs als de scan niets heeft opgevonden.
 - Exporteer geselecteerde secties of de samenvatting als PDF- of TXT-bericht. Lees het rapport voordat u het deelt. Een afgeronde controle garandeert niet dat het project veilig is.
 
 ![Vier bestanden gemarkeerd na het toevoegen van Moonpost aan de lokale zoekfunctie](media/veil-audit-nl.png)
+
+## Code delen voor beoordeling
+
+**Staat de klantnaam in mijn laatste wijzigingen?** Voer de [privacycontrole](media/veil-audit-nl.png) op de map uit met de klantnaam als zoekterm. Herhaal dit voor de branch. Een treffer in alleen de map kan wijzen op een lokale wijziging. Controleer beide lijsten met overgeslagen bestanden.
+
+**De kortingsformule is vertrouwelijk.** Lees de [gemaskeerde kopie](media/veil-compare-nl.png). Als `0.17` het afgesproken tarief verraadt, laat de formule dan weg. Geef de agent een aparte test met fictieve tarieven en controleer ook de opdrachttekst.
+
+**Ik wil twee onafhankelijke voorstellen.** Maak vanuit dezelfde commit aparte kopieën voor [Codex en Claude Code](media/veil-agents-nl.png). Bewaar het woordenboek bij elke kopie. Herstel de namen en voer op beide voorstellen dezelfde tests uit voordat je kiest.
+
+**Een collega heeft het bestand intussen gecorrigeerd.** [Bekijk de wijzigingen](media/veil-review-nl.png) en sla het voorstel apart op. Vergelijk het met het huidige bestand en neem alleen de ontbrekende wijziging over. Zo blijft de correctie van je collega behouden.
+
+**De regels lijken gelijk. Wat is er veranderd?** Zet bij de controle **Witruimte tonen** aan. Een punt geeft een spatie aan, ⇥ een tab en ↵ een regeleinde. Bekijk de Unicode-codes voordat je de wijziging accepteert. De tekens verschijnen alleen in de voorvertoning.
 
 ## Offline modus
 
@@ -38,26 +54,25 @@ Schakel het per app apart in. Het isolateert andere agents, browsers of systeemd
 
 ## Beveiliging en transparantie
 
-De ontwikkelaar voert de Swift-tests uit en vermeldt overgeslagen tests apart. De acht controles omvatten analyse van Swift-code, geheimen in bestanden en de Git-geschiedenis, bekende kwetsbaarheden in afhankelijkheden, wijzigingen in gevoelige aanroepen, het privacymanifest, het gedrag van CLI en MCP in isolatie en de ondertekening en notarisatie door Apple.
+De ontwikkelaar ondertekent een samenvatting van de tests, belastingstests en beveiligings- en privacycontroles voor dit installatiebestand. Overgeslagen tests worden apart geteld.
 
 Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scenario’s. De inhoud van versleuteld verkeer is niet onderzocht. Gegevensoverdracht in andere situaties blijft mogelijk. De resultaten vormen geen onafhankelijke certificering.
 
-| Versie | Build | Swift-tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
+| Versie | Build | Tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Geen rapport gepubliceerd |
-
-De PDF vat beide apps samen. Het ZIP-bestand bevat de ondertekende rapporten voor deze app.
-
-Voor 0.23.0.1 komen de Swift-aantallen uit de laatste testlogboeken. De PDF vat beide apps samen. Het ZIP-bestand bevat de ondertekende rapporten van de acht controles.
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | Geen rapport gepubliceerd |
 
 ### Installeer de installer
 
-Download de DMG en `veil-privacy-0.23.1.1.zip` uit dezelfde release. Extraheer de ZIP naast de DMG. De map bevat ondertekende PDF- en JSON rapporten, een softwareinventaris en een standalone-verificator. Controleer de openbare sleutelfingerprint via een apart betrouwbare kanal. In Terminal, open de map die `verify.py` bevat en voer deze opdracht uit met Python 3.10 of nieuwer.
+Download de DMG en de `veil-privacy-0.24.2.1.zip` van dezelfde versie. Pak de ZIP uit in een lege map en zet de DMG in die map. Controleer de vingerafdruk van de openbare sleutel via een ander vertrouwd kanaal. Voer de opdrachten in die map uit in Terminal. Stop als een controle mislukt.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Probeer een herstelbare bewerking
@@ -109,7 +124,9 @@ De CLI-voorbeeld gebruikt de ingebouwde regels en flags drie bestanden. De vierd
 
 Gebruik `"$veil" --help` voor het kiezen van de scope, geëncrypteerde pakketten, het bekijken van voorstellen, rapporteren en herstel. De CLI houdt aparte sessiegegevens op van de app. Een basisconfiguratie van MCP biedt geen toegang tot willekeurige mappen.
 
-Voor een beveiligde taak, verbind de client via Guard’s **Health Check → Set up MCP**, herstart de client en controleer `guard_preflight` en `veil_connected`. Workflow modus ondersteunt een lokale goedkeuringstijd. Voor Antigravity, Claude Code, Gemini CLI of Kiro, `veil run` maakt een éénmalige overdracht. Controleer de code, ontvanger, geïmplementeerde taak en bestanden voordat je goedgekeurd. Een onbeantwoorde prompt verloopt na 120 seconden. Annuleer een onverwachte aanvraag.
+Open **Instellingen → Statuscontrole → MCP instellen** in Guard en configureer Guard en Veil afzonderlijk voor dezelfde client. Herstart de client en controleer `guard_status` en `veil_status`. Schakel voor de beveiligde overdracht **Beveiligde taken met goedkeuring** op beide servers in, herstart de client en controleer `guard_preflight` en `veil_connected`.
+
+Voor Antigravity, Claude Code, Gemini CLI of Kiro, `veil run` maakt een éénmalige overdracht. Controleer de code, ontvanger, geïmplementeerde taak en bestanden voordat je goedgekeurd. Een onbeantwoorde prompt verloopt na 120 seconden. Annuleer een onverwachte aanvraag.
 
 ## Doorgaan na een pauze
 

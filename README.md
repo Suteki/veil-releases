@@ -1,18 +1,20 @@
 # Veil
 
-[![Release 0.23.1.1](badges/en/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift tests 139 passed](badges/en/swift.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![Release 0.24.2.1](badges/en/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Tests 165 passed](badges/en/tests.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [Developer checks and release history](#security-and-transparency)
 
 **English** · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[User guide](https://suteki.github.io/veil-releases/0.23.1.1/en/)** · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.23.1.1](NOTES.md)
+**[User guide](https://suteki.github.io/veil/0.24.2.1/en/)** · [Download for Mac](https://github.com/Suteki/veil/releases) · [Release notes · 0.24.2.1](NOTES.md)
 
 **Veil** is a macOS app that helps you mask internal names and share only the code an AI agent needs.
 
 Select Swift or TypeScript files from a single Git commit. Veil creates a separate copy on your Mac and replaces file, function and variable names with aliases. When the agent returns its edits, Veil restores the original names for review. You decide what goes into the repository.
 
 Veil works on its own. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) adds session monitoring, snapshots and rollback.
+
+[First run](#start-with-a-privacy-check) · [Everyday tasks](#sharing-code-for-review) · [Try Moonpost](#try-one-reversible-edit) · [Veil + Guard](#protect-the-session-with-guard) · [CLI / MCP](#terminal-and-mcp)
 
 ![Selecting one file, masking it, reviewing the multiplier and preparing a handoff](media/veil-flow-en.gif)
 
@@ -24,11 +26,25 @@ Veil works on its own. [AI Integrity Guard](https://github.com/Suteki/ai-integri
 
 Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later. Drag **Veil** into Applications and open it. The [home screen](media/veil-home-en.png) offers a separate **Privacy Check** before you create a copy. To change the language, open the globe menu in the toolbar.
 
+If an older Veil cannot find this release, save your dictionaries and quit Veil. Download the DMG here, replace Veil in Applications once and reopen it. Use the built-in updater next time.
+
 - Choose a folder to include current files, hidden items and local edits. Choose a local Git branch to inspect its committed files. The branch option leaves uncommitted edits out.
 - Add private terms such as the product name. Open a finding to review it locally. Inspect skipped files and limits even if the scan found nothing.
 - Export selected sections or the summary as a PDF or TXT report. Read the report before sharing it. A completed check does not certify the project as safe.
 
 ![Four files flagged after adding Moonpost to the local search](media/veil-audit-en.png)
+
+## Sharing code for review
+
+**Did my last edit expose a client name?** Run a [privacy check](media/veil-audit-en.png) on the folder with the client name as a search term. Repeat on the branch. A match only in the folder may be an uncommitted change. Check skipped files in both scans.
+
+**A discount formula is confidential.** Read the [masked copy](media/veil-compare-en.png). If `0.17` still reveals a negotiated rate, exclude the file containing it. Give the agent a separate test with fictional rates and review the task text too.
+
+**I need two independent reviews.** Create separate copies for [Codex and Claude Code](media/veil-agents-en.png) from one commit. Keep each dictionary with its copy. Restore the names and run the same tests on both proposals before choosing one.
+
+**A teammate fixed the file while the agent was working.** [Review the edits](media/veil-review-en.png) and save the proposal separately. Compare it with the latest file and bring over just the missing change. The teammate’s fix stays in place.
+
+**The lines look identical. What changed?** In the review, turn on **Show whitespace**. A dot marks a space, ⇥ a tab and ↵ a line break. Check any Unicode codes before accepting the edit. These marks appear only in the preview.
 
 ## Offline mode
 
@@ -38,26 +54,25 @@ Enable it separately in each app. It does not isolate other agents, browsers or 
 
 ## Security and transparency
 
-The developer runs the Swift tests and reports skips separately. Eight checks cover Swift analysis, secrets in the source tree and Git history, dependency advisories, changes to sensitive calls, the privacy manifest, isolated CLI and MCP behavior, and Apple signing and notarization.
+The developer signs a summary of test counts, stress tests, security and privacy checks for this installer. Skipped tests are counted separately.
 
 These developer checks cover the listed builds and scenarios. They cannot rule out data transfers in other workflows or inspect encrypted traffic. No independent certification is implied.
 
-| Release | Build | Swift tests · passed | Skipped | Security & privacy | Reports |
+| Release | Build | Tests · passed | Skipped | Security & privacy | Reports |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | No published report |
-
-The PDF summarizes both apps. The ZIP contains signed reports for this app.
-
-For 0.23.0.1 the Swift counts come from the final test logs. The PDF combines both apps. The ZIP contains signed reports on all eight checks.
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | No published report |
 
 ### Verify the installer
 
-Download the DMG and `veil-privacy-0.23.1.1.zip` from the same release. Extract the ZIP beside the DMG. The folder contains signed PDF and JSON reports, a software inventory and a standalone verifier. Confirm the public key fingerprint through a separate trusted channel. In Terminal, open the folder containing `verify.py` and run this command with Python 3.10 or later.
+Download the DMG and `veil-privacy-0.24.2.1.zip` for the same release. Extract the ZIP into an empty folder and put the DMG in that folder. Confirm the public key fingerprint through a separate trusted channel. Run the commands there in Terminal. If any check fails, stop.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
 ## Try one reversible edit
@@ -109,7 +124,9 @@ The CLI example uses the built-in rules and flags three files. The fourth match 
 
 Use `"$veil" --help` for scope selection, encrypted packages, reviewing proposals, reporting and recovery. The CLI keeps separate session records from the app. A basic MCP configuration does not grant access to arbitrary folders.
 
-For a protected task, connect the client through Guard’s **Health Check → Set up MCP**, restart the client and check `guard_preflight` and `veil_connected`. Workflow mode supports a local approval window. For Antigravity, Claude Code, Gemini CLI or Kiro, `veil run` creates a one-time handoff. Check the code, recipient, masked task and files before approving. An unanswered prompt expires after 120 seconds. Cancel an unexpected request.
+In Guard, open **Settings → Health Check → Set up MCP** and configure Guard and Veil separately for the same client. Restart it and check `guard_status` and `veil_status`. For a protected handoff, enable **Protected tasks with approval** on both servers, restart the client and check `guard_preflight` and `veil_connected`.
+
+For Antigravity, Claude Code, Gemini CLI or Kiro, `veil run` creates a one-time handoff. Check the code, recipient, masked task and files before approving. An unanswered prompt expires after 120 seconds. Cancel an unexpected request.
 
 ## Continue after a break
 

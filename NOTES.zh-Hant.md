@@ -1,22 +1,26 @@
-# Veil 0.23.1.1
+# Veil 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · **繁體中文** · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[使用手冊](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hant/)** · [README](README.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/veil/0.24.2.1/zh-Hant/)** · [README](README.zh-Hant.md)
 
 Veil 會為選取的 Swift 與 TypeScript 檔案從一個 Git 提交中製作一份複製檔。將遮罩後的複製檔提供給代理，然後以原始檔名恢復的方式審查其編輯內容。
 
-## 0.23.1.1 重磅升級！
+## 0.24.2.1 更新內容
 
-於全球選單中選擇 15 種語言。本次更新新增法語、日語、巴西葡萄牙語、簡體中文、韓語、義大利語、波蘭語、傳統中文、土耳其語、阿拉伯語及荷蘭語。阿拉伯語使用由右至左的排版，命令與程式碼則維持原始方向。
+- 審閱時會標示隱藏字元及只變更空白的地方。可用箭頭在檔案或修改位置之間移動。
+- 可選取整個檔案或個別修改區塊。重新命名檔案時，新舊路徑會一併選取。
+- 在 **主題 → 輔助使用** 中可選擇三種適合不同色覺的配色或單色模式。可以啟用圖樣或提高對比。進度指示器會遵循 macOS 的「減少動態效果」設定。
+- 再次開啟 Veil 會回到目前的工作區。可以取消保管庫畫面的重新整理或關閉面板，資料寫入作業不會中斷。
+- 報告的存取權限僅授予擁有者。Veil 在匯出完成後才會取代原有檔案。報告不會加密。
+
+若舊版找不到此次更新，請儲存字典並結束 Veil。下載此版本的 DMG，取代「應用程式」中的 Veil 並重新開啟。往後可使用 App 內建的更新功能。
 
 ## 安全性與隱私權檢查
 
-**Swift 測試** · 139 項通過 · 5 已略過
+**測試** · 165 項通過 · 5 已略過
 
-**安全性與隱私權** · 8/8 · `veil-privacy-0.23.1.1.zip`
-
-已簽署的報告包含 Swift 測試統計資料。檢查範圍與驗證方式請參閱指南。
+**安全性與隱私權** · 8/8 · `veil-privacy-0.24.2.1.zip`
 
 ## 選擇要分享的內容
 
@@ -44,7 +48,7 @@ Veil 會為選取的 Swift 與 TypeScript 檔案從一個 Git 提交中製作一
 使用已簽署的 DMG 檔案於 Apple Silicon 與 macOS 14 或更新版本上。該應用程式亦會使用 DMG 檔案進行自動更新。ZIP 檔案則包含相同應用程式，供手動安裝使用。若要驗證磁碟映像，請將 `SHA256SUMS` 下載至相同資料夾內，並在該資料夾中執行下列指令。
 
 ```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.24.2.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 掃描無法 100% 保證隱私安全。分享前，請親自檢查遮罩後的程式碼與工作說明。

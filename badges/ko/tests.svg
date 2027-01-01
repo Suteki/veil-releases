@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="22" role="img" aria-label="테스트 165 개 통과">
+<title>테스트 165 개 통과</title>
+<clipPath id="corners"><rect width="135" height="22" rx="5"/></clipPath>
+<g clip-path="url(#corners)">
+<rect width="135" height="22" fill="#374353"/>
+<rect x="55" width="80" height="22" fill="#167444"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
+<text x="27.5" y="15">테스트</text>
+<text x="95" y="15" font-weight="bold">165 개 통과</text>
+</g></svg>

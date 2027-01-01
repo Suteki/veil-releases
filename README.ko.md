@@ -1,18 +1,20 @@
 # Veil
 
-[![버전 0.23.1.1](badges/ko/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift 테스트 139 개 통과](badges/ko/swift.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+[![버전 0.24.2.1](badges/ko/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![테스트 165 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
 
 [개발자 검사 및 출시 이력](#보안-및-투명성)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · **한국어** · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[사용 설명서](https://suteki.github.io/veil-releases/0.23.1.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/veil-releases/releases) · [릴리스 노트 · 0.23.1.1](NOTES.ko.md)
+**[사용 설명서](https://suteki.github.io/veil/0.24.2.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/veil/releases) · [릴리스 노트 · 0.24.2.1](NOTES.ko.md)
 
 **Veil** 은 내부 이름을 가리고 AI 에이전트에 필요한 코드만 공유할 수 있도록 돕는 macOS 앱입니다.
 
 하나의 Git 커밋에서 Swift 또는 TypeScript 파일을 선택합니다. Veil은 맥북에 별도의 복사본을 생성하고, 파일, 함수, 변수 이름을 암호화된 암호명(aliases)으로 대체합니다. 에이전트가 수정 내용을 다시 전송할 때, Veil은 원래 이름으로 이름을 복원하여 검토할 수 있도록 합니다. 어떤 내용이 저장소에 들어가야 할지 당신이 결정합니다.
 
 Veil는 자체적으로 작동합니다. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard)는 세션 모니터링, 스토리지 및 롤백 기능을 추가합니다.
+
+[첫 실행](#개인정보-점검부터-시작하세요) · [사용 사례](#검토용-코드-공유) · [Moonpost 체험](#되돌릴-수-있는-편집-실습) · [Veil + Guard](#세션을-guard로-보호하세요) · [CLI / MCP](#터미널-및-mcp)
 
 ![하나의 파일을 선택하고 마스킹, 증가율 확인 및 손over 준비](media/veil-flow-ko.gif)
 
@@ -24,11 +26,25 @@ Veil는 자체적으로 작동합니다. [AI Integrity Guard](https://github.com
 
 Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를 여세요. **Veil**을 응용 프로그램 폴더로 드래그한 뒤 실행하세요. [홈 화면](media/veil-home-ko.png)에서 복사본을 만들기 전에 **개인정보 보호 검사**를 따로 실행할 수 있습니다. 언어는 도구 막대의 지구본 메뉴에서 변경하세요.
 
+이전 버전에서 업데이트를 찾지 못하면 사전을 저장하고 Veil을 종료하세요. 이번 릴리스의 DMG를 내려받아 응용 프로그램 폴더의 Veil을 교체하고 다시 여세요. 다음부터는 앱 내 업데이트를 이용하세요.
+
 - 현재 파일, 숨겨진 항목 및 로컬 편집을 포함할 폴더를 선택합니다. 로컬 Git 브랜치를 선택하여 그 브랜치에 커밋된 파일을 검토할 수 있습니다. 브랜치 옵션은 아직 커밋되지 않은 편집을 제외합니다.
 - 개인적인 용어(예: 제품 이름)를 추가합니다. 발견을 열어 로컬에서 검토합니다. 건너뛴 파일과 제한을 확인하여 스캔 결과가 없더라도 이를 확인합니다.
 - 선택한 섹션 또는 요약을 PDF 또는 TXT 보고서로 내보냅니다. 보고서를 공유하기 전에 반드시 읽어보십시오. 완료된 점검은 프로젝트가 안전하다고 보증하지 않습니다.
 
 ![네 가지 파일이 Moonpost를 로컬 검색에 추가한 후 표시됨](media/veil-audit-ko.png)
+
+## 검토용 코드 공유
+
+**최근 수정한 코드에 고객 이름이 있나요?** 고객 이름을 검색어로 추가하고 폴더에서 [개인정보 점검](media/veil-audit-ko.png)을 실행한 다음 브랜치도 점검하세요. 폴더에서만 발견되면 아직 커밋하지 않은 변경일 수 있습니다. 두 검사에서 건너뛴 파일도 확인하세요.
+
+**할인 계산식은 기밀입니다.** [마스킹된 사본](media/veil-compare-ko.png)에서 `0.17`이 계약 할인율을 드러낸다면 계산식을 제외하세요. 가상의 할인율로 별도 테스트를 만들어 에이전트에 제공하고 작업 설명도 검토하세요.
+
+**독립적인 제안 두 개가 필요합니다.** 같은 커밋에서 [Codex와 Claude Code](media/veil-agents-ko.png)용 사본을 따로 만들고 사본별 사전을 보관하세요. 원래 이름을 복원하고 두 제안에 같은 테스트를 실행한 후 선택하세요.
+
+**에이전트가 작업하는 동안 동료가 파일을 수정했습니다.** [변경 사항을 검토](media/veil-review-ko.png)하고 제안을 별도로 저장하세요. 최신 파일과 비교해 빠진 변경만 반영하면 동료의 수정 사항을 유지할 수 있습니다.
+
+**두 줄이 똑같아 보이는데 무엇이 바뀌었나요?** 검토 화면에서 **공백 표시** 옵션을 켜세요. 점은 공백, ⇥는 탭, ↵는 줄바꿈을 나타냅니다. 변경을 승인하기 전에 유니코드 값을 확인하세요. 이 기호는 미리 보기에만 표시됩니다.
 
 ## 오프라인 모드
 
@@ -38,29 +54,28 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 
 ## 보안 및 투명성
 
-개발자가 Swift 테스트를 실행하고 건너뛴 테스트 수를 별도로 표시합니다. 8개 검사 항목은 Swift 코드 분석, 소스 파일과 Git 기록에 남은 비밀 정보, 의존성의 알려진 취약점, 민감한 API 호출의 변경 사항, 개인정보 보호 매니페스트, 격리 환경에서의 CLI 및 MCP 동작, Apple 서명 및 공증을 포함합니다.
+개발자가 이 설치 파일의 테스트 통계, 부하 테스트, 보안 및 개인정보 보호 검사 결과 요약에 서명합니다. 건너뛴 테스트는 별도로 집계합니다.
 
 개발자 검사는 명시된 빌드와 시나리오에 한정됩니다. 암호화된 통신 내용은 검사하지 않았으며 다른 작업에서 데이터가 전송될 가능성을 배제할 수 없습니다. 독립 기관의 인증을 의미하지 않습니다.
 
-| 버전 | 빌드 | Swift 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
+| 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
-| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
-| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
-| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | 공개된 보고서 없음 |
-
-PDF는 두 앱의 결과를 요약합니다. ZIP에는 이 앱의 서명된 보고서가 들어 있습니다.
-
-0.23.0.1의 Swift 테스트 수는 최종 테스트 로그를 기준으로 합니다. PDF에는 두 앱의 결과가 요약되어 있으며 ZIP에는 8개 검사의 서명된 보고서가 들어 있습니다.
+| [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
+| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
+| 0.22.1 | 36 | · | · | · | 공개된 보고서 없음 |
 
 ### 설치 프로그램을 확인하세요
 
-DMG 및 `veil-privacy-0.23.1.1.zip`를 같은 릴리스에서 다운로드하세요. ZIP 파일을 DMG 옆에 추출하세요. 폴더에는 서명된 PDF 및 JSON 보고서, 소프트웨어 목록, 그리고 자체 검증 도구가 포함되어 있습니다. 공개 키 식별자에 대해 별도의 신뢰할 수 있는 채널을 통해 확인하세요. 터미널에서 `verify.py`를 포함하는 폴더를 열고, Python 3.10 이상으로 다음 명령을 실행하세요.
+동일한 버전의 DMG와 `veil-privacy-0.24.2.1.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
+openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
+shasum -a 256 -c SHA256SUMS
 ```
 
-## 하나의 역전편집을 시도하세요
+## 되돌릴 수 있는 편집 실습
 
 작업은 Moonpost 항공기의 연료 보유량을 5%에서 8%로 증가시키는 것입니다. 에이전트는 `Reserve.swift` 파일만 필요합니다. 연락 정보 및 배치 주소는 복사본에 포함시키지 않습니다.
 
@@ -109,7 +124,9 @@ CLI 예제는 내장된 규칙과 3개의 파일을 사용합니다. 스크린�
 
 `"$veil" --help`를 사용하여 범위 선택, 암호화된 패키지, 제안 검토, 보고 및 복구 기능을 확인할 수 있습니다. CLI는 앱과 별도로 세션 기록을 유지합니다. 기본적인 MCP 설정은 임의의 폴더에 접근할 수 있는 권한을 부여하지 않습니다.
 
-보호된 작업을 위해 클라이언트를 **Health Check → MCP 설정**을 통해 Guard에 연결하고, 클라이언트를 다시 시작한 후 `guard_preflight` 및 `veil_connected`를 확인합니다. 워크플로우 모드는 로컬 승인 윈도우를 지원합니다. Antigravity, Claude Code, Gemini CLI 또는 Kiro에서 `veil run` 명령은 일회성 전달을 생성합니다. 승인 전 코드, 수신자, 가려진 작업 및 파일을 확인하세요. 응답이 없으면 120초 후에 프롬프트가 만료됩니다. 예상치 못한 요청은 취소할 수 있습니다.
+Guard의 **설정 → 상태 점검 → MCP 설정**에서 같은 클라이언트에 Guard와 Veil을 각각 설정하세요. 클라이언트를 다시 시작하고 `guard_status`와 `veil_status`를 확인하세요. 보호된 인계를 위해 양쪽 서버에서 **승인 기반 보호 작업** 옵션을 켜고 클라이언트를 다시 시작한 다음 `guard_preflight`와 `veil_connected`를 확인하세요.
+
+Antigravity, Claude Code, Gemini CLI 또는 Kiro에서 `veil run` 명령은 일회성 전달을 생성합니다. 승인 전 코드, 수신자, 가려진 작업 및 파일을 확인하세요. 응답이 없으면 120초 후에 프롬프트가 만료됩니다. 예상치 못한 요청은 취소할 수 있습니다.
 
 ## 휴식 후 계속하기
 

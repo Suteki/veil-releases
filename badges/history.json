@@ -2,6 +2,13 @@
   "app": "veil",
   "releases": [
     {
+      "build": "61",
+      "checks": 8,
+      "passed": 165,
+      "skipped": 5,
+      "version": "0.24.2.1"
+    },
+    {
       "build": "42",
       "checks": 8,
       "passed": 139,

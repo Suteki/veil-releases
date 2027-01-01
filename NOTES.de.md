@@ -1,22 +1,26 @@
-# Veil 0.23.1.1
+# Veil 0.24.2.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · **Deutsch** · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/veil-releases/0.23.1.1/de/)** · [README](README.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/veil/0.24.2.1/de/)** · [README](README.de.md)
 
 Veil erstellt eine Kopie ausgewählter Swift- und TypeScript-Dateien aus einem Git-Commit. Gib die maskierte Kopie an einen Agenten weiter und prüfe seine Änderungen mit den ursprünglichen Namen.
 
-## Neu in 0.23.1.1
+## Neu in 0.24.2.1
 
-Im Globusmenü stehen jetzt 15 Sprachen zur Auswahl. Neu sind Französisch, Japanisch, brasilianisches Portugiesisch, vereinfachtes Chinesisch, Koreanisch, Italienisch, Polnisch, traditionelles Chinesisch, Türkisch, Arabisch und Niederländisch. Die arabische Oberfläche läuft von rechts nach links. Befehle und Code behalten ihre Leserichtung.
+- Veil markiert unsichtbare Zeichen und Änderungen, die nur Leerraum betreffen. Mit den Pfeilen wechselst du zwischen Dateien und Änderungen.
+- Wähle ganze Dateien oder einzelne Abschnitte. Bei einer Umbenennung bleiben alter und neuer Pfad zusammen ausgewählt.
+- Unter **Design → Bedienungshilfen** findest du drei Profile für Farbsehschwächen und eine monochrome Palette. Aktiviere Muster oder erhöhe den Kontrast. Fortschrittsanzeigen beachten die Systemeinstellung „Bewegung reduzieren“.
+- Ein erneuter Start öffnet den aktiven Arbeitsbereich. Du kannst die Aktualisierung der Tresoransicht abbrechen oder das Fenster schließen. Schreibvorgänge bleiben davon unberührt.
+- Veil beschränkt die Zugriffsrechte auf den Eigentümer und ersetzt vorhandene Berichte erst nach abgeschlossenem Export. Die Berichte bleiben unverschlüsselt.
+
+Falls eine ältere Version dieses Update nicht findet, sichere die Wörterbücher und beende Veil. Lade das DMG dieser Version, ersetze Veil einmalig unter „Programme“ und öffne es erneut. Nutze danach die integrierte Aktualisierung.
 
 ## Sicherheit und Datenschutz
 
-**Swift-Tests** · 139 bestanden · 5 übersprungen
+**Tests** · 165 bestanden · 5 übersprungen
 
-**Sicherheit & Datenschutz** · 8/8 · `veil-privacy-0.23.1.1.zip`
-
-Die signierten Berichte enthalten die Swift-Ergebnisse. Umfang und Prüfung stehen in der Anleitung.
+**Sicherheit & Datenschutz** · 8/8 · `veil-privacy-0.24.2.1.zip`
 
 ## Entscheide, was du weitergibst
 
@@ -44,7 +48,7 @@ Oberfläche, Warnungen, Berichte, Anleitungen und Moonpost-Demos sind in allen 1
 Öffne das signierte DMG auf einem Mac mit Apple-Chip und macOS 14 oder neuer. Automatische Updates verwenden das DMG. Das ZIP enthält dieselbe App für die manuelle Installation. Lade zur Prüfung des Images die Datei `SHA256SUMS` in denselben Ordner und führe dort diesen Befehl aus.
 
 ```sh
-grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.24.2.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 Keine automatische Prüfung garantiert vollständigen Datenschutz. Lies den maskierten Code und die Aufgabe vor der Weitergabe selbst durch.
