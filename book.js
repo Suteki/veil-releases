@@ -71,7 +71,7 @@ function show(focus) {
 show(false);
 addEventListener('scroll',onScroll,{passive:true});
 addEventListener('hashchange',()=>show(true));
-addEventListener('pageshow',()=>{ $('#lang').value=root.lang; $('#version').value=root.dataset.version; });
+addEventListener('pageshow',()=>{ $('#lang').value=root.lang; });
 menu.onclick=()=>drawer(!document.body.classList.contains('drawer'));
 narrow.addEventListener('change',()=>drawer(false));
 $('#scrim').onclick=()=>drawer(false);
@@ -80,16 +80,11 @@ $('#theme').onclick=()=>{
   root.dataset.theme=theme;
   try { localStorage.setItem('suteki-docs-theme',theme); } catch {}
 };
-for (const picker of [$('#lang'),$('#version')]) {
-  picker.onchange=()=>{
-    const key=location.hash.slice(1) || 'overview';
-    const v=$('#version').value;
-    const valid=chapters.some(c => c.id===key.split('--')[0]) &&
-      !(v==='0.22.1' && ['offline','v-updates'].includes(key.split('--')[0])) &&
-      !(['0.22.1','0.23.0.1','0.23.1.1'].includes(v) && ['replay','review-changes','accessibility'].includes(key.split('--')[0]));
-    location.assign('../../'+v+'/'+$('#lang').value+'/#'+(valid?key:'overview'));
-  };
-}
+$('#lang').onchange=()=>{
+  const key=location.hash.slice(1) || 'overview';
+  const valid=chapters.some(c => c.id===key.split('--')[0]);
+  location.assign('../'+$('#lang').value+'/#'+(valid?key:'overview'));
+};
 for(const button of $$('.print'))button.onclick=()=>{drawer(false);window.print();};
 for (const dialog of $$('dialog')) {
   dialog.querySelector('[data-close]').onclick=()=>dialog.close();

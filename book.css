@@ -28,7 +28,7 @@ header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px
 .choose{position:relative;white-space:nowrap;padding:0 10px}
 select{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
 .down,.external{width:14px;height:14px;color:var(--muted)}
-.version{border-radius:20px;background:var(--surface);min-height:31px;gap:5px;font-size:13px;font-variant-numeric:tabular-nums;padding-inline:13px 9px}
+.version{display:inline-flex;align-items:center;white-space:nowrap;border-radius:20px;background:var(--surface);min-height:31px;font-size:13px;font-variant-numeric:tabular-nums;padding-inline:12px}
 #find{margin-inline-start:auto;background:var(--surface);border:1px solid var(--rule);color:var(--muted);font-weight:430;padding:0 10px 0 13px;min-width:clamp(205px,20vw,325px);text-align:start;justify-content:flex-start}
 #find:hover{border-color:var(--muted)}
 kbd{background:var(--paper);font:500 12px system-ui;padding:2px 6px;border-radius:5px;border:1px solid var(--rule);margin-inline-start:auto;white-space:nowrap}
@@ -72,8 +72,7 @@ h3{font-size:1.33em;letter-spacing:-.022em;line-height:1.33;margin-top:1.7em;scr
 .text li p+p{margin-top:.75em}
 .lead p{font-size:clamp(19px,1.47vw,24px);font-weight:450;letter-spacing:-.019em;line-height:1.45}
 .lead strong{font-weight:inherit}
-.legacy,.archived,.text blockquote{padding:14px 17px;background:var(--surface);border-radius:12px;font-size:.9em;display:flex;gap:10px;align-items:flex-start}
-.archived .i{margin-top:3px;color:var(--accent)}
+.text blockquote{padding:14px 17px;background:var(--surface);border-radius:12px;font-size:.9em;display:flex;gap:10px;align-items:flex-start}
 .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:13px;margin:25px 0 30px!important}
 .ctas a{font-size:15px;line-height:1.4;border-radius:10px;font-weight:590;min-height:42px;padding:10px 17px;border:1px solid var(--rule)}
 .ctas .primary{color:white;background:var(--cta);border-color:transparent}
@@ -134,7 +133,7 @@ dialog::backdrop{background:#090f1e80;backdrop-filter:blur(4px)}
   #find span,#find kbd,.lang .down{display:none}
   .choose.lang{padding:0;min-width:36px;font-size:17px}
   .brand img{width:32px;height:32px;margin:0}.brand{font-size:16px;gap:5px}
-  .version{padding:0 8px;font-size:12px;gap:3px}
+  .version{padding:0 8px;font-size:12px}
   main{padding:29px 0 55px}
   nav{display:none;position:fixed;inset-inline-start:0;margin:0;width:min(86vw,340px);background:var(--paper);z-index:4;padding:25px 14px 40px}
   .drawer nav{display:block}.drawer #scrim{display:block;position:fixed;inset:var(--bar) 0 0;background:#04081870;z-index:3}
