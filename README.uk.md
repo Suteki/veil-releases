@@ -6,7 +6,7 @@
 
 [English](README.md) · **Українська** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Завантажити для Mac](https://github.com/Suteki/veil-releases/releases) · [Про випуск 0.23.1.1](NOTES.uk.md)
+**[Посібник користувача](https://suteki.github.io/veil-releases/0.23.1.1/uk/)** · [Завантажити для Mac](https://github.com/Suteki/veil-releases/releases) · [Про випуск 0.23.1.1](NOTES.uk.md)
 
 **Veil** для macOS допомагає приховати внутрішні назви проєкту й передати ШІ-агенту лише потрібну частину коду.
 

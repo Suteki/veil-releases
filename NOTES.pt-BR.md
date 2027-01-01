@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · **Português do Brasil** · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[Guia e demonstração](README.pt-BR.md)
+**[Guia do usuário](https://suteki.github.io/veil-releases/0.23.1.1/pt-BR/)** · [README](README.pt-BR.md)
 
 Veil prepara uma cópia mascarada de arquivos Swift e TypeScript selecionados a partir de um commit do Git. Forneça a cópia mascarada ao agente, depois revise as edições com os nomes originais restaurados.
 

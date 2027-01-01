@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Télécharger pour Mac](https://github.com/Suteki/veil-releases/releases) · [Notes de version · 0.23.1.1](NOTES.fr.md)
+**[Guide d’utilisation](https://suteki.github.io/veil-releases/0.23.1.1/fr/)** · [Télécharger pour Mac](https://github.com/Suteki/veil-releases/releases) · [Notes de version · 0.23.1.1](NOTES.fr.md)
 
 **Veil** pour macOS masque les noms internes de votre projet et vous permet de ne partager avec un agent IA que le code dont il a besoin.
 

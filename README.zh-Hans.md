@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · **简体中文** · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[下载 Mac 版](https://github.com/Suteki/veil-releases/releases) · [发行说明 · 0.23.1.1](NOTES.zh-Hans.md)
+**[使用手册](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/veil-releases/releases) · [发行说明 · 0.23.1.1](NOTES.zh-Hans.md)
 
 **Veil** 是一款 macOS 应用，可隐藏项目中的内部名称，让你只与 AI 智能体共享它需要的代码。
 

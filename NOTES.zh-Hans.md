@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · **简体中文** · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[指南与演示](README.zh-Hans.md)
+**[使用手册](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hans/)** · [README](README.zh-Hans.md)
 
 Veil 为选定的 Swift 和 TypeScript 文件从一个 Git 提交中准备一份副本。向代理提供掩码版本，然后使用原始文件名恢复，审查其修改内容。
 

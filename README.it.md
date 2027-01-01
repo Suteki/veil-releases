@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · **Italiano** · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Scarica per Mac](https://github.com/Suteki/veil-releases/releases) · [Note di rilascio · 0.23.1.1](NOTES.it.md)
+**[Guida utente](https://suteki.github.io/veil-releases/0.23.1.1/it/)** · [Scarica per Mac](https://github.com/Suteki/veil-releases/releases) · [Note di rilascio · 0.23.1.1](NOTES.it.md)
 
 **Veil** per macOS ti aiuta a mascherare i nomi interni e a condividere solo il codice che serve all’agente IA.
 

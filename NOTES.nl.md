@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · **Nederlands**
 
-[Handleiding en demo](README.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/veil-releases/0.23.1.1/nl/)** · [README](README.nl.md)
 
 Veil bereedt een kopie van geselecteerde Swift- en TypeScript-bestanden uit een Git-commit. Geef de agent de gecodeerde kopie, en bekijk daarna de bewerkingen met de oorspronkelijke namen hersteld.
 

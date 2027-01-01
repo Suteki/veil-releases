@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · **繁體中文** · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[指南與示範](README.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/veil-releases/0.23.1.1/zh-Hant/)** · [README](README.zh-Hant.md)
 
 Veil 會為選取的 Swift 與 TypeScript 檔案從一個 Git 提交中製作一份複製檔。將遮罩後的複製檔提供給代理，然後以原始檔名恢復的方式審查其編輯內容。
 

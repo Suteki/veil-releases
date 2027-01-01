@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Mac için indir](https://github.com/Suteki/veil-releases/releases) · [Sürüm notları · 0.23.1.1](NOTES.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/veil-releases/0.23.1.1/tr/)** · [Mac için indir](https://github.com/Suteki/veil-releases/releases) · [Sürüm notları · 0.23.1.1](NOTES.tr.md)
 
 **Veil**, dahili adları maskelemenize ve yalnızca yapay zekâ ajanının ihtiyaç duyduğu kodu paylaşmanıza yardımcı olan bir macOS uygulamasıdır.
 

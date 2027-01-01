@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · **Polski** · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Pobierz na Maca](https://github.com/Suteki/veil-releases/releases) · [Informacje o wydaniu · 0.23.1.1](NOTES.pl.md)
+**[Podręcznik użytkownika](https://suteki.github.io/veil-releases/0.23.1.1/pl/)** · [Pobierz na Maca](https://github.com/Suteki/veil-releases/releases) · [Informacje o wydaniu · 0.23.1.1](NOTES.pl.md)
 
 **Veil** to aplikacja na macOS, która pomaga ukryć wewnętrzne nazwy i udostępnić agentowi AI tylko potrzebny mu kod.
 

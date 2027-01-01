@@ -6,7 +6,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-[Mac 版をダウンロード](https://github.com/Suteki/veil-releases/releases) · [リリースノート · 0.23.1.1](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/veil-releases/0.23.1.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/veil-releases/releases) · [リリースノート · 0.23.1.1](NOTES.ja.md)
 
 **Veil** は、プロジェクト内部の名前をマスクし、AI エージェントに必要なコードだけを共有できる macOS アプリです。
 

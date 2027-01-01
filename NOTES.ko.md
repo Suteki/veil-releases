@@ -2,7 +2,7 @@
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · **한국어** · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-[가이드 및 데모](README.ko.md)
+**[사용 설명서](https://suteki.github.io/veil-releases/0.23.1.1/ko/)** · [README](README.ko.md)
 
 Veil는 하나의 Git 커밋에서 선택한 Swift 및 TypeScript 파일의 복사본을 준비합니다. 에이전트에게 마스크된 복사본을 제공한 후, 원래 파일 이름을 복원하여 수정 내용을 검토합니다.
 
