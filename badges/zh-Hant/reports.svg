@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="97" height="22" role="img" aria-label="報告 已簽署">
+<title>報告 已簽署</title>
+<clipPath id="corners"><rect width="97" height="22" rx="5"/></clipPath>
+<g clip-path="url(#corners)">
+<rect width="97" height="22" fill="#374353"/>
+<rect x="42" width="55" height="22" fill="#087472"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
+<text x="21" y="15">報告</text>
+<text x="69.5" y="15" font-weight="bold">已簽署</text>
+</g></svg>

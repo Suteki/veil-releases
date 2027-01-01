@@ -1,20 +1,22 @@
-# Veil 0.23.0.1
+# Veil 0.23.1.1
 
-[English](NOTES.md) · [Українська](NOTES.uk.md) · **Español** · [Deutsch](NOTES.de.md) · [Guía y demostración](README.es.md)
+[English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · **Español** · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
+
+[Guía y demostración](README.es.md)
 
 Veil prepara una copia de los archivos Swift y TypeScript que elijas de un commit de Git. Entrega la copia enmascarada al agente y revisa sus cambios con los nombres originales.
 
-## Novedades de 0.23.0.1
+## Novedades de 0.23.1.1
 
-Abre **Veil → Seguridad y privacidad** para consultar los datos locales y la actividad de red. El modo sin conexión suspende las comprobaciones de red y las descargas de la app. No bloquea a otros agentes. Desactívalo para buscar actualizaciones.
+El menú del globo permite elegir entre 15 idiomas. Esta versión añade francés, japonés, portugués de Brasil, chino simplificado, coreano, italiano, polaco, chino tradicional, turco, árabe y neerlandés. La interfaz en árabe se lee de derecha a izquierda. Los comandos y el código conservan su dirección original.
 
 ## Seguridad y privacidad
 
-El instalador superó las ocho comprobaciones del desarrollador. En una máquina virtual con macOS 26.6.2 no se observaron paquetes salientes durante las tareas locales de CLI y MCP ni al iniciar sin conexión. Con los ajustes predeterminados la app buscó actualizaciones y el único destino observado coincidió con `api.github.com`. Las pruebas no descifraron TLS ni cubrieron todos los flujos. No constituyen una certificación independiente.
+**Pruebas Swift** · 139 superadas · 5 omitidas
 
-Consulta los resultados conjuntos en `Audit-Summary-0.23.0.1.pdf`. Los informes firmados y el verificador están en `veil-privacy-0.23.0.1.zip`. La guía incluye el comando de verificación.
+**Seguridad y privacidad** · 8/8 · `veil-privacy-0.23.1.1.zip`
 
-**Recuperación.** En Guard fallaron una vez la prueba de recuperación de diccionarios de dos agentes tras una interrupción y la del bloqueo de comentarios. Ambas pasaron al repetirlas. Se desconocen las causas. Conserva copias de seguridad independientes.
+Los informes firmados incluyen las cifras de Swift. La guía explica el alcance y la verificación.
 
 ## Decide qué compartir
 
@@ -35,14 +37,14 @@ Usa los [siete archivos de Moonpost](examples/moonpost.zip) para revisar una ram
 
 ## Idiomas
 
-La interfaz, los avisos, los informes y las demostraciones de Moonpost están disponibles en español, inglés, alemán y ucraniano.
+La interfaz, los avisos, los informes, las guías y las demostraciones de Moonpost están disponibles en los 15 idiomas. Usa los enlaces de la parte superior para cambiar de idioma.
 
 ## Instalación
 
 Abre el DMG firmado en un Mac con chip de Apple y macOS 14 o posterior. Las actualizaciones automáticas usan el DMG. El ZIP contiene la misma app para la instalación manual. Para verificar la imagen, descarga `SHA256SUMS` en la misma carpeta y ejecuta este comando allí.
 
 ```sh
-grep '  Veil-0.23.0.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 Ningún análisis garantiza el 100 % de privacidad. Lee el código enmascarado y la tarea antes de compartirlos.

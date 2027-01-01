@@ -1,0 +1,50 @@
+# Veil 0.23.1.1
+
+[English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · **Français** · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
+
+[Guide et démo](README.fr.md)
+
+Veil prépare une copie masquée de fichiers Swift et TypeScript sélectionnés à partir d'un commit Git. Il fournit à un agent cette copie masquée, puis permet de revérifier les modifications avec les noms d'origine restaurés.
+
+## Nouveau dans 0.23.1.1
+
+Choisissez parmi 15 langues dans le menu Globe. Cette mise à jour ajoute le français, le japonais, le portugais brésilien, le chinois simplifié, le coréen, l’italien, la polonaise, le chinois traditionnel, le turc, l’arabe et le néerlandais. L’arabe utilise un alignement de gauche à droite. Les commandes et le code conservent leur direction d’origine.
+
+## Vérifications de sécurité et de confidentialité
+
+**Tests Swift** · 139 réussis · 5 ignorés
+
+**Sécurité et confidentialité** · 8/8 · `veil-privacy-0.23.1.1.zip`
+
+Les rapports signés incluent les résultats Swift. Le guide précise leur portée et la procédure de vérification.
+
+## Sélectionnez ce que vous souhaitez partager
+
+- Scannez un dossier ou une branche locale pour des informations sensibles. Ajoutez des termes de projet et exportez un rapport au format PDF ou TXT.
+- Sélectionnez uniquement les fichiers nécessaires à une tâche. Gérez des alias frais par session ou des dictionnaires séparés pour chaque agent. Comparez les estimations de tokens Ultra avec le masquage original et standard.
+- Examine la tâche de sortie et le code. Vérifiez les modifications proposées localement et enregistrez-les séparément avant de décider de les commiter.
+- Utilisez Veil seul ou connectez-le à l'Intégrité AI Guard pour des snapshots et des retraits.
+
+## Contrôler une tâche en cours
+
+- Lecture d'un dépôt, balayage des détails privés et préparation d'une copie affiche l'étape actuelle, un indicateur de chargement et le temps écoulé. Appuyez sur Cancel ou sur Esc pour quitter un examen en attente. Un résultat tardif ne peut pas réouvrir un panneau désigné ou surécrire un choix plus récent.
+- Les fenêtres du CLI et de l'API MCP affichent le temps restant. Veil refuse une requête de contexte masqué après 120 secondes sans approbation ou si son client MCP se déconnecte.
+- Après avoir arrêté un agent, attendez que son processus se termine avant de réutiliser le dossier. Vérifiez la connexion de Guard avant de lancer une nouvelle exécution protégée.
+
+## Essaye-le
+
+Utilisez les fichiers Moonpost [7](examples/moonpost.zip) pour analyser une branche, cacher un calcul et comparer trois propositions. Le guide explique comment conserver le dictionnaire, transférer une session et enregistrer une proposition sans modifier la source.
+
+## Langues
+
+L'interface, les avertissements, les rapports, les guides et les démos de Moonpost sont disponibles dans les 15 langues. Utilisez les liens en haut de cette page pour changer de langue.
+
+## Installer
+
+Utilisez le DMG signé sur Apple Silicon avec macOS 14 ou une version ultérieure. L'application utilise également le DMG pour les mises à jour automatiques. Le ZIP contient la même application pour une installation manuelle. Pour vérifier l'image de disque, téléchargez `SHA256SUMS` dans le même dossier et exécutez cette commande depuis ce dossier.
+
+```sh
+grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+```
+
+Aucune analyse ne garantit une confidentialité à 100 %. Relisez vous-même le code masqué et la consigne avant de les partager.

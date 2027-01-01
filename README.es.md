@@ -1,10 +1,12 @@
 # Veil
 
-[![Versión 0.23.0.1](badges/es/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Pruebas Swift 133 superadas](badges/es/swift.svg)](#seguridad-y-transparencia) [![Omitidas 4](badges/es/skips.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip)
+[![Versión 0.23.1.1](badges/es/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Pruebas Swift 139 superadas](badges/es/swift.svg)](#seguridad-y-transparencia) [![Omitidas 5](badges/es/skips.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
 
 [Pruebas del desarrollador e historial de versiones](#seguridad-y-transparencia)
 
-[English](README.md) · [Українська](README.uk.md) · **Español** · [Deutsch](README.de.md) · [Descargar para Mac](https://github.com/Suteki/veil-releases/releases) · [Notas de la versión 0.23.0.1](NOTES.es.md)
+[English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · **Español** · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
+
+[Descargar para Mac](https://github.com/Suteki/veil-releases/releases) · [Notas de la versión 0.23.1.1](NOTES.es.md)
 
 **Veil** es una app para macOS que te ayuda a ocultar los nombres internos de tu proyecto y a compartir solo el código que necesita un agente de IA.
 
@@ -42,17 +44,20 @@ Estas pruebas del desarrollador solo cubren las compilaciones y los casos indica
 
 | Versión | Compilación | Pruebas Swift · superadas | Omitidas | Seguridad y privacidad | Informes |
 |---|---:|---:|---:|---:|---|
+| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
 | [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
 | [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Sin informe publicado |
+
+El PDF resume las dos apps. El ZIP contiene informes firmados de esta app.
 
 En 0.23.0.1 las cifras de Swift proceden de los registros finales. El PDF reúne ambas apps. El ZIP incluye los informes firmados de las ocho comprobaciones.
 
 ### Verificar el instalador
 
-Descarga el DMG y `veil-privacy-0.23.0.1.zip` de la misma versión. Descomprime el ZIP junto al DMG. Incluye informes firmados en PDF y JSON, un inventario de componentes y un verificador independiente de la app. Confirma la huella de la clave pública por otro canal de confianza. En Terminal, abre la carpeta que contiene `verify.py` y ejecuta este comando con Python 3.10 o posterior.
+Descarga el DMG y `veil-privacy-0.23.1.1.zip` de la misma versión. Descomprime el ZIP junto al DMG. Incluye informes firmados en PDF y JSON, un inventario de componentes y un verificador independiente de la app. Confirma la huella de la clave pública por otro canal de confianza. En Terminal, abre la carpeta que contiene `verify.py` y ejecuta este comando con Python 3.10 o posterior.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.0.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
 ```
 
 ## Prueba un cambio sin tocar el original

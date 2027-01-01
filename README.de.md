@@ -1,10 +1,12 @@
 # Veil
 
-[![Version 0.23.0.1](badges/de/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Swift-Tests 133 bestanden](badges/de/swift.svg)](#sicherheit-und-transparenz) [![Übersprungen 4](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip)
+[![Version 0.23.1.1](badges/de/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift-Tests 139 bestanden](badges/de/swift.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
-[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.23.0.1](NOTES.de.md)
+[English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
+
+[Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.23.1.1](NOTES.de.md)
 
 **Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
 
@@ -42,17 +44,20 @@ Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prü
 
 | Version | Build | Swift-Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
 |---|---:|---:|---:|---:|---|
+| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
 | [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
 | [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Kein Bericht veröffentlicht |
+
+Das PDF fasst beide Apps zusammen. Die ZIP-Datei enthält signierte Berichte zu dieser App.
 
 Für 0.23.0.1 stammen die Swift-Zahlen aus den letzten Testläufen. Das PDF fasst beide Apps zusammen. Das ZIP enthält die signierten Berichte zu den acht Prüfungen.
 
 ### Installationsdatei prüfen
 
-Lade das DMG und `veil-privacy-0.23.0.1.zip` aus demselben Release herunter. Entpacke das ZIP neben dem DMG. Es enthält signierte PDF- und JSON-Berichte, eine Komponentenliste und ein separates Prüfprogramm. Vergleiche den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Öffne im Terminal den Ordner mit `verify.py` und führe den Befehl mit Python 3.10 oder neuer aus.
+Lade das DMG und `veil-privacy-0.23.1.1.zip` aus demselben Release herunter. Entpacke das ZIP neben dem DMG. Es enthält signierte PDF- und JSON-Berichte, eine Komponentenliste und ein separates Prüfprogramm. Vergleiche den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Öffne im Terminal den Ordner mit `verify.py` und führe den Befehl mit Python 3.10 oder neuer aus.
 
 ```sh
-python3 -B verify.py ../Veil-0.23.0.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
 ```
 
 ## Probiere eine Änderung an einer Kopie aus

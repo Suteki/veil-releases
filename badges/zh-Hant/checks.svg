@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="22" role="img" aria-label="安全性與隱私權 8/8">
+<title>安全性與隱私權 8/8</title>
+<clipPath id="corners"><rect width="141" height="22" rx="5"/></clipPath>
+<g clip-path="url(#corners)">
+<rect width="141" height="22" fill="#374353"/>
+<rect x="103" width="38" height="22" fill="#167444"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
+<text x="51.5" y="15">安全性與隱私權</text>
+<text x="122" y="15" font-weight="bold">8/8</text>
+</g></svg>

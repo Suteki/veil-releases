@@ -1,20 +1,22 @@
-# Veil 0.23.0.1
+# Veil 0.23.1.1
 
-**English** · [Українська](NOTES.uk.md) · [Español](NOTES.es.md) · [Deutsch](NOTES.de.md) · [Guide and demo](README.md)
+**English** · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
+
+[Guide and demo](README.md)
 
 Veil prepares a copy of selected Swift and TypeScript files from one Git commit. Give an agent the masked copy, then review its edits with the original names restored.
 
-## New in 0.23.0.1
+## New in 0.23.1.1
 
-Open **Veil → Security & Privacy** to review local storage and network activity. Offline mode pauses the app’s network checks and downloads. It does not block other agents. Turn it off to check for updates.
+Choose from 15 languages in the globe menu. This update adds French, Japanese, Brazilian Portuguese, Simplified Chinese, Korean, Italian, Polish, Traditional Chinese, Turkish, Arabic and Dutch. Arabic uses a right-to-left layout. Commands and code keep their original direction.
 
 ## Security and privacy checks
 
-All eight developer checks passed for this installer. In a disposable macOS 26.6.2 VM, the tested local CLI and MCP tasks and offline startup sent no observed outbound packets. At default startup, the app checked for updates and the only observed destination matched `api.github.com`. The tests did not decrypt TLS or cover every workflow. This is a developer self-test, not an independent certification.
+**Swift tests** · 139 passed · 5 skipped
 
-Read `Audit-Summary-0.23.0.1.pdf` for the paired results. The signed reports and verifier are in `veil-privacy-0.23.0.1.zip`. The guide includes the verification command.
+**Security & privacy** · 8/8 · `veil-privacy-0.23.1.1.zip`
 
-**Recovery note.** An interrupted two-agent dictionary recovery test and a feedback lock test each failed once in Guard. Both passed on repeat. The causes remain unknown. Keep independent backups.
+The signed reports include the Swift totals. See the guide for scope and verification.
 
 ## Choose what to share
 
@@ -35,14 +37,14 @@ Use the [seven Moonpost files](examples/moonpost.zip) to audit a branch, mask on
 
 ## Languages
 
-The interface, warnings, reports and Moonpost demos are available in English, Ukrainian, Spanish and German.
+The interface, warnings, reports, guides and Moonpost demos are available in all 15 languages. Use the links at the top of this page to switch languages.
 
 ## Install
 
 Use the signed DMG on Apple silicon with macOS 14 or later. The app also uses the DMG for automatic updates. The ZIP contains the same app for manual installation. To verify the disk image, download `SHA256SUMS` into the same folder and run this command there.
 
 ```sh
-grep '  Veil-0.23.0.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.23.1.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 No scan guarantees 100% privacy. Read the masked code and task yourself before sharing.

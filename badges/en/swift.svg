@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="160" height="22" role="img" aria-label="Swift tests 133 passed">
-<title>Swift tests 133 passed</title>
-<clipPath id="corners"><rect width="160" height="22" rx="5"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="22" role="img" aria-label="Swift tests 139 passed">
+<title>Swift tests 139 passed</title>
+<clipPath id="corners"><rect width="166" height="22" rx="5"/></clipPath>
 <g clip-path="url(#corners)">
-<rect width="160" height="22" fill="#374353"/>
-<rect x="83" width="77" height="22" fill="#167444"/>
+<rect width="166" height="22" fill="#374353"/>
+<rect x="86" width="80" height="22" fill="#167444"/>
 </g>
 <g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
-<text x="41.5" y="15">Swift tests</text>
-<text x="121.5" y="15" font-weight="bold">133 passed</text>
+<text x="43" y="15">Swift tests</text>
+<text x="126" y="15" font-weight="bold">139 passed</text>
 </g></svg>

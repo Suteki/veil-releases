@@ -1,0 +1,125 @@
+# Veil
+
+[![Versie 0.23.1.1](badges/nl/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Swift-tests 139 geslaagd](badges/nl/swift.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip)
+
+[Controles door de ontwikkelaar en versiegeschiedenis](#beveiliging-en-transparantie)
+
+[English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · **Nederlands**
+
+[Download voor Mac](https://github.com/Suteki/veil-releases/releases) · [Versienotities · 0.23.1.1](NOTES.nl.md)
+
+Met **Veil** voor macOS maskeer je interne namen en deel je alleen de code die een AI-agent nodig heeft.
+
+Kies Swift- of TypeScript-bestanden uit een enkele Git-commit. Veil maakt een aparte kop op uw Mac aan en vervangt naam van bestanden, functies en variabelen door alias. Wanneer de agent zijn wijzigingen terugstuurt, herstelt Veil de oorspronkelijke namen voor review. U bepaalt zelf wat in de repository komt.
+
+Veil werkt op zijn eigen. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) voegt sessiecontrole, schermen en herstel toe.
+
+![Een bestand selecteren, het maskeren, de vermenigvuldiger controleren en een handover voorbereiden](media/veil-flow-nl.gif)
+
+*Moonpost is een fictieve leveringsdienst. Deze zijn echte Veil-schermen. Het voorbeeld gebruikt lokale bestandswijzigingen en een gesimuleerde Guard-ontvanger. U kunt het herhalen zonder code te sturen naar een model.*
+
+**Geen enkele automatische controle garandeert 100% privacy.** Controleer elk bestand en de opdracht zelf voordat je ze deelt. Een lokale agent met toegang tot de oorspronkelijke map kan die nog steeds lezen.
+
+## Begin met een privacycontrole
+
+Open het gesigneerde en ge-notariseerde DMG op een Mac met Apple silicon en macOS 14 of nieuwer. Sleep **Veil** naar de Applications map en open het. De [home screen](media/veil-home-nl.png) biedt een aparte **Privacy Check** voordat je een kopie maakt. Om de taal te veranderen, open je het wereldkaartmenu in de balk.
+
+- Kies een map om huidige bestanden, verborgen items en lokale wijzigingen te inclusief te maken. Kies een lokale Git-branch om de gecommitted bestanden te inspecteren. De optie branch neemt ongecommitted wijzigingen niet op.
+- Voeg privé-terms toe, zoals de productnaam. Open een finding om het lokaal te bekijken. Controleer geïgnoreerde bestanden en beperkingen, zelfs als de scan niets heeft opgevonden.
+- Exporteer geselecteerde secties of de samenvatting als PDF- of TXT-bericht. Lees het rapport voordat u het deelt. Een afgeronde controle garandeert niet dat het project veilig is.
+
+![Vier bestanden gemarkeerd na het toevoegen van Moonpost aan de lokale zoekfunctie](media/veil-audit-nl.png)
+
+## Offline modus
+
+Open **Veil → Beveiliging & Privésfeer** om te zien wat op je Mac blijft, wanneer de app verbinding maakt en hoe je de geïnstalleerde versie kunt controleren. Schakel **Offline modus** in om controles op updates, downloads, externe integriteitscontroles en feedback te pauzeren. Je kunt de lokale signature nog steeds controleren. Een agent met toegang tot je oorspronkelijke project kan het nog steeds lezen.
+
+Schakel het per app apart in. Het isolateert andere agents, browsers of systeemdiensten niet. Schakel het uit om updates te ontvangen.
+
+## Beveiliging en transparantie
+
+De ontwikkelaar voert de Swift-tests uit en vermeldt overgeslagen tests apart. De acht controles omvatten analyse van Swift-code, geheimen in bestanden en de Git-geschiedenis, bekende kwetsbaarheden in afhankelijkheden, wijzigingen in gevoelige aanroepen, het privacymanifest, het gedrag van CLI en MCP in isolatie en de ondertekening en notarisatie door Apple.
+
+Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scenario’s. De inhoud van versleuteld verkeer is niet onderzocht. Gegevensoverdracht in andere situaties blijft mogelijk. De resultaten vormen geen onafhankelijke certificering.
+
+| Versie | Build | Swift-tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
+|---|---:|---:|---:|---:|---|
+| [0.23.1.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.1.1) | 42 | 139 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/veil-privacy-0.23.1.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.1.1/Audit-Summary-0.23.1.1.pdf) |
+| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Geen rapport gepubliceerd |
+
+De PDF vat beide apps samen. Het ZIP-bestand bevat de ondertekende rapporten voor deze app.
+
+Voor 0.23.0.1 komen de Swift-aantallen uit de laatste testlogboeken. De PDF vat beide apps samen. Het ZIP-bestand bevat de ondertekende rapporten van de acht controles.
+
+### Installeer de installer
+
+Download de DMG en `veil-privacy-0.23.1.1.zip` uit dezelfde release. Extraheer de ZIP naast de DMG. De map bevat ondertekende PDF- en JSON rapporten, een softwareinventaris en een standalone-verificator. Controleer de openbare sleutelfingerprint via een apart betrouwbare kanal. In Terminal, open de map die `verify.py` bevat en voer deze opdracht uit met Python 3.10 of nieuwer.
+
+```sh
+python3 -B verify.py ../Veil-0.23.1.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
+
+## Probeer een herstelbare bewerking
+
+De taak bestaat erin de brandstofreservering voor een Moonpost-vlucht van 5% op 8% te verhogen. De agent heeft alleen `Reserve.swift` nodig. Contactgegevens en dispatchadressen kunnen uit de kopie blijven.
+
+[Download de zeven voorbeeldbestanden](examples/moonpost.zip) en volg [de lokale Git-instelling](examples/README.md#nederlands). Gebruik een nieuw mapje buiten bestaande repositories.
+
+1. Scan `flight/reserve` met `Moonpost` als aangepaste term. Vier van de zeven bestanden moeten worden gemarkeerd.
+2. Open die branch voor maskering. [Selecteer alleen `Reserve.swift`](media/veil-scope-nl.png), kies **Per Agent → Antigravity** en schakel **Ultra** in. Geen agent wordt gestart met deze keuze.
+3. [Vergeet beide versies](media/veil-compare-nl.png) in Veil. De namen `landingReserve`, `usableFuel` en `safetyMargin` moeten ontbreken in de [verbergen kopie](media/veil-ultra-nl.png). De vermenigvuldiger moet nog steeds zichtbaar zijn.
+4. Exporteer naar een nieuwe map buiten de repository. In de geëxporteerde Swift-bestand pas alleen `0.05` wijziging naar `0.08` met een teksteditor.
+5. Kies **Bewerkingen controleren**. Lees de diff met de oorspronkelijke namen, selecteer `Reserve.swift` en kies **Afwijzen en opslaan…**. Vergelijk de opgeslagen voorstel met de oorspronkelijke versie. De repository moet nog steeds `0.05` tonen.
+
+![De voorgestelde wijziging bekijken met de functie namen hersteld](media/veil-review-nl.png)
+
+## Drie voorstellen vergelijken
+
+Gebruik **Per sessie** voor een nieuw set alias per keer. Kies **Per agent** om elke ontvanger een aparte kopie en woordenboek te geven. Zorg dat elke voorstel een eigen woordenboek heeft. Sla versleutelde kopieën van de woordenboeken op voordat u de sessie sluit of het werk overdraagt.
+
+![Afhankelijke kopieën voor Codex, Claude Code en Antigravity](media/veil-agents-nl.png)
+
+De voorbeeldinstelling toewijst 7% aan Codex, 9% aan Claude Code en 8% aan Antigravity. Deze zijn testinvoer. Vergelijk de voorstellen tegenover hetzelfde startcommit. Kies de 8% verandering en voer de tests van het project uit voordat je het committ.
+
+### Gebruikt Ultra minder tokens?
+
+Open [de tokencomparisie](media/veil-tokens-nl.png). Vergelijk Ultra met standaard masking **en** de originele versie. Korte aliasnamen kunnen de kosten van masking verminderen, maar een klein bestand kan nog steeds meer tokens bevatten dan de originele versie. De tellingen variëren per tokenizer en aliasnamen. Ze meten geen providerkosten of antwoordkwaliteit.
+
+## De sessie beveiligen met Guard
+
+1. Open compatibele versies van beide apps onder dezelfde macOS gebruiker. Voer de gedeceleerde kop buiten de bronrepository voor.
+2. Kies **Deze sessie beschermen met Guard**. Wacht op bevestiging en match de sessie-ID in Agent Pulse. Controleer de daadwerkelijke snapshot-status voordat je op recovery kunt vertrouwen.
+3. Voor een [handoff](media/veil-guard-nl.png), sla andere actieve woordenboeken eerst op. Kies **Overdragen naar Guard**. De ontvangende app gebruikt de kopie en de aliasen. Controleer je keuze opnieuw. Toestemming om te schrijven wordt niet overgedragen.
+4. Controleer de voorgestelde wijzigingen in Guard. Controleer de paden en maak een backup vooraf bij goedkeuring van een schrijfactie, of sla apart op. Als ruimte beperkt is of de oorspronkelijke bestand is gewijzigd, stop en heroverweeg.
+
+## Terminal en MCP
+
+Van de geëxtraheerde Moonpost map, na het maken van de demo-branch, voer deze lokale controles uit.
+
+```sh
+veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+"$veil" connected
+"$veil" mcp-config
+```
+
+De CLI-voorbeeld gebruikt de ingebouwde regels en flags drie bestanden. De vierde match in het scherm komt voort uit het toevoegen van de naam `Moonpost`.
+
+Gebruik `"$veil" --help` voor het kiezen van de scope, geëncrypteerde pakketten, het bekijken van voorstellen, rapporteren en herstel. De CLI houdt aparte sessiegegevens op van de app. Een basisconfiguratie van MCP biedt geen toegang tot willekeurige mappen.
+
+Voor een beveiligde taak, verbind de client via Guard’s **Health Check → Set up MCP**, herstart de client en controleer `guard_preflight` en `veil_connected`. Workflow modus ondersteunt een lokale goedkeuringstijd. Voor Antigravity, Claude Code, Gemini CLI of Kiro, `veil run` maakt een éénmalige overdracht. Controleer de code, ontvanger, geïmplementeerde taak en bestanden voordat je goedgekeurd. Een onbeantwoorde prompt verloopt na 120 seconden. Annuleer een onverwachte aanvraag.
+
+## Doorgaan na een pauze
+
+Gebruik **Health Check** om Git, lokale beleidsregels, de tokenizer en herstel te controleren voordat een langere taak wordt uitgevoerd. In **Tools → Masking policy → Advanced privacy** kies je hoe namen worden toegewezen. Een nieuwe voorbereiding genereert frisse aliasnamen. Open een bestaande sessie opnieuw om de dictionary te behouden.
+
+In **Tools → Manage data…**, exporteer de vault en houd de sleutel apart. Controleer de archief vooraf bij het wissen van gegevens. Als een sessie is onderbroken, open de ontvangst van de sessie opnieuw en controleer de commit en workspace voordat je bewerkingen importeert.
+
+## Limieten en herstel
+
+- Dit workflow richt zich op geselecteerde Swift- en TypeScript-bestanden uit één commit. Git-geschiedenis, ongerelateerde bestanden en media worden buiten de gemaskerde kopie gehouden. De dictionary, de oorspronkelijke vergelijking, lokale paden of ongecontroleerde instructies worden nooit meegezonden met de kopie.
+- Naamverandering kan plaatsvinden terwijl de structuur, getallen, afhankelijkheden en gedragingspatronen herkenbaar blijven. Geïmplementeerde code kan niet compileren. Controleer de herstelde code en test deze lokaal.
+- Een gevoelige map kan een proces niet isoleren van de rest van de Mac. Gebruik een aparte gast met toegang alleen tot de gecontroleerde kopie wanneer isolatie belangrijk is.
+- Een verloren woordenboek kan het onmogelijk maken om de oorspronkelijke namen te herstellen.

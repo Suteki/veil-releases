@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="22" role="img" aria-label="Tests Swift 139 réussis">
+<title>Tests Swift 139 réussis</title>
+<clipPath id="corners"><rect width="170" height="22" rx="5"/></clipPath>
+<g clip-path="url(#corners)">
+<rect width="170" height="22" fill="#374353"/>
+<rect x="87" width="83" height="22" fill="#167444"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
+<text x="43.5" y="15">Tests Swift</text>
+<text x="128.5" y="15" font-weight="bold">139 réussis</text>
+</g></svg>

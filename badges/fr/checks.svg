@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="22" role="img" aria-label="Sécurité et confidentialité 8/8">
+<title>Sécurité et confidentialité 8/8</title>
+<clipPath id="corners"><rect width="210" height="22" rx="5"/></clipPath>
+<g clip-path="url(#corners)">
+<rect width="210" height="22" fill="#374353"/>
+<rect x="172" width="38" height="22" fill="#167444"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
+<text x="86" y="15">Sécurité et confidentialité</text>
+<text x="191" y="15" font-weight="bold">8/8</text>
+</g></svg>

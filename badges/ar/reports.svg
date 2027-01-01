@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="22" role="img" aria-label="التقارير موقّعة">
+<title>التقارير موقّعة</title>
+<clipPath id="corners"><rect width="148" height="22" rx="5"/></clipPath>
+<g clip-path="url(#corners)">
+<rect width="148" height="22" fill="#374353"/>
+<rect x="82" width="66" height="22" fill="#087472"/>
+</g>
+<g fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="11.5" text-anchor="middle">
+<text x="41" y="15">التقارير</text>
+<text x="115" y="15" font-weight="bold">موقّعة</text>
+</g></svg>
