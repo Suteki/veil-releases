@@ -1,5 +1,9 @@
 # Veil
 
+[![Version 0.23.0.1](badges/de/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Swift-Tests 133 bestanden](badges/de/swift.svg)](#sicherheit-und-transparenz) [![Übersprungen 4](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip)
+
+[Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
+
 [English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.23.0.1](NOTES.de.md)
 
 **Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
@@ -29,6 +33,19 @@ Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://github.com/Sut
 Öffne **Veil → Sicherheit und Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Ein Agent mit Zugriff auf das Original kann es weiterhin lesen.
 
 Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+
+## Sicherheit und Transparenz
+
+Der Entwickler führt die Swift-Tests aus und zählt übersprungene Tests separat. Die acht Prüfungen umfassen Swift-Analyse, die Suche nach Geheimnissen in Dateien und im Git-Verlauf, bekannte Schwachstellen in Abhängigkeiten, Änderungen an sensiblen API-Aufrufen, das Datenschutzmanifest, CLI und MCP in einer isolierten Umgebung sowie Signatur und Notarisierung durch Apple.
+
+Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prüfen keine verschlüsselten Inhalte und schließen Datenübertragungen in anderen Abläufen nicht aus. Eine unabhängige Zertifizierung liegt damit nicht vor.
+
+| Version | Build | Swift-Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
+|---|---:|---:|---:|---:|---|
+| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Kein Bericht veröffentlicht |
+
+Für 0.23.0.1 stammen die Swift-Zahlen aus den letzten Testläufen. Das PDF fasst beide Apps zusammen. Das ZIP enthält die signierten Berichte zu den acht Prüfungen.
 
 ### Installationsdatei prüfen
 

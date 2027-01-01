@@ -1,5 +1,9 @@
 # Veil
 
+[![Release 0.23.0.1](badges/en/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Swift tests 133 passed](badges/en/swift.svg)](#security-and-transparency) [![Skipped 4](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip)
+
+[Developer checks and release history](#security-and-transparency)
+
 **English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.23.0.1](NOTES.md)
 
 **Veil** is a macOS app that helps you mask internal names and share only the code an AI agent needs.
@@ -29,6 +33,19 @@ Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later
 Open **Veil → Security & Privacy** to see what stays on your Mac, when the app connects and how to check the installed copy. Turn on **Offline mode** to pause update checks, downloads, remote integrity checks and feedback. You can still verify the local signature. An agent with access to your original project can still read it.
 
 Enable it separately in each app. It does not isolate other agents, browsers or system services. Turn it off to receive updates again.
+
+## Security and transparency
+
+The developer runs the Swift tests and reports skips separately. Eight checks cover Swift analysis, secrets in the source tree and Git history, dependency advisories, changes to sensitive calls, the privacy manifest, isolated CLI and MCP behavior, and Apple signing and notarization.
+
+These developer checks cover the listed builds and scenarios. They cannot rule out data transfers in other workflows or inspect encrypted traffic. No independent certification is implied.
+
+| Release | Build | Swift tests · passed | Skipped | Security & privacy | Reports |
+|---|---:|---:|---:|---:|---|
+| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | No published report |
+
+For 0.23.0.1 the Swift counts come from the final test logs. The PDF combines both apps. The ZIP contains signed reports on all eight checks.
 
 ### Verify the installer
 

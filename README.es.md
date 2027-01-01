@@ -1,5 +1,9 @@
 # Veil
 
+[![Versión 0.23.0.1](badges/es/release.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Pruebas Swift 133 superadas](badges/es/swift.svg)](#seguridad-y-transparencia) [![Omitidas 4](badges/es/skips.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip)
+
+[Pruebas del desarrollador e historial de versiones](#seguridad-y-transparencia)
+
 [English](README.md) · [Українська](README.uk.md) · **Español** · [Deutsch](README.de.md) · [Descargar para Mac](https://github.com/Suteki/veil-releases/releases) · [Notas de la versión 0.23.0.1](NOTES.es.md)
 
 **Veil** es una app para macOS que te ayuda a ocultar los nombres internos de tu proyecto y a compartir solo el código que necesita un agente de IA.
@@ -29,6 +33,19 @@ Abre el DMG firmado y notarizado en un Mac con chip de Apple y macOS 14 o poster
 Abre **Veil → Seguridad y privacidad** para consultar los datos locales, las conexiones y la integridad de la app. Activa **Modo sin conexión** para suspender la búsqueda y descarga de actualizaciones, la verificación remota y el envío de comentarios. Puedes seguir verificando la firma local. Un agente con acceso al proyecto original aún puede leerlo.
 
 Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni servicios del sistema. Desactívalo para volver a recibir actualizaciones.
+
+## Seguridad y transparencia
+
+El desarrollador ejecuta las pruebas de Swift y cuenta las omitidas por separado. Las ocho comprobaciones cubren el análisis de Swift, los secretos en los archivos y en el historial de Git, las vulnerabilidades conocidas de las dependencias, los cambios en llamadas sensibles, el manifiesto de privacidad, el comportamiento aislado de CLI y MCP, la firma y la notarización de Apple.
+
+Estas pruebas del desarrollador solo cubren las compilaciones y los casos indicados. No examinan el contenido cifrado ni descartan transferencias en otros usos. No constituyen una certificación independiente.
+
+| Versión | Compilación | Pruebas Swift · superadas | Omitidas | Seguridad y privacidad | Informes |
+|---|---:|---:|---:|---:|---|
+| [0.23.0.1](https://github.com/Suteki/veil-releases/releases/tag/v0.23.0.1) | 38 | 133 | 4 | 8/8 | [ZIP](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/veil-privacy-0.23.0.1.zip) · [PDF](https://github.com/Suteki/veil-releases/releases/download/v0.23.0.1/Audit-Summary-0.23.0.1.pdf) |
+| [0.22.1](https://github.com/Suteki/veil-releases/releases/tag/v0.22.1) | 36 | · | · | · | Sin informe publicado |
+
+En 0.23.0.1 las cifras de Swift proceden de los registros finales. El PDF reúne ambas apps. El ZIP incluye los informes firmados de las ocho comprobaciones.
 
 ### Verificar el instalador
 

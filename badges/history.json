@@ -1,0 +1,16 @@
+{
+  "app": "veil",
+  "releases": [
+    {
+      "build": "38",
+      "checks": 8,
+      "passed": 133,
+      "skipped": 4,
+      "version": "0.23.0.1"
+    },
+    {
+      "build": "36",
+      "version": "0.22.1"
+    }
+  ]
+}
