@@ -1,6 +1,6 @@
 # Veil
 
-[English](README.md) · [Українська](README.uk.md) · **Español** · [Deutsch](README.de.md) · [Descargar para Mac](https://github.com/Suteki/veil-releases/releases) · [Notas de la versión 0.22.1](NOTES.es.md)
+[English](README.md) · [Українська](README.uk.md) · **Español** · [Deutsch](README.de.md) · [Descargar para Mac](https://github.com/Suteki/veil-releases/releases) · [Notas de la versión 0.23.0.1](NOTES.es.md)
 
 **Veil** es una app para macOS que te ayuda a ocultar los nombres internos de tu proyecto y a compartir solo el código que necesita un agente de IA.
 
@@ -23,6 +23,20 @@ Abre el DMG firmado y notarizado en un Mac con chip de Apple y macOS 14 o poster
 - Exporta el resumen o las secciones que elijas en PDF o TXT. Lee el informe antes de compartirlo. Completar el análisis no certifica que el proyecto sea seguro.
 
 ![Cuatro archivos marcados al añadir Moonpost a la búsqueda local](media/veil-audit-es.png)
+
+## Modo sin conexión
+
+Abre **Veil → Seguridad y privacidad** para consultar los datos locales, las conexiones y la integridad de la app. Activa **Modo sin conexión** para suspender la búsqueda y descarga de actualizaciones, la verificación remota y el envío de comentarios. Puedes seguir verificando la firma local. Un agente con acceso al proyecto original aún puede leerlo.
+
+Actívalo en cada app por separado. No aísla a otros agentes, navegadores ni servicios del sistema. Desactívalo para volver a recibir actualizaciones.
+
+### Verificar el instalador
+
+Descarga el DMG y `veil-privacy-0.23.0.1.zip` de la misma versión. Descomprime el ZIP junto al DMG. Incluye informes firmados en PDF y JSON, un inventario de componentes y un verificador independiente de la app. Confirma la huella de la clave pública por otro canal de confianza. En Terminal, abre la carpeta que contiene `verify.py` y ejecuta este comando con Python 3.10 o posterior.
+
+```sh
+python3 -B verify.py ../Veil-0.23.0.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
 
 ## Prueba un cambio sin tocar el original
 

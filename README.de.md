@@ -1,6 +1,6 @@
 # Veil
 
-[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.22.1](NOTES.de.md)
+[English](README.md) · [Українська](README.uk.md) · [Español](README.es.md) · **Deutsch** · [Für Mac laden](https://github.com/Suteki/veil-releases/releases) · [Versionshinweise zu 0.23.0.1](NOTES.de.md)
 
 **Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
 
@@ -23,6 +23,20 @@ Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://github.com/Sut
 - Exportiere ausgewählte Abschnitte oder die Zusammenfassung als PDF oder TXT. Lies den Bericht vor der Weitergabe. Eine abgeschlossene Prüfung ist kein Sicherheitsnachweis.
 
 ![Vier markierte Dateien nach der Suche nach Moonpost](media/veil-audit-de.png)
+
+## Offlinemodus
+
+Öffne **Veil → Sicherheit und Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Ein Agent mit Zugriff auf das Original kann es weiterhin lesen.
+
+Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+
+### Installationsdatei prüfen
+
+Lade das DMG und `veil-privacy-0.23.0.1.zip` aus demselben Release herunter. Entpacke das ZIP neben dem DMG. Es enthält signierte PDF- und JSON-Berichte, eine Komponentenliste und ein separates Prüfprogramm. Vergleiche den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Öffne im Terminal den Ordner mit `verify.py` und führe den Befehl mit Python 3.10 oder neuer aus.
+
+```sh
+python3 -B verify.py ../Veil-0.23.0.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
 
 ## Probiere eine Änderung an einer Kopie aus
 

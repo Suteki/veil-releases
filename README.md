@@ -1,6 +1,6 @@
 # Veil
 
-**English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.22.1](NOTES.md)
+**English** · [Українська](README.uk.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Download for Mac](https://github.com/Suteki/veil-releases/releases) · [Release notes · 0.23.0.1](NOTES.md)
 
 **Veil** is a macOS app that helps you mask internal names and share only the code an AI agent needs.
 
@@ -23,6 +23,20 @@ Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later
 - Export selected sections or the summary as a PDF or TXT report. Read the report before sharing it. A completed check does not certify the project as safe.
 
 ![Four files flagged after adding Moonpost to the local search](media/veil-audit-en.png)
+
+## Offline mode
+
+Open **Veil → Security & Privacy** to see what stays on your Mac, when the app connects and how to check the installed copy. Turn on **Offline mode** to pause update checks, downloads, remote integrity checks and feedback. You can still verify the local signature. An agent with access to your original project can still read it.
+
+Enable it separately in each app. It does not isolate other agents, browsers or system services. Turn it off to receive updates again.
+
+### Verify the installer
+
+Download the DMG and `veil-privacy-0.23.0.1.zip` from the same release. Extract the ZIP beside the DMG. The folder contains signed PDF and JSON reports, a software inventory and a standalone verifier. Confirm the public key fingerprint through a separate trusted channel. In Terminal, open the folder containing `verify.py` and run this command with Python 3.10 or later.
+
+```sh
+python3 -B verify.py ../Veil-0.23.0.1-macOS-arm64.dmg . --trusted-key-sha256 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5
+```
 
 ## Try one reversible edit
 
