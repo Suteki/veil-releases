@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="uk" dir="ltr" data-product="veil" data-version="0.22.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Veil для macOS допомагає приховати внутрішні назви проєкту й передати ШІ-агенту лише потрібну частину коду."><title>Veil 0.22.1 · Посібник користувача</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/veil-releases/0.22.1/uk/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/veil-releases/0.22.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/veil-releases/0.22.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/veil-releases/0.22.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/veil-releases/0.22.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/veil-releases/0.22.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/veil-releases/0.22.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/veil-releases/0.22.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/veil-releases/0.22.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/veil-releases/0.22.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/veil-releases/0.22.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/veil-releases/0.22.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/veil-releases/0.22.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/veil-releases/0.22.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/veil-releases/0.22.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/veil-releases/0.22.1/nl/">
+<link rel="icon" href="../../veil.png"><link rel="stylesheet" href="../../book.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="Скопіювати" data-done="Скопійовано" data-empty="Збігів немає. Спробуй інше слово.">
+<a href="#content" class="skip">До вмісту</a>
+<header><div class="bar">
+<button id="menu" aria-label="Усі розділи" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="Veil" href="#overview"><img width="40" height="40" src="../../veil.png" alt=""><bdi>Veil</bdi></a>
+<span class="kind">Посібник користувача</span><label class="choose version"><bdi>0.22.1</bdi><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="version" aria-label="Версія"><option value="0.23.1.1" >0.23.1.1</option><option value="0.23.0.1" >0.23.0.1</option><option value="0.22.1" selected>0.22.1</option></select></label>
+<button id="find" aria-haspopup="dialog" aria-label="Пошук у посібнику"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>Пошук у посібнику</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>Українська</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="Мова"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" selected>Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="Змінити тему" title="Змінити тему"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/veil-releases">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="Усі розділи"><h2>Перші кроки</h2><a href="#overview">Огляд</a><a href="#install">Почни з перевірки приватності</a><a href="#cases">Як передати код на перевірку</a><a href="#limits">Обмеження й відновлення</a><h2>Приклад проєкту</h2><a href="#moonpost-git">Moonpost · Git</a><a href="#moonpost">Як перевірити одну правку до запису в проєкт</a><a href="#compare">Порівняй три пропозиції</a><h2>Інструкції</h2><a href="#v-demo">Демо · Маскування та відновлення</a><a href="#v-audit">Перевірка приватності · Причини пропусків</a><a href="#v-scope">Гілка й файли · Залежності</a><a href="#v-numbers">Політика маскування · Правила чисел</a><a href="#v-rotation">Нові назви · Оцінка токенів</a><a href="#v-export">Перед передачею · Звіт про приватність</a><a href="#v-recipients">На агента · Порівняти агентів</a><a href="#v-zip">Копія для іншого агента · ZIP</a><a href="#v-codex">Запит · Codex CLI</a><a href="#v-guard">Захистити сеанс через Guard</a><a href="#v-guest">Гостьова macOS · Guard</a><a href="#v-return">Повернення правок · Правила повернення</a><a href="#v-apply">План змін у проєкті · Відкат</a><a href="#v-recovery">Продовжити сеанс · Зашифроване сховище</a><a href="#v-vault">Керування даними · Сховище Veil</a><a href="#v-diagnostics">Стан системи · Звіти</a><a href="#connected">Захисти сеанс через Guard</a><a href="#recovery">Як продовжити після перерви</a><h2>Довідник</h2><a href="#shortcuts">Клавіатурні скорочення та параметри</a><a href="#terminal">Термінал і MCP</a><a href="#cli-reference">Довідник CLI</a><a href="#mcp-tools">Інструменти MCP</a><a href="#cancel">Керування завданням</a><a href="#release">Зміни у версії</a><div class="navtools"><a href="https://github.com/Suteki/veil-releases/releases/tag/v0.22.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Завантажити для Mac</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> Роздрукувати посібник</button><a class="pair" href="https://suteki.github.io/ai-integrity-guard/0.22.1/uk/#connected"><img src="../../guard.png" alt="" width="26" height="26">AI Integrity Guard<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/veil-releases/releases/tag/v0.22.1">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="Огляд" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Veil</h1>
+        <div class="text"><p class="archived"><svg class="i info" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 11v5m0-9v.2"/></svg><span>Ця версія застосунку та її знімки екрана доступні англійською, українською, німецькою та іспанською.</span></p><div class="lead"><p><strong>Veil</strong> для macOS допомагає приховати внутрішні назви проєкту й передати ШІ-агенту лише потрібну частину коду.</p>
+</div>
+            <p>Вибери з одного коміту Git потрібні для завдання файли Swift або TypeScript. Veil створить на Mac окрему копію й замінить назви файлів, функцій і змінних на псевдоніми. Коли агент поверне правки, Veil відновить оригінальні назви для перевірки. Ти вирішуєш, які зміни внести в репозиторій.</p>
+
+            <div class="ctas"><a class="primary" href="#install">Встановлення<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/veil-flow-uk.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>Переглянути демо</a></div>
+            <figure><a class="shot" href="../media/veil-compare-uk.png" title="Відкрити зображення"><img src="../media/veil-compare-uk.png" alt="Veil · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Для прикладу ми придумали службу доставки Moonpost. На екрані справжній інтерфейс Veil. У прикладі файли змінюються локально, а приймання з боку Guard змодельовано. Вправу можна повторити без надсилання коду моделі.</em></p>
+</figcaption></figure>
+            <p>Veil працює самостійно. <a href="https://suteki.github.io/ai-integrity-guard/0.22.1/uk/">AI Integrity Guard</a> додає спостереження за сесією, знімки й відкат.</p>
+<p><strong>Автоматична перевірка не гарантує 100% приватності.</strong> Переглянь усі файли й текст завдання перед передачею. Якщо локальний агент має доступ до оригінальної папки, він зможе її прочитати.</p>
+</div>
+        <footer><span></span><a href="#install"><small>Далі</small><span>Почни з перевірки приватності</span></a></footer></article><article id="install" data-nav="Почни з перевірки приватності" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Почни з перевірки приватності</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/veil-releases/releases/tag/v0.22.1">Завантажити для Mac · 0.22.1</a></p>
+<p>На Mac з Apple silicon і macOS 14 або новішою відкрий підписаний і нотаризований DMG. Перетягни <strong>Veil</strong> у «Програми» й запусти його. На <a class="picture" href="../media/veil-home-uk.png">початковому екрані</a> є окрема <strong>Перевірка приватності</strong>. Її можна провести ще до створення копії. Щоб змінити мову, відкрий меню зі значком глобуса на панелі інструментів.</p>
+<ul>
+<li>Вибери папку для перевірки поточного вмісту, включно з прихованими файлами й локальними правками. Для перевірки зафіксованих файлів вибери локальну гілку Git. Незакомічені зміни до неї не потрапляють.</li>
+<li>Додай власні терміни, наприклад назву продукту. Відкрий збіг, щоб переглянути його локально. Навіть якщо збігів немає, перевір пропущені файли й обмеження.</li>
+<li>Збережи обрані розділи або зведений звіт у PDF чи TXT. Перед надсиланням прочитай його. Завершення перевірки не засвідчує безпечність проєкту.</li>
+</ul>
+<p><a class="shot" href="../media/veil-audit-uk.png" title="Відкрити зображення"><img alt="Після додавання слова Moonpost перевірка позначила чотири файли" decoding="async" loading="lazy" src="../media/veil-audit-uk.png"/></a></p>
+</div>
+        <footer><a href="#overview"><small>Назад</small><span>Огляд</span></a><a href="#cases"><small>Далі</small><span>Як передати код на перевірку</span></a></footer></article><article id="cases" data-nav="Як передати код на перевірку" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Як передати код на перевірку</h1>
+        <div class="text"><p><strong>Чи згадується клієнт у моїх останніх правках?</strong> Запусти <a class="picture" href="../media/veil-audit-uk.png">перевірку приватності</a> для папки, додавши назву клієнта до пошуку. Повтори для гілки. Збіг лише в папці може вказувати на зміну, якої ще немає в коміті. В обох звітах переглянь пропущені файли.</p>
+<p><strong>Формула знижки конфіденційна.</strong> Прочитай <a class="picture" href="../media/veil-compare-uk.png">масковану копію</a>. Якщо число <code>0.17</code> досі розкриває погоджену ставку, не передавай файл із формулою. Підготуй для агента окремий тест із вигаданими ставками. Перевір і текст завдання.</p>
+<p><strong>Потрібні два незалежні варіанти виправлення.</strong> Створи з одного коміту окремі копії для <a class="picture" href="../media/veil-agents-uk.png">Codex і Claude Code</a>. Збережи словник кожної копії. Віднови назви й запусти однакові тести для обох пропозицій, перш ніж вибрати одну.</p>
+<p><strong>Колега виправив файл, поки агент працював.</strong> <a class="picture" href="../media/veil-review-uk.png">Переглянь правки</a> та збережи пропозицію окремо. Порівняй її з актуальним файлом і перенеси тільки потрібну зміну. Так виправлення колеги залишиться на місці.</p>
+</div>
+        <footer><a href="#install"><small>Назад</small><span>Почни з перевірки приватності</span></a><a href="#limits"><small>Далі</small><span>Обмеження й відновлення</span></a></footer></article><article id="limits" data-nav="Обмеження й відновлення" data-category="start">
+        <div class="crumb"><span>Перші кроки</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Обмеження й відновлення</h1>
+        <div class="text"><ul>
+<li>Цей сценарій розрахований на вибрані файли Swift і TypeScript з одного коміту. Історія Git, сторонні файли й медіа не входять до копії. Не передавай із нею словник, порівняння з оригіналом, локальні шляхи чи неперевірені інструкції.</li>
+<li>Проєкт іноді можна впізнати за структурою, числами, залежностями й поведінкою коду. Маскований код може не компілюватися. Переглянь відновлені зміни й протестуй їх локально.</li>
+<li>Маскована папка не ізолює процес від решти Mac. Для ізоляції використовуй окрему гостьову систему з доступом лише до перевіреної копії.</li>
+<li>Без словника відновити початкові назви може бути неможливо.</li>
+</ul>
+</div>
+        <footer><a href="#cases"><small>Назад</small><span>Як передати код на перевірку</span></a><a href="#moonpost-git"><small>Далі</small><span>Moonpost · Git</span></a></footer></article><article id="moonpost-git" data-nav="Moonpost · Git" data-category="example">
+        <div class="crumb"><span>Приклад проєкту</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Moonpost · Git</h1>
+        <div class="text"><p><a href="../examples/moonpost.zip">Завантажити сім тестових файлів</a></p>
+<p>Команда місячної доставки хоче збільшити запас пального на посадку з 5% до 8%. В архіві є вигадані дані, код Swift і TypeScript та конфігурація. Адреси належать до зарезервованих доменів. Історії Git і облікових даних немає.</p>
+<p>Розпакуй архів у нову папку поза іншими репозиторіями. У Терміналі перейди в розпаковану папку <code>Moonpost</code> і виконай ці команди. Потрібен Git. Тестове ім’я та адреса стосуються лише цього коміту.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">git init -b flight/reserve
+git add -- Contacts.md Dispatch.ts FlightPlan.swift Payload.swift Reserve.swift Settings.json Telemetry.swift
+git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review landing reserve'
+</code></pre></div>
+</div>
+        <footer><a href="#limits"><small>Назад</small><span>Обмеження й відновлення</span></a><a href="#moonpost"><small>Далі</small><span>Як перевірити одну правку до запису в проєкт</span></a></footer></article><article id="moonpost" data-nav="Як перевірити одну правку до запису в проєкт" data-category="example">
+        <div class="crumb"><span>Приклад проєкту</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Як перевірити одну правку до запису в проєкт</h1>
+        <div class="text"><p>У цій вправі потрібно збільшити запас пального для рейсу Moonpost з 5% до 8%. Агенту потрібен лише <code>Reserve.swift</code>. Контактні дані й адреси диспетчерів можна залишити поза копією.</p>
+<p><a href="../examples/moonpost.zip">Завантаж сім тестових файлів</a> і <a href="#moonpost-git">створи локальну гілку</a>. Використай нову папку за межами наявних репозиторіїв.</p>
+<ol>
+<li>Перевір <code>flight/reserve</code> із власним терміном <code>Moonpost</code>. Очікуй позначки в чотирьох файлах із семи.</li>
+<li>Відкрий цю гілку для маскування. <a class="picture" href="../media/veil-scope-uk.png">Вибери лише <code>Reserve.swift</code></a>, режим <strong>На агента → Antigravity</strong> й увімкни <strong>Ultra</strong>. Сам вибір отримувача не запускає агента.</li>
+<li><a class="picture" href="../media/veil-compare-uk.png">Порівняй обидві версії</a> у Veil. У <a class="picture" href="../media/veil-ultra-uk.png">маскованій копії</a> мають зникнути назви <code>landingReserve</code>, <code>usableFuel</code> і <code>safetyMargin</code>. Коефіцієнт має залишитися видимим.</li>
+<li>Експортуй копію в нову папку поза репозиторієм. У текстовому редакторі зміни в експортованому файлі Swift лише <code>0.05</code> на <code>0.08</code>.</li>
+<li>Натисни <strong>Перевірити зміни</strong>. Переглянь різницю з оригінальними іменами, познач <code>Reserve.swift</code> і натисни <strong>Зберегти окремо…</strong>. Порівняй збережену пропозицію з оригіналом. У репозиторії має залишитися <code>0.05</code>.</li>
+</ol>
+<p><a class="shot" href="../media/veil-review-uk.png" title="Відкрити зображення"><img alt="Перевірка запропонованої правки з відновленими назвами функцій" decoding="async" loading="lazy" src="../media/veil-review-uk.png"/></a></p>
+</div>
+        <footer><a href="#moonpost-git"><small>Назад</small><span>Moonpost · Git</span></a><a href="#compare"><small>Далі</small><span>Порівняй три пропозиції</span></a></footer></article><article id="compare" data-nav="Порівняй три пропозиції" data-category="example">
+        <div class="crumb"><span>Приклад проєкту</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Порівняй три пропозиції</h1>
+        <div class="text"><p>У режимі <strong>На сеанс</strong> щоразу створюється новий набір псевдонімів. У режимі <strong>На агента</strong> кожен отримувач має власну копію й словник. Тримай кожну пропозицію з відповідним словником. Перш ніж закривати сеанс чи передавати роботу, збережи зашифровані копії словників.</p>
+<p><a class="shot" href="../media/veil-agents-uk.png" title="Відкрити зображення"><img alt="Окремі копії для Codex, Claude Code і Antigravity" decoding="async" loading="lazy" src="../media/veil-agents-uk.png"/></a></p>
+<p>У прикладі Codex отримує 7%, Claude Code 9%, а Antigravity 8%. Це тестові числа. Порівняй пропозиції з тим самим початковим комітом. Вибери зміну до 8% і запусти тести проєкту перед комітом.</p>
+<h3 id="compare--1">Чи завжди Ultra економить токени?</h3>
+<p>Відкрий <a class="picture" href="../media/veil-tokens-uk.png">порівняння токенів</a>. Зістав Ultra зі звичайним маскуванням <strong>і</strong> з оригіналом. Коротші псевдоніми можуть зменшити витрати на маскування, але маленький файл усе одно може бути довшим за оригінал. Результат залежить від токенізатора й псевдонімів. Ці числа не показують вартість запиту або якість відповіді.</p>
+</div>
+        <footer><a href="#moonpost"><small>Назад</small><span>Як перевірити одну правку до запису в проєкт</span></a><a href="#v-demo"><small>Далі</small><span>Демо · Маскування та відновлення</span></a></footer></article><article id="v-demo" data-nav="Демо · Маскування та відновлення" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Демо · Маскування та відновлення</h1>
+        <div class="text"><p>Пройди весь цикл без моделі. Для цієї вправи запусти вбудоване демо. У завантажуваному проєкті Moonpost інше завдання.</p>
+<ol>
+<li><strong>Демо → Переглянути копію</strong> · <code>Reserve.swift</code></li>
+<li><strong>Перевірити й створити… → Порівняти → Створити копію</strong> · Підтвердь перегляд, створи папку й заміни в експортованому файлі Swift лише <code>+</code> на <code>-</code>.</li>
+<li><strong>Перевірити зміни → Зберегти окремо…</strong> Вибери доступну папку поза оригіналом і копією агента.</li>
+<li><strong>Відкрити результат</strong> · Порівняй обидва файли. У збереженій пропозиції має змінитися лише знак операції. У навчальному репозиторії залишиться <code>+</code>.</li>
+</ol>
+</div>
+        <footer><a href="#compare"><small>Назад</small><span>Порівняй три пропозиції</span></a><a href="#v-audit"><small>Далі</small><span>Перевірка приватності · Причини пропусків</span></a></footer></article><article id="v-audit" data-nav="Перевірка приватності · Причини пропусків" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Перевірка приватності · Причини пропусків</h1>
+        <div class="text"><p>Виконай дві перевірки з однаковими словами. Якщо збіг є лише в папці, він може бути у файлі, який Git ігнорує, або в незакомічених змінах.</p>
+<ol>
+<li><strong>Інструменти → Перевірка приватності → Папка</strong> · Включає приховані файли, локальні правки та файли з .gitignore. Службові дані .git пропускаються.</li>
+<li><strong>Гілка Git</strong> · Лише останній коміт обраної локальної гілки. Без перемикання гілок, історії та локальних правок.</li>
+<li><strong>Додаткові назви для пошуку</strong> · Бренди, клієнти чи внутрішні назви через кому. <code>Moonpost, Skylark</code>. Дозволено до 128 назв разом із політикою, до 256 байтів на назву.</li>
+<li><strong>Перевірити → У першу чергу</strong> · Спочатку перевір можливі секрети й збіги з власними назвами.</li>
+<li><strong>Пропущено</strong> · Пропущені об’єкти перевір окремо. Назви файлів і текст UTF-8 до 1 МіБ. Пошук ключів, паролів, адрес, локальних шляхів, метаданих і прихованих символів. До 100 000 об’єктів і 256 МіБ вмісту.</li>
+</ol>
+<p><strong>Звіт · PDF / TXT</strong> · Фільтри списку не обмежують звіт. У звіті є коди й номери рядків без шляхів та вмісту. Усі результати зберігаються лише в пам’яті.</p>
+<p><strong>Очистити результат</strong> · Зникнуть результат і параметри перевірки. Файли й збережені звіти залишаться на диску.</p>
+<p>Перевірка не дає 100% гарантії. Перед передачею переглянь файли вручну.</p>
+<p><a class="shot" href="../media/veil-audit-uk.png" title="Відкрити зображення"><img alt="Перевірка приватності · Причини пропусків" decoding="async" loading="lazy" src="../media/veil-audit-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-demo"><small>Назад</small><span>Демо · Маскування та відновлення</span></a><a href="#v-scope"><small>Далі</small><span>Гілка й файли · Залежності</span></a></footer></article><article id="v-scope" data-nav="Гілка й файли · Залежності" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Гілка й файли · Залежності</h1>
+        <div class="text"><p>Перетягни папку Git у вікно або натисни ⌘O. Вибери гілку й файли з одного коміту. Локальні правки до копії не потрапляють.</p>
+<ol>
+<li><strong>Пошук за шляхом</strong> · <code>Reserve.swift</code>. Перевір ідентифікатор коміту. Пошук не скидає попередні позначки.</li>
+<li><strong>Лише вибрані</strong> · Вибери до 40 файлів загальним розміром до 1 МіБ. Для складного коду зменш вибірку.</li>
+<li><strong>Інструменти → Залежності → Початковий файл → Знайти залежності</strong> · Спочатку познач можливі залежності. Вибери початковий файл і перевір запропонований набір. Перевір відсутні імпорти вручну.</li>
+<li><strong>Замінити вибір і переглянути</strong> · Veil прочитає лише позначені файли з коміту. Залежності визначаються приблизно. Перевір пропозицію й запусти тести.</li>
+</ol>
+<p><strong>Файлів за цими умовами немає</strong> · <strong>Показати всі файли</strong> · Якщо окремий файл недоступний, перевір розширення й розмір. Порожні файли та файли понад 256 КіБ виключені. Щоб додати недоступний файл, зніми частину позначок. Діє обмеження кількості та розміру.</p>
+<p><strong>Оновити гілки й скинути вибір</strong> · Гілка змінилася. Онови список і вибери коміт знову.</p>
+<p><a class="shot" href="../media/veil-scope-uk.png" title="Відкрити зображення"><img alt="Гілка й файли · Залежності" decoding="async" loading="lazy" src="../media/veil-scope-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-audit"><small>Назад</small><span>Перевірка приватності · Причини пропусків</span></a><a href="#v-numbers"><small>Далі</small><span>Політика маскування · Правила чисел</span></a></footer></article><article id="v-numbers" data-nav="Політика маскування · Правила чисел" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Політика маскування · Правила чисел</h1>
+        <div class="text"><p>Налаштуй політику перед переглядом. Якщо у файлі є конфіденційна ставка <code>0.17</code>, виріши, чи потрібне агенту справжнє число.</p>
+<ol>
+<li><strong>Інструменти → Політика маскування</strong> · Стандартний зберігає прості числа, суворий лише короткі, максимальний замінює всі числа. Перевір арифметику після повернення.</li>
+<li><strong>Власний → Правила чисел</strong> · Для вузького завдання зменш ліміт файлів. Залиш перевірку компілятором увімкненою, якщо вона доступна.</li>
+<li><strong>Заборонені слова, по одному в рядку</strong> · <code>Moonpost</code> ↵ <code>Skylark</code>.</li>
+<li><strong>Застосувати політику</strong> · Адміністратор може встановити суворіші обмеження. Налаштування діють до закриття вікна.</li>
+</ol>
+<p><strong>Переглянути копію → Звіт про приватність → Порівняти</strong> · Структура коду та залежності можуть видати проєкт. Звіт охоплює лише файли. Окремо перевір текст запиту.</p>
+<p><a class="shot" href="../media/veil-compare-uk.png" title="Відкрити зображення"><img alt="Політика маскування · Правила чисел" decoding="async" loading="lazy" src="../media/veil-compare-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-scope"><small>Назад</small><span>Гілка й файли · Залежності</span></a><a href="#v-rotation"><small>Далі</small><span>Нові назви · Оцінка токенів</span></a></footer></article><article id="v-rotation" data-nav="Нові назви · Оцінка токенів" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Нові назви · Оцінка токенів</h1>
+        <div class="text"><p>До створення папки спробуй інший набір назв і порівняй результати.</p>
+<ol>
+<li><strong>Інструменти → Політика маскування → Розширена приватність → На сеанс</strong> · Новий словник для кожного сеансу. Передача у Veil або Guard зберігає його.</li>
+<li><strong>Ultra · короткі псевдоніми</strong> · Найуживаніші імена отримують найкоротші псевдоніми. Файли, відступи та правила приватності залишаються без змін. Короткі імена частіше збігаються між незалежними сеансами. Veil перевіряє збіги між копіями агентів у відкритому сеансі.</li>
+<li><strong>Переглянути копію → Нові назви → Порівняти копії</strong> · Схожа структура може видати проєкт навіть після заміни всіх імен.</li>
+<li><strong>Звіт про приватність → Зведення</strong> · Зістав кількість токенів в оригіналі, стандартній та поточній копіях. Навіть скорочена копія може перевищити оригінал. Лише вміст файлів. Запити, відповіді, кеш і повторне читання не враховано. Модель може рахувати токени інакше.</li>
+</ol>
+<p><a class="shot" href="../media/veil-tokens-uk.png" title="Відкрити зображення"><img alt="Нові назви · Оцінка токенів" decoding="async" loading="lazy" src="../media/veil-tokens-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-numbers"><small>Назад</small><span>Політика маскування · Правила чисел</span></a><a href="#v-export"><small>Далі</small><span>Перед передачею · Звіт про приватність</span></a></footer></article><article id="v-export" data-nav="Перед передачею · Звіт про приватність" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Перед передачею · Звіт про приватність</h1>
+        <div class="text"><p>Переглянь кожен файл локально. Імпорт може видати бренд навіть після зміни всіх назв функцій.</p>
+<ol>
+<li><strong>Перевірено зворотність</strong> · Це підтверджує, що Veil відновлює оригінал до редагування. Перевірка не оцінює, що зможе з’ясувати одержувач.</li>
+<li><strong>Перевірити й створити… → Порівняти → Показати оригінал</strong> · Структура коду та залежності можуть видати проєкт. Перевір копію й текст запиту окремо. Звіт охоплює підготовлені файли до експорту.</li>
+<li><strong>Створити копію</strong> · Переглянь кожен файл, постав галочку підтвердження й вибери порожню папку поза репозиторієм. Локальний агент може читати оригінал. Для ізоляції відкривай копію лише в гостьовій macOS.</li>
+<li><strong>Інструменти → Зберегти словник</strong> · Без словника або коду повернення відновити назви не вдасться. Зберігай коди окремо від копій.</li>
+</ol>
+<p><strong>Відкрити копію</strong> · Передай лише створену папку. Збережи імена файлів та псевдоніми. Після редагування перевір зміни. Перед закриттям збережи словник.</p>
+<p>Перевірка не дає 100% гарантії. Перед передачею переглянь файли вручну.</p>
+</div>
+        <footer><a href="#v-rotation"><small>Назад</small><span>Нові назви · Оцінка токенів</span></a><a href="#v-recipients"><small>Далі</small><span>На агента · Порівняти агентів</span></a></footer></article><article id="v-recipients" data-nav="На агента · Порівняти агентів" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">На агента · Порівняти агентів</h1>
+        <div class="text"><p>Дай двом рецензентам однакову початкову версію з окремими словниками. Вибери одержувача і створи папку для кожного.</p>
+<ol>
+<li><strong>Інструменти → Політика маскування → Розширена приватність → На агента</strong> · Кожен агент має окремі назви й папку. Перемикання повертає його копію з правками.</li>
+<li><strong>Codex → Claude Code → Codex</strong> · Нова копія береться з того самого коміту. Вона матиме власні назви й код повернення. Правки першого агента залишаться в поточному сеансі.</li>
+<li><strong>Перевірити зміни</strong> · Повтори перевірку для кожного одержувача після збереження його змін у відповідній копії.</li>
+<li><strong>Інструменти → Порівняти агентів</strong> · Остання перевірка кожної копії. Перевір її знову після редагування.</li>
+</ol>
+<p><strong>Завершити сеанс</strong> · Буде закрито словники всіх агентів. Збережи коди повернення або словники кожної копії. Папки залишаться на диску.</p>
+<p><a class="shot" href="../media/veil-agents-uk.png" title="Відкрити зображення"><img alt="На агента · Порівняти агентів" decoding="async" loading="lazy" src="../media/veil-agents-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-export"><small>Назад</small><span>Перед передачею · Звіт про приватність</span></a><a href="#v-zip"><small>Далі</small><span>Копія для іншого агента · ZIP</span></a></footer></article><article id="v-zip" data-nav="Копія для іншого агента · ZIP" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Копія для іншого агента · ZIP</h1>
+        <div class="text"><p>Для зовнішньої перевірки почни з уже створеної копії. Не додавай код повернення до архіву для одержувача.</p>
+<ol>
+<li><strong>Інструменти → Копія для іншого агента… → Агент</strong> · Інший агент отримає нову копію.</li>
+<li><strong>Формат → ZIP без метаданих джерела</strong> · У ZIP лише показані файли, без дат оригіналу та прихованих даних Finder. Архів не зашифровано.</li>
+<li><strong>Я перевірив нову копію → Створити копію</strong> · Зовнішній запуск не успадковує захист Guard. Продовж сеанс у Veil, щоб увімкнути захист.</li>
+<li><strong>Приватний код повернення</strong> · Збережи код окремо. Агенту передай тільки копію. Для перегляду правок обери ту саму гілку, файли й політику та натисни «Продовжити…». ZIP спочатку розпакуй.</li>
+</ol>
+<p><strong>Продовжити… → Вибрати копію → Перевірити зміни</strong> · Перевір код повернення, гілку, коміт, політику та вибрані файли.</p>
+</div>
+        <footer><a href="#v-recipients"><small>Назад</small><span>На агента · Порівняти агентів</span></a><a href="#v-codex"><small>Далі</small><span>Запит · Codex CLI</span></a></footer></article><article id="v-codex" data-nav="Запит · Codex CLI" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Запит · Codex CLI</h1>
+        <div class="text"><p>Для прямого запиту вибери копію Codex і встанови Codex CLI. Перевір політику до створення копії.</p>
+<ol>
+<li><strong>Інструменти → Політика маскування → Дозволити підтверджені запити Codex та мережу гостя → Застосувати політику</strong> · Codex CLI працює на цьому Mac і надсилає запит та контекст копії провайдеру. Доступ команд до оригіналу перевіряється перед запуском. Це не віртуальна машина.</li>
+<li><strong>Запит → Текст завдання або повідомлення компілятора → Показати точний запит</strong> · Заміни імена клієнтів ролями. Прибери шляхи з повідомлень компілятора та перечитай кожен рядок запиту.</li>
+<li><strong>Я перевірив запит і копію → Надіслати в Codex</strong> · Підтверджуй лише тоді, коли і копію, і повідомлення можна передати за межі Mac.</li>
+</ol>
+<p><strong>Уточнити на Mac · Запропонувати імена</strong> · Локальні підказки потребують доступної моделі Apple. Копіювання вручну та прямий чат перебувають поза контролем Veil.</p>
+<p><strong>Мережеві запити вимкнені політикою цього сеансу.</strong> Збережи словник і переглянь політику перед новим сеансом. Не обходь обмеження адміністратора.</p>
+<p><strong>Зупинити запит</strong> · Запит зупинено. Перевір уже записані зміни.</p>
+</div>
+        <footer><a href="#v-zip"><small>Назад</small><span>Копія для іншого агента · ZIP</span></a><a href="#v-guard"><small>Далі</small><span>Захистити сеанс через Guard</span></a></footer></article><article id="v-guard" data-nav="Захистити сеанс через Guard" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Захистити сеанс через Guard</h1>
+        <div class="text"><p>Запусти Guard на тому самому Mac і створи папку у Veil. Сам зв’язок ще не підтверджує наявність знімка проєкту.</p>
+<ol>
+<li><strong>Перевірити зв’язок → Захистити сеанс через Guard</strong> · У Pulse передаються лічильники. Знімок створюється в Guard перед записом.</li>
+<li><strong>Статистика сеансу</strong> · Звір ідентифікатор сеансу в Pulse. Перед дозволом на запис перевір шлях і вільне місце.</li>
+<li><strong>Передати в Guard</strong> · Буде передано лише активну копію. Закриються словники інших агентів. Спочатку збережи їх або їхні коди повернення.</li>
+<li><strong>Передати сеанс</strong> · Локально передаються словник, робочі шляхи та правила повернення. Копія залишиться на місці. Після підтвердження це вікно звільнить сеанс. Правки треба перевірити знову.</li>
+</ol>
+<p><strong>Захист сеансу Guard не підтверджено</strong> · Захист не підтверджено. Запит Codex і запис призупинено.</p>
+<p>Немає підтвердження. Перевір обидва вікна перед записом.</p>
+<p><a class="shot" href="../media/veil-guard-uk.png" title="Відкрити зображення"><img alt="Захистити сеанс через Guard" decoding="async" loading="lazy" src="../media/veil-guard-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-codex"><small>Назад</small><span>Запит · Codex CLI</span></a><a href="#v-guest"><small>Далі</small><span>Гостьова macOS · Guard</span></a></footer></article><article id="v-guest" data-nav="Гостьова macOS · Guard" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Гостьова macOS · Guard</h1>
+        <div class="text"><p>Запуск гостьової системи доступний у розділі Veil застосунку Guard. Вибери сумісного одержувача та експортовану папку.</p>
+<ol>
+<li><strong>Guard · Veil → Інструменти → Гостьова macOS</strong> · Вибери підготовлений чистий образ macOS на APFS без особистих даних. Veil створить копію. Системний фільтр не активується. Мережа через NAT може давати доступ до локальних адрес.</li>
+<li><strong>Агент → Дозволити гостьовій системі мережу через NAT</strong> · Для локального завдання залиш мережу вимкненою. Не монтуй оригінальний репозиторій у гостьовій системі.</li>
+<li><strong>Вибрати образ і запустити копію</strong> · У гостьовій системі скопіюй файли з <code>Input</code> до <code>Export/Project</code>. Відкрий Термінал у <code>Export/Project</code> і запусти агента. Після редагування вимкни гостьову систему.</li>
+<li><strong>Отримати результат</strong> · Переглянь повернені файли й відхили несподівані доповнення.</li>
+</ol>
+</div>
+        <footer><a href="#v-guard"><small>Назад</small><span>Захистити сеанс через Guard</span></a><a href="#v-return"><small>Далі</small><span>Повернення правок · Правила повернення</span></a></footer></article><article id="v-return" data-nav="Повернення правок · Правила повернення" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Повернення правок · Правила повернення</h1>
+        <div class="text"><p>Якщо нове ім’я чи перейменування файлу заважає перегляду, збережи папку з правками. Спочатку звір одержувача та код повернення.</p>
+<ol>
+<li><strong>Перевірити зміни</strong> · Збережи початковий набір файлів. Перевір назви, розмір, посилання та додаткові файли.</li>
+<li><strong>Інструменти → Правила повернення</strong> · Задай власні шляхи для нових файлів і перейменувань, псевдоніми для видалення та локальні імена нових символів. Не вставляй правила, отримані від агента.</li>
+<li><strong>Зберегти правила → Перевірити зміни</strong> · Наприклад, зістав новий ідентифікатор <code>extra</code> із <code>amount</code>, лише якщо це ім’я вільне. Повторно переглянь різницю.</li>
+</ol>
+<p><code>{"create":{},"delete":[],"rename":{},"names":{"extra":"amount"}}</code></p>
+<p>Невідома або змінена позначка. Попроси агента зберегти псевдоніми та обрамлення рядків.</p>
+<p>Неоднозначне або нове ім’я. Уточни псевдонім чи додай назву в правилах повернення.</p>
+<p><strong>Повернення призупинено</strong> · Не видаляй копію. Збережи приватний код повернення та перевір причину вище.</p>
+<p><a class="shot" href="../media/veil-review-uk.png" title="Відкрити зображення"><img alt="Повернення правок · Правила повернення" decoding="async" loading="lazy" src="../media/veil-review-uk.png"/></a></p>
+</div>
+        <footer><a href="#v-guest"><small>Назад</small><span>Гостьова macOS · Guard</span></a><a href="#v-apply"><small>Далі</small><span>План змін у проєкті · Відкат</span></a></footer></article><article id="v-apply" data-nav="План змін у проєкті · Відкат" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">План змін у проєкті · Відкат</h1>
+        <div class="text"><p>Щоб застосувати частину виправлення, познач потрібні фрагменти й перевір план змін. Для окремої пропозиції вибирай цілі файли.</p>
+<ol>
+<li><strong>Перевірити зміни → Зберегти окремо…</strong> В окрему папку можна зберегти лише цілі файли без видалень.</li>
+<li><strong>План змін у проєкті…</strong> Звір репозиторій, гілку й коміт. Переглянь кожне додавання, заміну й видалення. Зупинись, якщо колега змінив ті самі рядки. Є підготовлені зміни в Git. Заверши роботу з ними перед записом.</li>
+<li><strong>Підтверджую перелічені правки → Записати в проєкт</strong> · Veil збереже зашифровану резервну копію перед записом. Дозвіл на Вʼязку ключів потрібен для відкату. Коміту не буде. Перевір зміни в Git і запусти тести.</li>
+<li><strong>Інструменти → Зашифроване сховище → Резервні копії → Перевірити відкат</strong> · Резервні копії. Для відкату відкрий потрібний репозиторій.</li>
+</ol>
+<p><strong>Запис через Guard</strong> · Для запису передай сеанс у Guard.</p>
+<p><strong>Злити зміни без перетинів перед переглядом</strong> · Вміст змінився. Онови перегляд або перевір тристороннє злиття.</p>
+</div>
+        <footer><a href="#v-return"><small>Назад</small><span>Повернення правок · Правила повернення</span></a><a href="#v-recovery"><small>Далі</small><span>Продовжити сеанс · Зашифроване сховище</span></a></footer></article><article id="v-recovery" data-nav="Продовжити сеанс · Зашифроване сховище" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Продовжити сеанс · Зашифроване сховище</h1>
+        <div class="text"><p>Скористайся збереженим сеансом або приватним кодом. Нова копія тієї самої гілки отримає інші псевдоніми.</p>
+<ol>
+<li><strong>Інструменти → Зашифроване сховище → Налаштування → Автоматично зберігати словники</strong> · Діє для нових папок копій. Словники шифруються на цьому Mac. Після переривання Veil запропонує відновлення. Для ZIP збережи код окремо.</li>
+<li><strong>Сеанси → Відкрити</strong> · Відкрий сховище та вибери збережену копію. Агент сам не запуститься.</li>
+<li><strong>Указати нові шляхи…</strong> Якщо шляхи змінилися, у сховищі вибери репозиторій і папку копії заново.</li>
+<li><strong>Продовжити… → Вибрати копію</strong> · Вибери ті самі файли й коміт. Встав приватний код та вкажи папку з правками.</li>
+</ol>
+<p><strong>Сеанс відхилено. Перевір гілку, копію й політику.</strong> Перевір код повернення, гілку, коміт, політику та вибрані файли.</p>
+<p><strong>Видалити запис</strong> · Копія, коди повернення та резервні копії залишаться доступними.</p>
+</div>
+        <footer><a href="#v-apply"><small>Назад</small><span>План змін у проєкті · Відкат</span></a><a href="#v-vault"><small>Далі</small><span>Керування даними · Сховище Veil</span></a></footer></article><article id="v-vault" data-nav="Керування даними · Сховище Veil" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Керування даними · Сховище Veil</h1>
+        <div class="text"><p>Збережені словники, резервні копії та журнал цього застосунку. Окремий Veil і Guard мають різні сховища.</p>
+<ol>
+<li><strong>Інструменти → Керування даними… → Експортувати…</strong> До архіву ввійдуть чинні записи сховища. Оригінали, папки агентів і їхні правки потрібно перенести окремо. Термін зберігання не подовжується. Покажи або скопіюй ключ, а потім збережи його в безпечному місці.</li>
+<li><strong>Я зберіг ключ → Вибрати папку й експортувати…</strong> Для кожного архіву створюється новий ключ. Без нього відкрити архів неможливо. Збережи ключ окремо від архіву.</li>
+<li><strong>Імпортувати… → Вибрати архів… → Ключ архіву → Перевірити архів</strong> · Звір ключ і перевір, які записи додадуться. Збережи вихідне сховище до перевірки експорту.</li>
+<li><strong>Імпортувати</strong> · Відкривай лише власні архіви. Імпорт не записує зміни до проєктів. Однакові записи буде пропущено.</li>
+</ol>
+<p><strong>Очистити все…</strong> Буде видалено всі словники, резервні копії та події в цьому сховищі Veil. Зникне можливість відновлювати із цих словників і скасовувати записи із цих резервних копій. Папки обміну й окремі ZIP залишаться. Вводь вказане слово лише тоді, коли хочеш стерти все сховище.</p>
+<p><strong>Неправильний ключ, пошкоджений файл або несумісний формат архіву.</strong> Перевір доступ до ключа й архіву. Збережи копію перед відновленням.</p>
+</div>
+        <footer><a href="#v-recovery"><small>Назад</small><span>Продовжити сеанс · Зашифроване сховище</span></a><a href="#v-diagnostics"><small>Далі</small><span>Стан системи · Звіти</span></a></footer></article><article id="v-diagnostics" data-nav="Стан системи · Звіти" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Стан системи · Звіти</h1>
+        <div class="text"><p>Перед тривалим завданням перевір стан системи. Наприклад, якщо немає оцінок, перевір лічильник токенів, перш ніж змінювати політику маскування.</p>
+<ol>
+<li><strong>Стан системи</strong> · Перевірка сховища охоплює до одного запису. Для перевірки всього архіву виконай експорт.</li>
+<li><strong>Діагностика JSON…</strong> Лише результати перевірок і лічильники. Без шляхів, вмісту файлів і ключів.</li>
+<li><strong>Звіт → Вміст звіту</strong> · Після підготовки копії натисни кнопку звіту. Вибери лише показники, якими хочеш поділитися. Для короткої довідки вибери TXT.</li>
+<li><strong>Формат · PDF / TXT</strong> · Без шляхів, коду та ключів. Експортований файл не зашифровано.</li>
+</ol>
+<p><strong>Veil → Надіслати відгук…</strong> Опиши ситуацію словами без команд, коду й розмітки. Відгук надійде розробнику. Файли й журнали не додаються.</p>
+</div>
+        <footer><a href="#v-vault"><small>Назад</small><span>Керування даними · Сховище Veil</span></a><a href="#connected"><small>Далі</small><span>Захисти сеанс через Guard</span></a></footer></article><article id="connected" data-nav="Захисти сеанс через Guard" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Захисти сеанс через Guard</h1>
+        <div class="text"><ol>
+<li>Відкрий сумісні версії обох програм в одному обліковому записі macOS. Підготуй масковану копію поза вихідним репозиторієм.</li>
+<li>Вибери <strong>Захистити сеанс через Guard</strong>. Дочекайся підтвердження та звір ідентифікатор у Пульсі агентів. Перш ніж розраховувати на відновлення, перевір статус знімка.</li>
+<li>Перед <a class="picture" href="../media/veil-guard-uk.png">передачею</a> збережи словники інших активних сеансів. Вибери <strong>Передати в Guard</strong>. Отримувач використає ту саму копію та псевдоніми. Перевір вибрані зміни ще раз. Дозвіл на запис не переноситься.</li>
+<li>Переглянь пропозицію в Guard. Перевір шляхи й резервну копію перед записом або збережи результат окремо. Якщо місця бракує чи оригінал змінився, зупинись і перевір причину.</li>
+</ol>
+</div>
+        <footer><a href="#v-diagnostics"><small>Назад</small><span>Стан системи · Звіти</span></a><a href="#recovery"><small>Далі</small><span>Як продовжити після перерви</span></a></footer></article><article id="recovery" data-nav="Як продовжити після перерви" data-category="guides">
+        <div class="crumb"><span>Інструкції</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Як продовжити після перерви</h1>
+        <div class="text"><p>Перед тривалим завданням у розділі <strong>Стан системи</strong> перевір Git, локальні правила, токенізатор і відновлення. У <strong>Інструментах → Політика маскування → Розширена приватність</strong> вибери спосіб призначення назв. Нова підготовка створює нові псевдоніми. Щоб зберегти словник, відкрий наявний сеанс.</p>
+<p>Через <strong>Інструменти → Керування даними…</strong> експортуй сховище й збережи ключ окремо. Перевір архів перед очищенням. Якщо сеанс перервався, відкрий його за кодом повернення й звір коміт та робочу папку перед імпортом правок.</p>
+</div>
+        <footer><a href="#connected"><small>Назад</small><span>Захисти сеанс через Guard</span></a><a href="#shortcuts"><small>Далі</small><span>Клавіатурні скорочення та параметри</span></a></footer></article><article id="shortcuts" data-nav="Клавіатурні скорочення та параметри" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Клавіатурні скорочення та параметри</h1>
+        <div class="text"><p>Ці скорочення діють у застосунку. Спочатку закрий діалогові вікна. Пошук охоплює поточний список.</p>
+<ul>
+<li><code>⌘O</code> · Вибрати репозиторій</li>
+<li><code>⌘K</code> · Пошук команд</li>
+<li><code>⌘F</code> · Пошук</li>
+</ul>
+<h3 id="shortcuts--1">Тема</h3>
+<p>Системна · Світла · Темна · MIL</p>
+<h3 id="shortcuts--2">Veil → Перевірити оновлення…</h3>
+<p>Заверши активні завдання та збережи роботу перед оновленням. Відкрий застосунок з папки «Програми» та перевір версію.</p>
+<h3 id="shortcuts--3">Veil → Надіслати відгук…</h3>
+<p>Вкажи версію, послідовність дій та очікуваний результат. Прибери приватні шляхи, ключі й текст проєкту перед надсиланням.</p>
+</div>
+        <footer><a href="#recovery"><small>Назад</small><span>Як продовжити після перерви</span></a><a href="#terminal"><small>Далі</small><span>Термінал і MCP</span></a></footer></article><article id="terminal" data-nav="Термінал і MCP" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Термінал і MCP</h1>
+        <div class="text"><p>Створи тестову гілку й виконай ці локальні перевірки в розпакованій папці Moonpost.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+"$veil" connected
+"$veil" mcp-config
+</code></pre></div>
+<p>Команда перевірки зі стандартними правилами позначає три файли. Четвертий збіг на знімку екрана з’являється після додавання назви <code>Moonpost</code>.</p>
+<p>Команда <code>"$veil" --help</code> покаже, як обрати файли, підготувати зашифрований пакет, переглянути правки, створити звіт і відновити дані. Консольна утиліта й графічний застосунок ведуть окремі записи сеансів. Базова конфігурація MCP не відкриває доступ до довільних папок.</p>
+<p>У Guard відкрий <strong>Налаштування → Стан системи → Налаштувати MCP</strong> і для того самого клієнта окремо налаштуй Guard та Veil. Перезапусти клієнт і перевір <code>guard_status</code> та <code>veil_status</code>. Для захищеної передачі увімкни <strong>Захищені завдання з підтвердженням</strong> для обох серверів, перезапусти клієнт і перевір <code>guard_preflight</code> та <code>veil_connected</code>.</p>
+<p>Для Antigravity, Claude Code, Gemini CLI чи Kiro команда <code>veil run</code> створює одноразову передачу. Перед підтвердженням перевір код, отримувача, масковане завдання й файли. Без відповіді запит відхиляється через 120 секунд. Скасуй неочікуваний запит.</p>
+</div>
+        <footer><a href="#shortcuts"><small>Назад</small><span>Клавіатурні скорочення та параметри</span></a><a href="#cli-reference"><small>Далі</small><span>Довідник CLI</span></a></footer></article><article id="cli-reference" data-nav="Довідник CLI" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Довідник CLI</h1>
+        <div class="text"><p>Виконуй приклади в Терміналі. Заміни позначення великими літерами своїми значеннями. Бери в лапки шляхи з пробілами.</p>
+<p>Працюй у репозиторії Moonpost. Вкажи локальну гілку й відносні шляхи. Не передавай квитанції, ідентифікатори й різницю між файлами.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" --version
+"$veil" branches "$PWD"
+"$veil" files "$PWD" flight/reserve
+"$veil" --ultra preview "$PWD" flight/reserve Reserve.swift
+printf '%s' 'demo@example.invalid' | "$veil" scan
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Команда</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>Перевір установлену версію й допустимі аргументи.</td>
+</tr>
+<tr>
+<td><code>scan</code></td>
+<td>Перевір стандартний ввід, до 12 000 байтів UTF-8.</td>
+</tr>
+<tr>
+<td><code>audit FOLDER [LOCAL_BRANCH]</code></td>
+<td>Перевір папку або коміт гілки. Переглянь пропуски навіть після успішного завершення.</td>
+</tr>
+<tr>
+<td><code>branches REPO</code> · <code>files REPO BRANCH</code></td>
+<td>Перелік гілок із комітами або доступних для вибору файлів.</td>
+</tr>
+<tr>
+<td><code>scope REPO BRANCH ROOT FILE...</code></td>
+<td>Оціни залежності в межах вибірки.</td>
+</tr>
+<tr>
+<td><code>preview REPO BRANCH FILE...</code></td>
+<td>Переглянь замаскований вміст і порівняй токени.</td>
+</tr>
+<tr>
+<td><code>privacy REPO BRANCH FILE...</code></td>
+<td>Перевір зведення ризиків. Переглянь файли вручну.</td>
+</tr>
+<tr>
+<td><code>report pdf NEW_FILE REPO BRANCH FILE...</code> · <code>report txt NEW_FILE REPO BRANCH FILE...</code></td>
+<td>Збережи зведення в новому файлі.</td>
+</tr>
+<tr>
+<td><code>export REPO BRANCH PARENT FILE...</code> · <code>pack REPO BRANCH PARENT FILE...</code></td>
+<td>Створи робочу папку або незашифрований ZIP. Збережи квитанцію окремо.</td>
+</tr>
+<tr>
+<td><code>connected</code> · <code>run REPO BRANCH [FILE...]</code></td>
+<td>Перевір Guard і передай завдання через стандартний ввід. Codex запускається безпосередньо після підтвердження. Інші сумісні клієнти використовують одноразовий код.</td>
+</tr>
+<tr>
+<td><code>check REPO BRANCH RECEIPT KIND FILE...</code></td>
+<td>Локальні перевірки потребують згоди й можуть виконувати код проєкту.</td>
+</tr>
+<tr>
+<td><code>undo REPO BACKUP_ID</code></td>
+<td>Спочатку переглянь план скасування. Підтвердження записує зміни.</td>
+</tr>
+<tr>
+<td><code>sample PARENT WIDTH HEIGHT</code></td>
+<td>Створи тестові файли.</td>
+</tr>
+<tr>
+<td><code>--consent diagnostics</code></td>
+<td>Покажи зведену діагностику за згодою.</td>
+</tr>
+<tr>
+<td><code>mcp-config</code></td>
+<td>Виведи конфігурацію клієнта. Після змін перезапусти його.</td>
+</tr>
+<tr>
+<td><code>mcp</code> · <code>mcp REPO BRANCH FILE...</code> · <code>--workflow mcp</code></td>
+<td>Локальний сервер використовує стандартне введення й виведення. Щоб завершити ручну перевірку, натисни Control-D.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>KIND</strong> · <code>typecheck</code>, <code>swiftTest</code>, <code>swiftBuild</code>.</p>
+<p>Успішна перевірка створює звіт. Переглянь <code>flagged</code>, <code>skipped</code>, <code>truncated</code>, <code>detailsOmitted</code>. Порівняй папку з гілкою, щоб знайти локальні зміни.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">"$veil" audit "$PWD"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+</code></pre></div>
+<h3 id="cli-reference--1">RECEIPT · WORKSPACE</h3>
+<p>Вкажи параметри перед командою. Після експорту використовуй ті самі коміт, файли, налаштування й приватну квитанцію. Переглянь план повторно, якщо він змінився. Не автоматизуй підтвердження.</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Команда</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>review REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>restore REPO BRANCH RECEIPT WORKSPACE PARENT FILE...</code></td>
+<td>Переглянь зміни або збережи відновлені файли окремо.</td>
+</tr>
+<tr>
+<td><code>plan REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>apply REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>Прочитай план. Підтверджуй тільки перевірену контрольну суму. Застосування змінює оригінал.</td>
+</tr>
+<tr>
+<td><code>prompt REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>codex REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>Прочитай завдання зі стандартного вводу. Переглянь його перед відправленням у Codex.</td>
+</tr>
+<tr>
+<td><code>reply REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>Поверни назви у відповіді зі стандартного вводу.</td>
+</tr>
+<tr>
+<td><code>archive REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>list</code> · <code>resume SESSION_ID</code> · <code>reconnect SESSION_ID</code> · <code>revoke SESSION_ID</code></td>
+<td>Збережи сесію, переглянь список, віднови роботу чи передай сесію на перевірку. Відкликання унеможливлює відновлення сесії.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cli-reference--2">Параметри</h3>
+<p><code>veil [OPTIONS] COMMAND [ARGS...]</code></p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Параметри</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>policy JSON</code> · <code>--policy JSON</code></td>
+<td>Використовуй однакову політику протягом сесії.</td>
+</tr>
+<tr>
+<td><code>--ultra</code> · <code>--agent NAME</code></td>
+<td>Короткі псевдоніми або окрема копія для кожного отримувача.</td>
+</tr>
+<tr>
+<td><code>--compiler</code> · <code>--stub PATH</code></td>
+<td>Вимагай перевірку компілятором або фіксовану заглушку залежності.</td>
+</tr>
+<tr>
+<td><code>--decisions JSON</code></td>
+<td>Локальні рішення щодо файлів і назв.</td>
+</tr>
+<tr>
+<td><code>--pick PATH</code> · <code>--hunk PATH INDEX</code> · <code>--merge</code></td>
+<td>Вибери шляхи або фрагменти за номером від нуля. Об’єднуй лише правки без перетинів.</td>
+</tr>
+<tr>
+<td><code>--approve DIGEST</code></td>
+<td>Прив’яжи згоду до показаної контрольної суми.</td>
+</tr>
+<tr>
+<td><code>--codex PATH</code></td>
+<td>Довірений локальний виконуваний файл Codex.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>NAME</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>, <code>cursor</code>, <code>local</code>, <code>other</code>. <strong>run</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<h3 id="cli-reference--3">Приклад · --policy</h3>
+<p>Збережи файл JSON поза проєктом і вкажи шлях до нього. Політика комп’ютера може посилити обмеження.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "version": 1,
+  "level": "strict",
+  "forbidden": ["Moonpost"],
+  "retentionDays": 7,
+  "permitModel": false,
+  "requireCompiler": false,
+  "maxFiles": 40
+}
+</code></pre></div>
+</div>
+        <footer><a href="#terminal"><small>Назад</small><span>Термінал і MCP</span></a><a href="#mcp-tools"><small>Далі</small><span>Інструменти MCP</span></a></footer></article><article id="mcp-tools" data-nav="Інструменти MCP" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Інструменти MCP</h1>
+        <div class="text"><p>Клієнти можуть пересилати результати. Не вводь секрети в аргументах.</p>
+<p>Виведи конфігурацію клієнта. Після змін перезапусти його.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.veil]
+command = "/Applications/Veil.app/Contents/MacOS/veil"
+args = ["mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Доступ</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_status</code></td>
+<td>Рівень доступу й версія.</td>
+</tr>
+<tr>
+<td><code>veil_scan {"text":"demo@example.invalid"}</code></td>
+<td>Перевір переданий текст, до 12 000 байтів UTF-8. Клієнт уже бачить цей текст.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">veil_privacy</h3>
+<p>Вибірка фіксується під час запуску. Для зміни файлів перезапусти сервер.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["mcp", "/absolute/path/to/Moonpost", "flight/reserve", "Reserve.swift"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_privacy</code></td>
+<td>Перевір зведення ризиків. Переглянь файли вручну.</td>
+</tr>
+<tr>
+<td><code>veil_report {"format":"txt"}</code> · <code>veil_report {"format":"pdf"}</code></td>
+<td>Текст або PDF у форматі base64.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--share-masked</h3>
+<p>Дозволяй читання замаскованого вмісту лише після перевірки й за умови <code>"permitModel": true</code>.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-text">veil --policy JSON --share-masked mcp REPO BRANCH FILE...
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_files</code> · <code>veil_read {"id":"1"}</code></td>
+<td>Отримай список псевдонімів і читай за ID. Щоб продовжити, передай <code>nextOffset</code> як <code>offset</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--4">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--workflow", "mcp"]
+</code></pre></div>
+<p><code>mode</code> · <code>standard</code>, <code>ultra</code>. <code>veil_accept</code> · <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_connected</code></td>
+<td>Перевір зв’язок із Guard.</td>
+</tr>
+<tr>
+<td><code>veil_accept {"agent":"kiro","code":"CODE"}</code> · <code>veil_start {"task":"Review 0.05","mode":"ultra"}</code></td>
+<td>Прийми передавання протягом трьох хвилин або почни із завдання без секретів. Підтвердь локально.</td>
+</tr>
+<tr>
+<td><code>veil_files</code> · <code>veil_read {"id":"1"}</code></td>
+<td>Отримай список псевдонімів і читай за ID. Щоб продовжити, передай <code>nextOffset</code> як <code>offset</code>.</td>
+</tr>
+<tr>
+<td><code>veil_submit {"id":"1","text":"MASKED_FILE_TEXT"}</code></td>
+<td>Передай весь замаскований файл у пам’ять.</td>
+</tr>
+<tr>
+<td><code>veil_report {"format":"txt"}</code> · <code>veil_report {"format":"pdf"}</code></td>
+<td>Текст або PDF у форматі base64.</td>
+</tr>
+<tr>
+<td><code>veil_review</code> · <code>veil_end</code></td>
+<td>Передай на перевірку без застосування або відкинь очікувані зміни.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Почни з <code>veil_start</code> або <code>veil_accept</code>. Залиш той самий сервер відкритим до перегляду. Через 15 хвилин бездіяльності підтвердь доступ знову. У разі збою правки з пам’яті втрачаються. Якщо Guard перезапустився, перевір знімок і створи нову сесію.</p>
+<p>Ці параметри діють лише для цього сервера. Окремо перевір інші дозволи клієнта на файли й командну оболонку.</p>
+<h3 id="mcp-tools--5">Якщо інструмента немає</h3>
+<p>Заміни аргументи в наявному записі без додавання другого сервера. Перезапусти клієнт і переглянь список інструментів. Після оновлення перевір шлях до програми. Для від’єднання прибери запис і перезапусти клієнт.</p>
+</div>
+        <footer><a href="#cli-reference"><small>Назад</small><span>Довідник CLI</span></a><a href="#cancel"><small>Далі</small><span>Керування завданням</span></a></footer></article><article id="cancel" data-nav="Керування завданням" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Керування завданням</h1>
+        <div class="text"><ul>
+<li>Під час читання репозиторію, пошуку чутливих даних і створення копії видно етап, індикатор роботи та час від початку. Натисни <strong>Скасувати</strong> або Esc, щоб закрити перегляд. Запізнілий результат не відкриє закрите вікно й не змінить новий вибір.</li>
+<li>Вікна підтвердження CLI і MCP показують час до відмови. Veil відхилить запит на маскований контекст через 120 секунд без згоди або якщо клієнт MCP від’єднається.</li>
+<li>Після зупинки агента дочекайся завершення його процесу, перш ніж знову використовувати папку. Перед наступним захищеним запуском перевір з’єднання з Guard.</li>
+</ul>
+</div>
+        <footer><a href="#mcp-tools"><small>Назад</small><span>Інструменти MCP</span></a><a href="#release"><small>Далі</small><span>Зміни у версії</span></a></footer></article><article id="release" data-nav="Зміни у версії" data-category="reference">
+        <div class="crumb"><span>Довідник</span><span>/</span><bdi>0.22.1</bdi></div>
+        <h1 tabindex="-1">Зміни у версії</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/veil-releases/releases/tag/v0.22.1">Зміни у версії · v0.22.1</a></p>
+<p>Ця версія застосунку та її знімки екрана доступні англійською, українською, німецькою та іспанською.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">grep '  Veil-0.22.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+</code></pre></div>
+</div>
+        <footer><a href="#cancel"><small>Назад</small><span>Керування завданням</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="На цій сторінці" data-tasks="Типові завдання">Типові завдання</h2><div id="toc"><a href="#install">Почни з перевірки приватності</a><a href="#moonpost-git">Moonpost · Git</a><a href="#connected">Захисти сеанс через Guard</a><a href="#terminal">Термінал і MCP</a><a href="#limits">Обмеження й відновлення</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/veil-releases/releases/tag/v0.22.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Завантажити для Mac</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>Зміни у версії</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>Роздрукувати посібник</button>
+</section>
+<section><h2>Пов’язані посібники</h2><a class="pair" href="https://suteki.github.io/ai-integrity-guard/0.22.1/uk/#connected"><img src="../../guard.png" alt="" width="26" height="26">AI Integrity Guard<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="Пошук у посібнику"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="Пошук у посібнику" aria-label="Пошук у посібнику" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="Закрити"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="Відкрити зображення"><button data-close aria-label="Закрити"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>
