@@ -18,9 +18,8 @@ function inView(element, container) {
   if (!element) return;
   const {top, bottom} = element.getBoundingClientRect();
   const rect = container.getBoundingClientRect();
-  if (top < rect.top + 12 || bottom > rect.bottom - 12) {
-    container.scrollTop += top - rect.top - rect.height * .35;
-  }
+  if (top < rect.top) container.scrollTop += top - rect.top - 8;
+  else if (bottom > rect.bottom) container.scrollTop += bottom - rect.bottom + 8;
 }
 function drawer(open) {
   document.body.classList.toggle('drawer',open);
