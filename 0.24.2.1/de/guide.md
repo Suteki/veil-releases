@@ -60,6 +60,8 @@ Wähle Swift- oder TypeScript-Dateien aus einem einzelnen Git-Commit aus. Veil l
 
 Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/de/) kannst du zusätzlich die Sitzung überwachen, Schnappschüsse erstellen und Änderungen rückgängig machen.
 
+[GateCheck](https://github.com/Suteki/gatecheck) prüft die Sicherheitseinstellungen von macOS, DNS und Git-Repositories, ohne Änderungen vorzunehmen.
+
 ![Eine Datei auswählen, Namen maskieren, Berechnung prüfen und Übergabe vorbereiten](../media/veil-flow-de.gif)
 
 *Moonpost ist ein fiktiver Lieferdienst. Die Aufnahmen zeigen die echte Oberfläche von Veil. Die Dateien werden lokal bearbeitet, der Empfang durch Guard ist simuliert. Du kannst die Übung wiederholen, ohne Code an ein Modell zu senden.*

@@ -60,6 +60,8 @@ Bir Git işleminden Swift veya TypeScript dosyalarını seçin. Veil, Mac'inizde
 
 Veil bağımsız olarak çalışır. [AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/tr/) oturum izleme, anlık görüntü ve geri alma özellikleri ekler.
 
+[GateCheck](https://github.com/Suteki/gatecheck) macOS güvenlik ayarlarını, DNS’i ve Git depolarını değişiklik yapmadan denetler.
+
 ![Bir dosya seçme, dosyayı maskleme, çarpanı inceleme ve elden geçişi hazırlama](../media/veil-flow-tr.gif)
 
 *Moonpost, bir teslimat hizmeti olarak sanatsal bir hizmettir. Bu örnekte yer alan ekranlar gerçek bir Veil ekranıdır. Örnek, yerel dosya düzenlemeleri ve simüle edilmiş bir Guard alıcısı kullanmaktadır. Kodu hiçbir modela göndermeden tekrarlayabilirsiniz.*

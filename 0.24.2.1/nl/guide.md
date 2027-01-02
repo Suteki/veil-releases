@@ -60,6 +60,8 @@ Kies Swift- of TypeScript-bestanden uit een enkele Git-commit. Veil maakt een ap
 
 Veil werkt op zijn eigen. [AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/nl/) voegt sessiecontrole, schermen en herstel toe.
 
+[GateCheck](https://github.com/Suteki/gatecheck) controleert de beveiligingsinstellingen van macOS, DNS en Git-repositories zonder iets te wijzigen.
+
 ![Een bestand selecteren, het maskeren, de vermenigvuldiger controleren en een handover voorbereiden](../media/veil-flow-nl.gif)
 
 *Moonpost is een fictieve leveringsdienst. Deze zijn echte Veil-schermen. Het voorbeeld gebruikt lokale bestandswijzigingen en een gesimuleerde Guard-ontvanger. U kunt het herhalen zonder code te sturen naar een model.*

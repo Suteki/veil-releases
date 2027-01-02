@@ -60,6 +60,8 @@
 
 Veil 單獨運作。[AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/zh-Hant/) 提供會話監控、快照與回滾功能。
 
+[GateCheck](https://github.com/Suteki/gatecheck) 以唯讀方式檢查 macOS 安全性設定、DNS 和 Git 儲存庫。
+
 ![選擇一個檔案、遮罩它、檢視乘數並準備移交](../media/veil-flow-zh-Hant.gif)
 
 *Moonpost 是一個虛構的遞送服務。這些是真實的 Veil 屏幕。此範例使用本地檔案編輯以及模擬的 Guard 接收器。你可以重複執行，且無需將代碼傳送至任何模型。*

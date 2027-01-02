@@ -60,6 +60,8 @@ Select Swift or TypeScript files from a single Git commit. Veil creates a separa
 
 Veil works on its own. [AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/en/) adds session monitoring, snapshots and rollback.
 
+[GateCheck](https://github.com/Suteki/gatecheck) checks macOS security settings, DNS and Git repositories without changing them.
+
 ![Selecting one file, masking it, reviewing the multiplier and preparing a handoff](../media/veil-flow-en.gif)
 
 *Moonpost is a fictional delivery service. These are real Veil screens. The example uses local file edits and a simulated Guard receiver. You can repeat it without sending code to any model.*

@@ -60,6 +60,8 @@
 
 Veil는 자체적으로 작동합니다. [AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/ko/)는 세션 모니터링, 스토리지 및 롤백 기능을 추가합니다.
 
+[GateCheck](https://github.com/Suteki/gatecheck)는 macOS 보안 설정, DNS 및 Git 저장소를 변경하지 않고 점검합니다.
+
 ![하나의 파일을 선택하고 마스킹, 증가율 확인 및 손over 준비](../media/veil-flow-ko.gif)
 
 *Moonpost는 가상의 배달 서비스입니다. 이 예제는 실제 Veil 화면을 사용하고 있으며, 로컬 파일 편집과 시뮬레이트된 Guard 수신기 사용을 예시로 제시하고 있습니다. 코드를 모델에 전송하지 않고 반복하여 사용할 수 있습니다.*

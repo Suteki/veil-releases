@@ -60,6 +60,8 @@ Seleziona file Swift o TypeScript da un singolo commit Git. Veil crea una copia 
 
 Veil funziona da solo. [AI Integrity Guard](https://suteki.github.io/ai-integrity-guard/0.24.2.1/it/) aggiunge il monitoraggio delle sessioni, snapshot e ripristino.
 
+[GateCheck](https://github.com/Suteki/gatecheck) verifica le impostazioni di sicurezza di macOS, il DNS e i repository Git senza apportare modifiche.
+
 ![Selezionare un file, mascherarlo, verificare il moltiplicatore e preparare la consegna](../media/veil-flow-it.gif)
 
 *Moonpost è un servizio di consegna fantasioso. Schermate mostrate sono reali di Veil. L'esempio utilizza modifiche a file locali e un ricevitore simulato di Guard. Puoi ripeterlo senza inviare codice a nessun modello.*
