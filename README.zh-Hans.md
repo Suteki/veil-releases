@@ -1,12 +1,12 @@
 # Veil
 
-[![版本 0.24.2.1](badges/zh-Hans/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![测试 165 项通过](badges/zh-Hans/tests.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![版本 0.25.0](badges/zh-Hans/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![测试 179 项通过](badges/zh-Hans/tests.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [开发者检查与版本历史](#安全与透明度)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · **简体中文** · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[使用手册](https://suteki.github.io/veil/0.24.2.1/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/veil/releases) · [发行说明 · 0.24.2.1](NOTES.zh-Hans.md)
+**[使用手册](https://suteki.github.io/veil/0.25.0/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/veil/releases) · [发行说明 · 0.25.0](NOTES.zh-Hans.md)
 
 **Veil** 是一款 macOS 应用，可隐藏项目中的内部名称，让你只与 AI 智能体共享它需要的代码。
 
@@ -23,6 +23,8 @@ Veil 独立运行。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-
 *Moonpost 是一个虚构的递送服务。这些是真实的 Veil 屏幕示例。该示例使用本地文件编辑和模拟的 Guard 接收器。你可以重复操作，而无需将代码发送给任何模型。*
 
 **自动检查无法保证 100% 的隐私安全。** 发送前请亲自检查每个文件和任务说明。有权访问原始文件夹的本地智能体仍能读取其中的内容。
+
+Moonpost 的所有数据均为虚构，包括会话和卡片 ID。
 
 ## 从一次隐私检查开始
 
@@ -48,11 +50,9 @@ Veil 独立运行。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-
 
 **两行看起来一样，改了哪里？** 在审阅时开启 **显示空白字符**。圆点表示空格，⇥ 表示制表符，↵ 表示换行。接受修改前请核对 Unicode 码位。这些标记只在预览中显示。
 
-## 离线模式
+![共享前 · 隐私报告](media/veil-compare-zh-Hans.png)
 
-打开 **Veil → 安全与隐私** 可查看 Mac 上保留了哪些信息、应用连接时的时机，以及如何检查已安装的版本。开启 **离线模式** 可暂停更新检查、下载、远程完整性验证和反馈功能。不过仍可验证本地签名。拥有访问原始项目权限的代理仍可读取该项目。
-
-在每个应用中单独启用它。它不会隔离其他代理、浏览器或系统服务。如需接收更新，请将其关闭。
+[脱敏策略 · 数量处理](media/veil-policy-zh-Hans.png)
 
 ## 安全与透明度
 
@@ -62,17 +62,28 @@ Veil 独立运行。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-
 
 | 版本 | 构建号 | 测试 · 项通过 | 已跳过 | 安全与隐私 | 报告 |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### 离线模式
+
+打开 **Veil → 安全与隐私** 可查看 Mac 上保留了哪些信息、应用连接时的时机，以及如何检查已安装的版本。开启 **离线模式** 可暂停更新检查、下载、远程完整性验证和反馈功能。不过仍可验证本地签名。拥有访问原始项目权限的代理仍可读取该项目。
+
+在每个应用中单独启用它。它不会隔离其他代理、浏览器或系统服务。如需接收更新，请将其关闭。
+
+![离线模式](media/veil-privacy-zh-Hans.png)
 
 ### 验证安装程序
 
-下载同一版本的 DMG 和 `veil-privacy-0.24.2.1.zip`。将 ZIP 解压至空文件夹，并将 DMG 放入其中。通过另一个可信渠道核对公钥指纹。在“终端”中进入该文件夹运行以下命令。如有任何检查失败，请停止操作。
+下载同一版本的 DMG 和 `veil-privacy-0.25.0.zip`。将 ZIP 解压至空文件夹，并将 DMG 放入其中。通过另一个可信渠道核对公钥指纹。在“终端”中进入该文件夹运行以下命令。如有任何检查失败，请停止操作。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[辅助功能](media/veil-accessibility-zh-Hans.png)
 
 ## 尝试一次可逆编辑
 
@@ -96,9 +107,17 @@ shasum -a 256 -c SHA256SUMS
 
 示例将 7% 分配给 Codex，9% 分配给 Claude Code，8% 分配给 Antigravity。这些是测试输入。将各提案与相同的起始提交进行对比。选择 8% 的变更，并在提交前运行项目的测试。
 
+**工具 → 比较智能体** · 刷新两个副本，选择两个智能体，筛选不同的编辑或仅一方修改过的文件。检查还原的名称并显示空白字符。副本缺失时无法判断是否有更改。比较为只读操作。返回所选副本，重新检查编辑，在项目计划中逐项确认更改。
+
+![比较智能体](media/veil-choices-zh-Hans.gif)
+
 ### Ultra 模式会减少令牌用量吗？
 
 打开 [令牌对比](media/veil-tokens-zh-Hans.png)。将 Ultra 与标准掩码 **以及** 原始版本进行对比。更短的别名可以降低掩码成本，但即使文件很小，其占用的令牌数仍可能超过原始文件。不同分词器和别名会导致计数有所差异。这些数值不反映服务提供商的费用或回答质量。
+
+![新别名 · 令牌估算](media/veil-tokens-zh-Hans.png)
+
+[比较智能体](media/veil-proposals-zh-Hans.png)
 
 ## 使用 Guard 保护会话
 
@@ -106,6 +125,10 @@ shasum -a 256 -c SHA256SUMS
 2. 选择 **使用 Guard 保护此会话**。等待确认，并在 Agent Pulse 中匹配会话 ID。在依赖恢复之前，请检查实际的快照状态。
 3. 对于一次 [handoff](media/veil-guard-zh-Hans.png)，请先保存其他活动字典。选择 **Transfer to Guard**。接收应用将重用该副本及其别名。请再次检查您的选择。写入权限不会转移。
 4. 在批准写入操作前，请检查 Guard 中的变更情况。请核实路径，并在保存前进行备份。如果空间不足或原始文件已发生更改，请停止操作并重新评估。
+
+![使用 Guard 保护会话](media/veil-guard-zh-Hans.png)
+
+[macOS 虚拟机 · Guard](media/veil-guest-zh-Hans.png)
 
 ## 终端和MCP
 
@@ -127,11 +150,17 @@ CLI 示例使用内置规则并匹配三个文件。截图中的第四个匹配�
 
 对于 Antigravity、Claude Code、Gemini CLI 或 Kiro，执行 `veil run` 会创建一次性的交接。在批准前，请检查代码、接收方、掩码任务和文件。未响应的提示将在 120 秒后过期。可取消意外请求。
 
+![提示 · Codex CLI](media/veil-prompt-zh-Hans.png)
+
+![veil --help](media/cli.png)
+
 ## 断开后继续
 
 使用 **Health Check** 在执行长时间任务前检查 Git、本地策略、分词器和恢复情况。在 **工具 → 隐私策略 → 高级隐私** 中选择名称的分配方式。新建准备流程将生成新的别名。重新打开现有会话以保留其词典。
 
 在 **工具 → 管理数据…** 中，导出保险箱并单独保存密钥。导出归档文件后进行验证，再清除数据。如果会话被中断，请重新打开会话凭证，并检查提交记录和工作区，再导入编辑内容。
+
+![管理数据 · Veil 保险库](media/veil-vault-zh-Hans.png)
 
 ## 限制与恢复
 
@@ -139,3 +168,5 @@ CLI 示例使用内置规则并匹配三个文件。截图中的第四个匹配�
 - 名称可能会发生变化，而结构、数值、依赖关系和行为仍可识别。掩码代码可能无法编译。请检查恢复的代码并在本地进行测试。
 - 一个被掩码的文件夹无法将进程与 Mac 的其余部分隔离开来。当隔离至关重要时，请使用独立的虚拟机，仅授予其访问已审核副本的权限。
 - 丢失的字典可能导致无法恢复原始名称。
+
+![取回更改 · 更改取回规则](media/veil-rules-zh-Hans.png)

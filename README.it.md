@@ -1,12 +1,12 @@
 # Veil
 
-[![Versione 0.24.2.1](badges/it/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Test 165 superati](badges/it/tests.svg)](#sicurezza-e-trasparenza) [![Saltati 5](badges/it/skips.svg)](#sicurezza-e-trasparenza) [![Sicurezza e privacy 8/8](badges/it/checks.svg)](#sicurezza-e-trasparenza) [![macOS Autenticata](badges/it/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Rapporti Firmati](badges/it/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![Versione 0.25.0](badges/it/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Test 179 superati](badges/it/tests.svg)](#sicurezza-e-trasparenza) [![Saltati 5](badges/it/skips.svg)](#sicurezza-e-trasparenza) [![Sicurezza e privacy 8/8](badges/it/checks.svg)](#sicurezza-e-trasparenza) [![macOS Autenticata](badges/it/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Rapporti Firmati](badges/it/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [Verifiche dello sviluppatore e cronologia delle versioni](#sicurezza-e-trasparenza)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · **Italiano** · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Guida utente](https://suteki.github.io/veil/0.24.2.1/it/)** · [Scarica per Mac](https://github.com/Suteki/veil/releases) · [Note di rilascio · 0.24.2.1](NOTES.it.md)
+**[Guida utente](https://suteki.github.io/veil/0.25.0/it/)** · [Scarica per Mac](https://github.com/Suteki/veil/releases) · [Note di rilascio · 0.25.0](NOTES.it.md)
 
 **Veil** per macOS ti aiuta a mascherare i nomi interni e a condividere solo il codice che serve all’agente IA.
 
@@ -23,6 +23,8 @@ Veil funziona da solo. [AI Integrity Guard](https://github.com/Suteki/ai-integri
 *Moonpost è un servizio di consegna fantasioso. Schermate mostrate sono reali di Veil. L'esempio utilizza modifiche a file locali e un ricevitore simulato di Guard. Puoi ripeterlo senza inviare codice a nessun modello.*
 
 **Nessun controllo automatico garantisce la privacy al 100%.** Controlla personalmente ogni file e la richiesta prima dell’invio. Un agente locale con accesso alla cartella originale può ancora leggerne il contenuto.
+
+I dati di Moonpost sono fittizi, inclusi gli identificativi di sessioni e schede.
 
 ## Inizia con un controllo sulla privacy
 
@@ -48,11 +50,9 @@ Se una versione precedente non trova questo aggiornamento, salva i dizionari ed 
 
 **Le righe sembrano identiche. Che cosa è cambiato?** Durante la revisione attiva **Mostra spazi bianchi**. Un punto indica uno spazio, ⇥ una tabulazione e ↵ un ritorno a capo. Controlla i codici Unicode prima di accettare la modifica. I segni compaiono solo nell’anteprima.
 
-## Modalità offline
+![Prima di condividere · Rapporto sulla privacy](media/veil-compare-it.png)
 
-Apri **Veil → Sicurezza e Privacy** per vedere cosa rimane sul tuo Mac, quando l'app si connette e come controllare la versione installata. Attiva il **modalità offline** per sospendere i controlli aggiornamenti, i download, i controlli di integrità remota e il feedback. Puoi comunque verificare la firma locale. Un agente con accesso al tuo progetto originale può ancora leggerlo.
-
-Attivarlo separatamente in ogni app. Non isola altri agenti, browser o servizi del sistema. Disattivarlo per ricevere nuovi aggiornamenti.
+[Regole di mascheramento · Gestione numeri](media/veil-policy-it.png)
 
 ## Sicurezza e trasparenza
 
@@ -62,17 +62,28 @@ Le verifiche dello sviluppatore riguardano solo le build e gli scenari elencati.
 
 | Versione | Build | Test · superati | Saltati | Sicurezza e privacy | Rapporti |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### Modalità offline
+
+Apri **Veil → Sicurezza e Privacy** per vedere cosa rimane sul tuo Mac, quando l'app si connette e come controllare la versione installata. Attiva il **modalità offline** per sospendere i controlli aggiornamenti, i download, i controlli di integrità remota e il feedback. Puoi comunque verificare la firma locale. Un agente con accesso al tuo progetto originale può ancora leggerlo.
+
+Attivarlo separatamente in ogni app. Non isola altri agenti, browser o servizi del sistema. Disattivarlo per ricevere nuovi aggiornamenti.
+
+![Modalità offline](media/veil-privacy-it.png)
 
 ### Verifica l'installer
 
-Scarica il DMG e lo `veil-privacy-0.24.2.1.zip` della stessa versione. Estrai lo ZIP in una cartella vuota e copia il DMG nella stessa cartella. Verifica l’impronta della chiave pubblica tramite un altro canale affidabile. Esegui i comandi in questa cartella dal Terminale. Interrompi la procedura se un controllo fallisce.
+Scarica il DMG e lo `veil-privacy-0.25.0.zip` della stessa versione. Estrai lo ZIP in una cartella vuota e copia il DMG nella stessa cartella. Verifica l’impronta della chiave pubblica tramite un altro canale affidabile. Esegui i comandi in questa cartella dal Terminale. Interrompi la procedura se un controllo fallisce.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[Accessibilità](media/veil-accessibility-it.png)
 
 ## Prova una modifica reversibile
 
@@ -96,9 +107,17 @@ Usa **Per Sessione** per avere un set fresco di alias ogni volta. Seleziona **Pe
 
 L'esempio assegna il 7% a Codex, il 9% a Claude Code e il 8% a Antigravity. Si tratta di input di prova. Confronta le proposte rispetto al commit iniziale. Seleziona la modifica del 8% e esegui i test del progetto prima di committare.
 
+**Strumenti → Confronta agenti** · Aggiorna entrambe le copie, scegli due agenti e filtra le modifiche diverse o i file modificati da uno solo. Verifica i nomi ripristinati e mostra gli spazi. Una copia mancante non dimostra l’assenza di modifiche. Il confronto è in sola lettura. Torna alla copia scelta, ricontrolla le modifiche e conferma quelle desiderate nel piano del progetto.
+
+![Confronta agenti](media/veil-choices-it.gif)
+
 ### La modalità Ultra usa meno token?
 
 Apri [il confronto dei token](media/veil-tokens-it.png). Confronta Ultra con il masking standard **e** l'originale. Alias più corti possono ridurre il costo del masking, ma un file piccolo può ancora richiedere più token del suo originale. I valori variano a seconda del tokenizer e degli alias. Questi dati non misurano i costi dei provider né la qualità della risposta.
+
+![Nuovi alias · Stima dei token](media/veil-tokens-it.png)
+
+[Confronta agenti](media/veil-proposals-it.png)
 
 ## Proteggi la sessione con Guard
 
@@ -106,6 +125,10 @@ Apri [il confronto dei token](media/veil-tokens-it.png). Confronta Ultra con il 
 2. Seleziona **Proteggi questa sessione con Guard**. Attendi la conferma e verifica l'ID sessione in Agent Pulse. Controlla lo stato effettivo del snapshot prima di dipendere dalla ripristinazione.
 3. Per un [handoff](media/veil-guard-it.png), salva prima gli altri dizionari attivi. Seleziona **Trasferisci a Guard**. L'app ricevente riutilizza la copia e gli alias. Verifica nuovamente la tua selezione. Il permesso di scrittura non viene trasmesso.
 4. Verifica le modifiche proposte in Guard. Controlla i percorsi e effettua una copia di sicurezza prima di approvare un'operazione di scrittura, o salva separatamente. Se lo spazio disponibile è ridotto o il file originale è stato modificato, interrompi e valuta nuovamente la situazione.
+
+![Proteggi la sessione con Guard](media/veil-guard-it.png)
+
+[macOS guest · Guard](media/veil-guest-it.png)
 
 ## Terminal e MCP
 
@@ -127,11 +150,17 @@ In Guard apri **Impostazioni → Diagnostica → Configura MCP** e configura sep
 
 Per Antigravity, Claude Code, Gemini CLI o Kiro, il comando `veil run` crea un handoff univoco. Verificare il codice, il destinatario, il compito nascosto e i file prima di approvare. Un prompt non risposto scade dopo 120 secondi. Annullare una richiesta imprevista.
 
+![Prompt · Codex CLI](media/veil-prompt-it.png)
+
+![veil --help](media/cli.png)
+
 ## Continuare dopo una pausa
 
 Usa **Health Check** per verificare Git, le politiche locali, il tokenizer e il recupero prima di un compito lungo. In **Tools → Masking policy → Advanced privacy**, scegli come vengono assegnati i nomi. Una nuova preparazione genera alias freschi. Riapri una sessione esistente per mantenere il suo dizionario.
 
 In **Strumenti → Amministra i dati…**, esporta il vault e conserva la chiave separatamente. Verifica l'archivio prima di eliminare i dati. Se una sessione è stata interrotta, riapri il ricevimento e controlla il commit e lo spazio di lavoro prima di importare le modifiche.
+
+![Gestisci dati · Archivio di Veil](media/veil-vault-it.png)
 
 ## Limiti e recupero
 
@@ -139,3 +168,5 @@ In **Strumenti → Amministra i dati…**, esporta il vault e conserva la chiave
 - I nomi possono cambiare mentre la struttura, i numeri, le dipendenze e il comportamento rimangono identificabili. Il codice nascosto potrebbe non compilarsi. Verifica il codice ripristinato e provalo localmente.
 - Una cartella nascosta non può isolare un processo dal resto del Mac. Usare un ambiente ospite separato con accesso soltanto alla copia esaminata quando l'isolamento è fondamentale.
 - Un dizionario perduto può rendere impossibile il ripristino dei nomi originali.
+
+![Recupera modifiche · Regole di recupero](media/veil-rules-it.png)

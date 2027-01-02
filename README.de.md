@@ -1,12 +1,12 @@
 # Veil
 
-[![Version 0.24.2.1](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Tests 165 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![Version 0.25.0](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Tests 179 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
 [English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/veil/0.24.2.1/de/)** · [Für Mac laden](https://github.com/Suteki/veil/releases) · [Versionshinweise zu 0.24.2.1](NOTES.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/veil/0.25.0/de/)** · [Für Mac laden](https://github.com/Suteki/veil/releases) · [Versionshinweise zu 0.25.0](NOTES.de.md)
 
 **Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
 
@@ -23,6 +23,8 @@ Veil funktioniert eigenständig. Mit [AI Integrity Guard](https://github.com/Sut
 *Moonpost ist ein fiktiver Lieferdienst. Die Aufnahmen zeigen die echte Oberfläche von Veil. Die Dateien werden lokal bearbeitet, der Empfang durch Guard ist simuliert. Du kannst die Übung wiederholen, ohne Code an ein Modell zu senden.*
 
 **Keine automatische Prüfung garantiert vollständigen Datenschutz.** Lies die Aufgabe und jede Datei vor der Weitergabe selbst durch. Ein lokaler Agent mit Zugriff auf den Originalordner kann dessen Inhalt weiterhin lesen.
+
+Die Daten von Moonpost sind fiktiv, einschließlich der Sitzungs- und Karten-IDs.
 
 ## Prüfe zuerst, welche Daten du weitergibst
 
@@ -48,11 +50,9 @@ Falls eine ältere Version dieses Update nicht findet, sichere die Wörterbüche
 
 **Die Zeilen sehen gleich aus. Was hat sich geändert?** Aktiviere **Leerraum anzeigen** in der Prüfung. Ein Punkt steht für ein Leerzeichen, ⇥ für einen Tabulator und ↵ für einen Zeilenumbruch. Prüfe vor der Übernahme die Unicode-Codes. Die Markierungen erscheinen nur in der Vorschau.
 
-## Offlinemodus
+![Vor der Weitergabe · Datenschutzbericht](media/veil-compare-de.png)
 
-Öffne **Veil → Sicherheit und Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Ein Agent mit Zugriff auf das Original kann es weiterhin lesen.
-
-Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+[Maskierungsrichtlinie · Umgang mit Zahlen](media/veil-policy-de.png)
 
 ## Sicherheit und Transparenz
 
@@ -62,17 +62,28 @@ Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prü
 
 | Version | Build | Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### Offlinemodus
+
+Öffne **Veil → Sicherheit und Datenschutz**, um lokale Daten, Verbindungen und die installierte App zu prüfen. Der **Offlinemodus** pausiert die Suche nach Updates, Downloads, den Onlineabgleich der Integrität und den Feedbackversand. Die lokale Signaturprüfung bleibt verfügbar. Ein Agent mit Zugriff auf das Original kann es weiterhin lesen.
+
+Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser und Systemdienste nicht. Schalte ihn für Updates wieder aus.
+
+![Offlinemodus](media/veil-privacy-de.png)
 
 ### Installationsdatei prüfen
 
-Lade DMG und `veil-privacy-0.24.2.1.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
+Lade DMG und `veil-privacy-0.25.0.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[Bedienungshilfen](media/veil-accessibility-de.png)
 
 ## Probiere eine Änderung an einer Kopie aus
 
@@ -96,9 +107,17 @@ Mit **Pro Sitzung** erhältst du jedes Mal neue Aliase. Mit **Pro Agent** bekomm
 
 Im Beispiel sind für Codex 7 %, für Claude Code 9 % und für Antigravity 8 % vorgegeben. Vergleiche diese Testwerte mit demselben Ausgangscommit. Wähle die Änderung auf 8 % und führe vor dem Commit die Projekttests aus.
 
+**Werkzeuge → Agenten vergleichen** · Aktualisiere beide Kopien, wähle zwei Agenten und filtere nach unterschiedlichen Änderungen oder Dateien, die nur einer bearbeitet hat. Prüfe die wiederhergestellten Namen und blende Leerzeichen ein. Eine fehlende Kopie lässt keinen Rückschluss auf Änderungen zu. Der Vergleich liest nur. Kehre zur gewählten Kopie zurück, prüfe die Änderungen erneut und bestätige einzelne Änderungen im Projektplan.
+
+![Agenten vergleichen](media/veil-choices-de.gif)
+
 ### Braucht Ultra weniger Tokens?
 
 Öffne den [Tokenvergleich](media/veil-tokens-de.png). Vergleiche Ultra mit der Standardmaskierung und dem Original. Kürzere Aliase können den Mehraufwand beim Maskieren verringern. Eine kleine Datei kann trotzdem mehr Tokens benötigen als das Original. Die Zahl hängt vom Tokenizer und den Aliasen ab. Sie sagt nichts über die Rechnung des Anbieters oder die Antwortqualität aus.
+
+![Neue Aliasse · Tokenschätzung](media/veil-tokens-de.png)
+
+[Agenten vergleichen](media/veil-proposals-de.png)
 
 ## Schütze die Sitzung mit Guard
 
@@ -106,6 +125,10 @@ Im Beispiel sind für Codex 7 %, für Claude Code 9 % und für Antigravity 8 % v
 2. Wähle **Diese Sitzung mit Guard schützen**. Warte auf die Bestätigung und vergleiche die Sitzungs-ID in Agent Pulse. Prüfe den Status des Schnappschusses, bevor du dich auf die Wiederherstellung verlässt.
 3. Sichere vor der [Übergabe](media/veil-guard-de.png) die übrigen aktiven Wörterbücher. Wähle **An Guard übergeben**. Guard verwendet die Kopie und ihre Aliase weiter. Prüfe deine Auswahl erneut. Schreibrechte werden nicht übertragen.
 4. Prüfe die Vorschläge in Guard. Kontrolliere vor der Schreibfreigabe die Pfade und das Backup oder sichere die Änderungen separat. Halte bei wenig Speicherplatz oder einem geänderten Original an und prüfe den Stand erneut.
+
+![Schütze die Sitzung mit Guard](media/veil-guard-de.png)
+
+[Gast-macOS · Guard](media/veil-guest-de.png)
 
 ## Terminal und MCP
 
@@ -127,11 +150,17 @@ Mit `"$veil" --help` findest du die Befehle für Dateiauswahl, verschlüsselte P
 
 Für Antigravity, Claude Code, Gemini CLI oder Kiro erzeugt `veil run` eine einmalige Übergabe. Prüfe Bestätigungscode, Empfänger, maskierte Aufgabe und Dateien. Nach 120 Sekunden ohne Antwort verfällt die Anfrage. Brich unerwartete Anfragen ab.
 
+![Prompt · Codex CLI](media/veil-prompt-de.png)
+
+![veil --help](media/cli.png)
+
 ## Setze deine Arbeit fort
 
 Prüfe vor einer längeren Aufgabe mit **Systemprüfung** Git, lokale Richtlinien, Tokenizer und Wiederherstellung. Unter **Werkzeuge → Maskierungsrichtlinie → Erweiterter Datenschutz** legst du die Namensvergabe fest. Jede neue Vorbereitung erzeugt neue Aliase. Öffne die bestehende Sitzung erneut, um ihr Wörterbuch weiterzuverwenden.
 
 Exportiere den Tresor unter **Werkzeuge → Daten verwalten…** und bewahre den Schlüssel separat auf. Prüfe das Archiv vor dem Löschen von Daten. Öffne nach einem Abbruch den Sitzungsbeleg und prüfe Commit und Arbeitsordner, bevor du Änderungen importierst.
+
+![Daten verwalten · Veil-Tresor](media/veil-vault-de.png)
 
 ## Grenzen und Wiederherstellung
 
@@ -139,3 +168,5 @@ Exportiere den Tresor unter **Werkzeuge → Daten verwalten…** und bewahre den
 - Struktur, Zahlen, Abhängigkeiten und Verhalten können trotz geänderter Namen Rückschlüsse auf das Projekt zulassen. Maskierter Code lässt sich möglicherweise nicht kompilieren. Prüfe und teste den wiederhergestellten Code lokal.
 - Der maskierte Ordner isoliert einen Prozess nicht vom übrigen Mac. Ist eine Isolation nötig, verwende ein Gastsystem, das nur auf die geprüfte Kopie zugreifen kann.
 - Ohne Wörterbuch lassen sich die ursprünglichen Namen unter Umständen nicht wiederherstellen.
+
+![Änderungen zurückgeben · Rückgaberegeln](media/veil-rules-de.png)

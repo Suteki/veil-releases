@@ -1,12 +1,12 @@
 # Veil
 
-[![버전 0.24.2.1](badges/ko/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![테스트 165 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![버전 0.25.0](badges/ko/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![테스트 179 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [개발자 검사 및 출시 이력](#보안-및-투명성)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · **한국어** · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[사용 설명서](https://suteki.github.io/veil/0.24.2.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/veil/releases) · [릴리스 노트 · 0.24.2.1](NOTES.ko.md)
+**[사용 설명서](https://suteki.github.io/veil/0.25.0/ko/)** · [Mac용 다운로드](https://github.com/Suteki/veil/releases) · [릴리스 노트 · 0.25.0](NOTES.ko.md)
 
 **Veil** 은 내부 이름을 가리고 AI 에이전트에 필요한 코드만 공유할 수 있도록 돕는 macOS 앱입니다.
 
@@ -23,6 +23,8 @@ Veil는 자체적으로 작동합니다. [AI Integrity Guard](https://github.com
 *Moonpost는 가상의 배달 서비스입니다. 이 예제는 실제 Veil 화면을 사용하고 있으며, 로컬 파일 편집과 시뮬레이트된 Guard 수신기 사용을 예시로 제시하고 있습니다. 코드를 모델에 전송하지 않고 반복하여 사용할 수 있습니다.*
 
 **자동 검사로 개인정보 보호를 100% 보장할 수는 없습니다.** 전송할 파일과 작업 내용을 직접 확인하세요. 원본 폴더에 접근 권한이 있는 로컬 에이전트는 여전히 그 내용을 읽을 수 있습니다.
+
+세션 및 카드 ID를 포함한 모든 Moonpost 데이터는 가상입니다.
 
 ## 개인정보 점검부터 시작하세요
 
@@ -48,11 +50,9 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 
 **두 줄이 똑같아 보이는데 무엇이 바뀌었나요?** 검토 화면에서 **공백 표시** 옵션을 켜세요. 점은 공백, ⇥는 탭, ↵는 줄바꿈을 나타냅니다. 변경을 승인하기 전에 유니코드 값을 확인하세요. 이 기호는 미리 보기에만 표시됩니다.
 
-## 오프라인 모드
+![공유 전 · 개인정보 보호 리포트](media/veil-compare-ko.png)
 
-**Veil → 보안 및 개인정보**를 열어 Mac에 저장된 정보, 앱이 연결될 때의 상태, 그리고 설치된 버전을 확인할 수 있습니다. **오프라인 모드**를 켜면 업데이트 확인, 다운로드, 원격 무결성 검사 및 피드백 기능이 일시 정지됩니다. 로컬 서명 검증은 여전히 가능합니다. 원본 프로젝트에 접근할 수 있는 애그넷이 여전히 그 내용을 읽을 수 있습니다.
-
-각 앱에서 별도로 활성화하세요. 다른 애그넷, 브라우저 또는 시스템 서비스를 격리하지 않습니다. 업데이트를 받기 위해 다시 비활성화하세요.
+[마스킹 정책 · 숫자 처리](media/veil-policy-ko.png)
 
 ## 보안 및 투명성
 
@@ -62,17 +62,28 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 
 | 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### 오프라인 모드
+
+**Veil → 보안 및 개인정보**를 열어 Mac에 저장된 정보, 앱이 연결될 때의 상태, 그리고 설치된 버전을 확인할 수 있습니다. **오프라인 모드**를 켜면 업데이트 확인, 다운로드, 원격 무결성 검사 및 피드백 기능이 일시 정지됩니다. 로컬 서명 검증은 여전히 가능합니다. 원본 프로젝트에 접근할 수 있는 애그넷이 여전히 그 내용을 읽을 수 있습니다.
+
+각 앱에서 별도로 활성화하세요. 다른 애그넷, 브라우저 또는 시스템 서비스를 격리하지 않습니다. 업데이트를 받기 위해 다시 비활성화하세요.
+
+![오프라인 모드](media/veil-privacy-ko.png)
 
 ### 설치 프로그램을 확인하세요
 
-동일한 버전의 DMG와 `veil-privacy-0.24.2.1.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
+동일한 버전의 DMG와 `veil-privacy-0.25.0.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[손쉬운 사용](media/veil-accessibility-ko.png)
 
 ## 되돌릴 수 있는 편집 실습
 
@@ -96,9 +107,17 @@ shasum -a 256 -c SHA256SUMS
 
 샘플은 Codex에 7%를, Claude Code에 9%를, Antigravity에 8%를 할당합니다. 이는 테스트 입력입니다. 동일한 시작 커밋을 기준으로 제안된 내용들을 비교합니다. 8% 변경 사항을 선택하고 프로젝트의 테스트를 실행한 후 커밋하세요.
 
+**도구 → 에이전트 비교** · 두 복사본을 새로 고치고 에이전트 두 개를 선택하세요. 서로 다른 편집이나 한쪽만 변경한 파일을 필터링하세요. 복원된 이름을 확인하고 공백을 표시하세요. 복사본이 없으면 변경 여부를 판단할 수 없습니다. 비교는 읽기 전용입니다. 선택한 복사본으로 돌아가 편집을 다시 확인하고 프로젝트 계획에서 개별 변경을 승인하세요.
+
+![에이전트 비교](media/veil-choices-ko.gif)
+
 ### Ultra 모드를 사용하면 토큰이 절약되나요?
 
 [토큰 비교](media/veil-tokens-ko.png)를 여세요. Ultra를 표준 마스킹 **및** 원본과 비교하세요. 짧은 별칭은 마스킹으로 늘어나는 토큰 수를 줄일 수 있지만, 작은 파일은 원본보다 더 많은 토큰이 필요할 수도 있습니다. 수치는 토크나이저와 별칭에 따라 달라집니다. 요금이나 응답 품질을 나타내지는 않습니다.
+
+![새 별칭 · 토큰 추정치](media/veil-tokens-ko.png)
+
+[에이전트 비교](media/veil-proposals-ko.png)
 
 ## 세션을 Guard로 보호하세요.
 
@@ -106,6 +125,10 @@ shasum -a 256 -c SHA256SUMS
 2. **이 세션을 Guard로 보호**를 선택합니다. 확인 메시지가 나타나면 Agent Pulse에서 세션 ID와 일치하도록 확인합니다. 복구에 의존하기 전에 실제 스크랩샷 상태를 확인하세요.
 3. [세션 전송](media/veil-guard-ko.png) 전에 사용 중인 다른 사전들을 먼저 저장하세요. **Guard로 전송**을 선택하세요. 수신 앱은 복사본과 별칭을 그대로 사용합니다. 선택 내용을 다시 확인하세요. 쓰기 권한은 이전되지 않습니다.
 4. Guard에서 제안된 변경 사항을 검토하세요. 경로와 백업을 확인한 후 작성 동의 또는 별도로 저장하세요. 공간이 부족하거나 원본 파일이 변경되었을 경우, 즉시 중단하고 다시 평가하세요.
+
+![세션을 Guard로 보호하세요.](media/veil-guard-ko.png)
+
+[게스트 macOS · Guard](media/veil-guest-ko.png)
 
 ## 터미널 및 MCP
 
@@ -127,11 +150,17 @@ Guard의 **설정 → 상태 점검 → MCP 설정**에서 같은 클라이언�
 
 Antigravity, Claude Code, Gemini CLI 또는 Kiro에서 `veil run` 명령은 일회성 전달을 생성합니다. 승인 전 코드, 수신자, 가려진 작업 및 파일을 확인하세요. 응답이 없으면 120초 후에 프롬프트가 만료됩니다. 예상치 못한 요청은 취소할 수 있습니다.
 
+![프롬프트 · Codex CLI](media/veil-prompt-ko.png)
+
+![veil --help](media/cli.png)
+
 ## 휴식 후 계속하기
 
 **헬스 체크**를 사용하여 Git, 로컬 정책, 토크나이저 및 복구를 사전에 확인하세요. **도구 → 마스킹 정책 → 고급 개인정보**에서 이름 할당 방식을 선택합니다. 새 준비 과정에서는 새 암호를 생성합니다. 기존 세션을 다시 열면 그 세션의 사전을 유지합니다.
 
 **도구 → 데이터 관리…**에서 백업을 내보내고 키는 별도로 보관하세요. 데이터 삭제 전에 압축 파일을 확인하세요. 세션 중단이 발생했을 경우, 다시 수신 증명서를 열고 커밋과 워크스페이스를 확인한 후 편집을 임포트하세요.
+
+![데이터 관리 · Veil 보관함](media/veil-vault-ko.png)
 
 ## 제한 및 복구
 
@@ -139,3 +168,5 @@ Antigravity, Claude Code, Gemini CLI 또는 Kiro에서 `veil run` 명령은 일�
 - 이름은 변경될 수 있지만, 구조, 숫자, 의존성 및 행동은 식별 가능합니다. 숨긴 코드는 컴파일되지 않을 수 있습니다. 복원된 코드를 검토하고 로컬에서 테스트하세요.
 - 마스크된 폴더는 프로세스를 맥의 나머지 부분에서 완전히 분리할 수 없습니다. 분리가 중요한 경우, 검토된 복사본에만 접근할 수 있는 별도의 게스트를 사용하세요.
 - 잃어버린 사전은 원래 이름을 복구하는 것을 불가능하게 만든다.
+
+![변경 사항 가져오기 · 가져오기 규칙](media/veil-rules-ko.png)

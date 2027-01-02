@@ -1,12 +1,12 @@
 # Veil
 
-[![Versie 0.24.2.1](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Tests 165 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![Versie 0.25.0](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Tests 179 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [Controles door de ontwikkelaar en versiegeschiedenis](#beveiliging-en-transparantie)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/veil/0.24.2.1/nl/)** · [Download voor Mac](https://github.com/Suteki/veil/releases) · [Versienotities · 0.24.2.1](NOTES.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/veil/0.25.0/nl/)** · [Download voor Mac](https://github.com/Suteki/veil/releases) · [Versienotities · 0.25.0](NOTES.nl.md)
 
 Met **Veil** voor macOS maskeer je interne namen en deel je alleen de code die een AI-agent nodig heeft.
 
@@ -23,6 +23,8 @@ Veil werkt op zijn eigen. [AI Integrity Guard](https://github.com/Suteki/ai-inte
 *Moonpost is een fictieve leveringsdienst. Deze zijn echte Veil-schermen. Het voorbeeld gebruikt lokale bestandswijzigingen en een gesimuleerde Guard-ontvanger. U kunt het herhalen zonder code te sturen naar een model.*
 
 **Geen enkele automatische controle garandeert 100% privacy.** Controleer elk bestand en de opdracht zelf voordat je ze deelt. Een lokale agent met toegang tot de oorspronkelijke map kan die nog steeds lezen.
+
+Alle gegevens van Moonpost zijn fictief, inclusief de sessie- en kaart-ID’s.
 
 ## Begin met een privacycontrole
 
@@ -48,11 +50,9 @@ Vindt een oudere versie deze update niet? Bewaar je woordenboeken en stop Veil. 
 
 **De regels lijken gelijk. Wat is er veranderd?** Zet bij de controle **Witruimte tonen** aan. Een punt geeft een spatie aan, ⇥ een tab en ↵ een regeleinde. Bekijk de Unicode-codes voordat je de wijziging accepteert. De tekens verschijnen alleen in de voorvertoning.
 
-## Offline modus
+![Voor het delen · Privacyrapport](media/veil-compare-nl.png)
 
-Open **Veil → Beveiliging & Privésfeer** om te zien wat op je Mac blijft, wanneer de app verbinding maakt en hoe je de geïnstalleerde versie kunt controleren. Schakel **Offline modus** in om controles op updates, downloads, externe integriteitscontroles en feedback te pauzeren. Je kunt de lokale signature nog steeds controleren. Een agent met toegang tot je oorspronkelijke project kan het nog steeds lezen.
-
-Schakel het per app apart in. Het isolateert andere agents, browsers of systeemdiensten niet. Schakel het uit om updates te ontvangen.
+[Maskeerbeleid · Aantal verwerken](media/veil-policy-nl.png)
 
 ## Beveiliging en transparantie
 
@@ -62,17 +62,28 @@ Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scen
 
 | Versie | Build | Tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### Offline modus
+
+Open **Veil → Beveiliging & Privésfeer** om te zien wat op je Mac blijft, wanneer de app verbinding maakt en hoe je de geïnstalleerde versie kunt controleren. Schakel **Offline modus** in om controles op updates, downloads, externe integriteitscontroles en feedback te pauzeren. Je kunt de lokale signature nog steeds controleren. Een agent met toegang tot je oorspronkelijke project kan het nog steeds lezen.
+
+Schakel het per app apart in. Het isolateert andere agents, browsers of systeemdiensten niet. Schakel het uit om updates te ontvangen.
+
+![Offline modus](media/veil-privacy-nl.png)
 
 ### Installeer de installer
 
-Download de DMG en de `veil-privacy-0.24.2.1.zip` van dezelfde versie. Pak de ZIP uit in een lege map en zet de DMG in die map. Controleer de vingerafdruk van de openbare sleutel via een ander vertrouwd kanaal. Voer de opdrachten in die map uit in Terminal. Stop als een controle mislukt.
+Download de DMG en de `veil-privacy-0.25.0.zip` van dezelfde versie. Pak de ZIP uit in een lege map en zet de DMG in die map. Controleer de vingerafdruk van de openbare sleutel via een ander vertrouwd kanaal. Voer de opdrachten in die map uit in Terminal. Stop als een controle mislukt.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[Toegankelijkheid](media/veil-accessibility-nl.png)
 
 ## Probeer een herstelbare bewerking
 
@@ -96,9 +107,17 @@ Gebruik **Per sessie** voor een nieuw set alias per keer. Kies **Per agent** om 
 
 De voorbeeldinstelling toewijst 7% aan Codex, 9% aan Claude Code en 8% aan Antigravity. Deze zijn testinvoer. Vergelijk de voorstellen tegenover hetzelfde startcommit. Kies de 8% verandering en voer de tests van het project uit voordat je het committ.
 
+**Hulpmiddelen → Agenten vergelijken** · Vernieuw beide kopieën, kies twee agents en filter op verschillende bewerkingen of bestanden die slechts één agent heeft gewijzigd. Bekijk de herstelde namen en toon witruimte. Een ontbrekende kopie zegt niets over wijzigingen. De vergelijking is alleen-lezen. Ga terug naar de gekozen kopie, controleer de bewerkingen opnieuw en bevestig afzonderlijke wijzigingen in het projectplan.
+
+![Agenten vergelijken](media/veil-choices-nl.gif)
+
 ### Gebruikt Ultra minder tokens?
 
 Open [de tokencomparisie](media/veil-tokens-nl.png). Vergelijk Ultra met standaard masking **en** de originele versie. Korte aliasnamen kunnen de kosten van masking verminderen, maar een klein bestand kan nog steeds meer tokens bevatten dan de originele versie. De tellingen variëren per tokenizer en aliasnamen. Ze meten geen providerkosten of antwoordkwaliteit.
+
+![Nieuwe aliassen · Tokenschatting](media/veil-tokens-nl.png)
+
+[Agenten vergelijken](media/veil-proposals-nl.png)
 
 ## De sessie beveiligen met Guard
 
@@ -106,6 +125,10 @@ Open [de tokencomparisie](media/veil-tokens-nl.png). Vergelijk Ultra met standaa
 2. Kies **Deze sessie beschermen met Guard**. Wacht op bevestiging en match de sessie-ID in Agent Pulse. Controleer de daadwerkelijke snapshot-status voordat je op recovery kunt vertrouwen.
 3. Voor een [handoff](media/veil-guard-nl.png), sla andere actieve woordenboeken eerst op. Kies **Overdragen naar Guard**. De ontvangende app gebruikt de kopie en de aliasen. Controleer je keuze opnieuw. Toestemming om te schrijven wordt niet overgedragen.
 4. Controleer de voorgestelde wijzigingen in Guard. Controleer de paden en maak een backup vooraf bij goedkeuring van een schrijfactie, of sla apart op. Als ruimte beperkt is of de oorspronkelijke bestand is gewijzigd, stop en heroverweeg.
+
+![De sessie beveiligen met Guard](media/veil-guard-nl.png)
+
+[macOS-gast · Guard](media/veil-guest-nl.png)
 
 ## Terminal en MCP
 
@@ -127,11 +150,17 @@ Open **Instellingen → Statuscontrole → MCP instellen** in Guard en configure
 
 Voor Antigravity, Claude Code, Gemini CLI of Kiro, `veil run` maakt een éénmalige overdracht. Controleer de code, ontvanger, geïmplementeerde taak en bestanden voordat je goedgekeurd. Een onbeantwoorde prompt verloopt na 120 seconden. Annuleer een onverwachte aanvraag.
 
+![Prompt · Codex CLI](media/veil-prompt-nl.png)
+
+![veil --help](media/cli.png)
+
 ## Doorgaan na een pauze
 
 Gebruik **Health Check** om Git, lokale beleidsregels, de tokenizer en herstel te controleren voordat een langere taak wordt uitgevoerd. In **Tools → Masking policy → Advanced privacy** kies je hoe namen worden toegewezen. Een nieuwe voorbereiding genereert frisse aliasnamen. Open een bestaande sessie opnieuw om de dictionary te behouden.
 
 In **Tools → Manage data…**, exporteer de vault en houd de sleutel apart. Controleer de archief vooraf bij het wissen van gegevens. Als een sessie is onderbroken, open de ontvangst van de sessie opnieuw en controleer de commit en workspace voordat je bewerkingen importeert.
+
+![Data beheren · Veil-kluis](media/veil-vault-nl.png)
 
 ## Limieten en herstel
 
@@ -139,3 +168,5 @@ In **Tools → Manage data…**, exporteer de vault en houd de sleutel apart. Co
 - Naamverandering kan plaatsvinden terwijl de structuur, getallen, afhankelijkheden en gedragingspatronen herkenbaar blijven. Geïmplementeerde code kan niet compileren. Controleer de herstelde code en test deze lokaal.
 - Een gevoelige map kan een proces niet isoleren van de rest van de Mac. Gebruik een aparte gast met toegang alleen tot de gecontroleerde kopie wanneer isolatie belangrijk is.
 - Een verloren woordenboek kan het onmogelijk maken om de oorspronkelijke namen te herstellen.
+
+![Wijzigingen terughalen · Regels voor terughalen](media/veil-rules-nl.png)

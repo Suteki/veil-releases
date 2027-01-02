@@ -1,12 +1,12 @@
 # Veil
 
-[![バージョン 0.24.2.1](badges/ja/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![テスト 165 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![バージョン 0.25.0](badges/ja/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![テスト 179 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [開発者による検証とリリース履歴](#セキュリティと透明性)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[ユーザガイド](https://suteki.github.io/veil/0.24.2.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/veil/releases) · [リリースノート · 0.24.2.1](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/veil/0.25.0/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/veil/releases) · [リリースノート · 0.25.0](NOTES.ja.md)
 
 **Veil** は、プロジェクト内部の名前をマスクし、AI エージェントに必要なコードだけを共有できる macOS アプリです。
 
@@ -23,6 +23,8 @@ Veilは独自に動作します。[AI Integrity Guard](https://github.com/Suteki
 *Moonpost は架空の配送サービスです。実際の Veil の画面で、ローカルファイルの編集と Guard への転送をシミュレートします。モデルにコードを送信せずに再現できます。*
 
 **自動チェックでプライバシーを100%保証することはできません。** 送信前にすべてのファイルと依頼内容を自分で確認してください。元のフォルダにアクセスできるローカルエージェントは、引き続きその内容を読み取れます。
+
+セッション ID とカード ID を含め、Moonpost のデータはすべて架空のものです。
 
 ## プライバシーチェックから始めましょう
 
@@ -48,11 +50,9 @@ Apple シリコン搭載の Mac（macOS 14 以降）で、署名・公証済み�
 
 **同じに見える行のどこが変わった？** 確認画面で **空白を表示** をオンにします。中点はスペース、⇥ はタブ、↵ は改行です。変更を受け入れる前に Unicode のコードを確認してください。これらの記号はプレビューにのみ表示されます。
 
-## オフラインモード
+![共有する前に · プライバシーレポート](media/veil-compare-ja.png)
 
-**Veil → セキュリティとプライバシー**を開いて、Macにどのような情報が残されているか、アプリが接続されるタイミング、およびインストールされたバージョンを確認できます。**オフラインモード**を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ただし、ローカル署名の検証は可能です。オリジナルプロジェクトにアクセスできるエージェントは、そのプロジェクトを読むことができます。
-
-各アプリで個別に有効にします。他のエージェント、ブラウザ、システムサービスの隔離は行われません。更新を受け取るには、これを無効にします。
+[マスキング設定 · 数値処理](media/veil-policy-ja.png)
 
 ## セキュリティと透明性
 
@@ -62,17 +62,28 @@ Apple シリコン搭載の Mac（macOS 14 以降）で、署名・公証済み�
 
 | バージョン | ビルド | テスト · 件合格 | スキップ | セキュリティとプライバシー | レポート |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### オフラインモード
+
+**Veil → セキュリティとプライバシー**を開いて、Macにどのような情報が残されているか、アプリが接続されるタイミング、およびインストールされたバージョンを確認できます。**オフラインモード**を有効にすると、更新チェック、ダウンロード、リモートインテグリティチェック、フィードバックの確認が停止します。ただし、ローカル署名の検証は可能です。オリジナルプロジェクトにアクセスできるエージェントは、そのプロジェクトを読むことができます。
+
+各アプリで個別に有効にします。他のエージェント、ブラウザ、システムサービスの隔離は行われません。更新を受け取るには、これを無効にします。
+
+![オフラインモード](media/veil-privacy-ja.png)
 
 ### インストーラーを確認する
 
-同じリリースの DMG と `veil-privacy-0.24.2.1.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
+同じリリースの DMG と `veil-privacy-0.25.0.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[アクセシビリティ](media/veil-accessibility-ja.png)
 
 ## 変更を1件加えて元に戻す
 
@@ -96,9 +107,17 @@ Moonpost のフライトの予備燃料を5%から8%に引き上げます。エ�
 
 サンプルでは Codex に 7%、Claude Code に 9%、Antigravity に 8% を割り当てています。これらはテスト用の入力です。同じ初期コミットをもとに提案を比較してください。8%の変更を選び、プロジェクトのテストを実行した上でコミットしてください。
 
+**ツール → エージェントを比較** · 両方のコピーを更新し、2 つのエージェントを選んで、異なる編集や片方だけが変更したファイルに絞り込みます。元の名前を確認し、空白を表示します。コピーが見つからない場合は変更の有無を判断できません。比較は読み取り専用です。選んだコピーに戻って編集を再確認し、プロジェクト計画で個々の変更を承認します。
+
+![エージェントを比較](media/veil-choices-ja.gif)
+
 ### Ultra でトークン数は減りますか？
 
 [トークン数の比較](media/veil-tokens-ja.png)を開きます。Ultra を標準マスキング **および** 元のコードと比較します。短い別名を使うとマスキングによる増加を抑えられますが、小さなファイルでは元のコードより多くのトークンが必要になる場合があります。数値はトークナイザーと別名によって変わります。利用料金や回答の品質を示すものではありません。
+
+![新しい別名 · トークン数の見積もり](media/veil-tokens-ja.png)
+
+[エージェントを比較](media/veil-proposals-ja.png)
 
 ## セッションをGuardで保護します
 
@@ -106,6 +125,10 @@ Moonpost のフライトの予備燃料を5%から8%に引き上げます。エ�
 2. **このセッションをGuardで保護する**を選択します。確認が表示されるまで待ち、Agent PulseでセッションIDを一致させます。回復に頼る前に、実際にスナップショットの状態を確認してください。
 3. [引き継ぎ](media/veil-guard-ja.png)の前に、ほかの使用中の辞書を保存します。**Guard に転送** を選択します。受信側はコピーと別名を再利用します。選択内容をもう一度確認してください。書き込み権限は引き継がれません。
 4. Guardの提案された変更を確認してください。パスとバックアップを確認の上、書き込みを承認するか、別途保存するようにしてください。スペースが不足している場合や元のファイルが変更された場合、停止し再評価してください。
+
+![セッションをGuardで保護します](media/veil-guard-ja.png)
+
+[ゲスト macOS · Guard](media/veil-guest-ja.png)
 
 ## Terminal と MCP
 
@@ -127,11 +150,17 @@ Guard で **設定 → 動作チェック → MCPを設定** を開き、同じ�
 
 Antigravity、Claude Code、Gemini CLI、Kiro では `veil run` が1回限りの引き継ぎを作成します。承認前にコード、受信先、マスキング済みの依頼内容とファイルを確認します。120秒間応答がないと要求は失効します。心当たりのない要求はキャンセルしてください。
 
+![プロンプト · Codex CLI](media/veil-prompt-ja.png)
+
+![veil --help](media/cli.png)
+
 ## 中断後、続行する
 
 **Health Check**を使用して、Git、ローカルポリシー、トークナイザ、および回復を長期間のタスク前に確認します。**Tools → Masking policy → Advanced privacy**で、名前の割り当て方法を選択します。新しい準備プロセスでは、新しいアリasesが生成されます。既存のセッションを再開することで、そのセッションの辞書を維持できます。
 
 **ツール → データの管理…** からバケットをエクスポートし、キーは別に保存してください。アーカイブを確認の上、データを削除してください。セッションが中断された場合は、その受付を再開し、コミットとワークスペースを確認の上、編集をインポートしてください。
+
+![データの管理 · Veil 保管庫](media/veil-vault-ja.png)
 
 ## 制限と回復
 
@@ -139,3 +168,5 @@ Antigravity、Claude Code、Gemini CLI、Kiro では `veil run` が1回限りの
 - 名前は変更される可能性がありますが、構造、数値、依存関係、および動作は識別可能に残ります。マスクされたコードはコンパイルされない可能性があります。復元されたコードを確認し、ローカルでテストしてください。
 - マスクされたフォルダは、プロセスをマクの他の部分から隔離することはできません。隔離が重要である場合は、そのコピーのみにアクセスできるゲストを別途使用してください。
 - 元の名前を回復することは不可能になる場合がある。
+
+![変更を取り込む · 取り込みルール](media/veil-rules-ja.png)

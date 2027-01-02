@@ -1,12 +1,12 @@
 # Veil
 
-[![Sürüm 0.24.2.1](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Testler 165 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip)
+[![Sürüm 0.25.0](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Testler 179 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/veil/0.24.2.1/tr/)** · [Mac için indir](https://github.com/Suteki/veil/releases) · [Sürüm notları · 0.24.2.1](NOTES.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/veil/0.25.0/tr/)** · [Mac için indir](https://github.com/Suteki/veil/releases) · [Sürüm notları · 0.25.0](NOTES.tr.md)
 
 **Veil**, dahili adları maskelemenize ve yalnızca yapay zekâ ajanının ihtiyaç duyduğu kodu paylaşmanıza yardımcı olan bir macOS uygulamasıdır.
 
@@ -23,6 +23,8 @@ Veil bağımsız olarak çalışır. [AI Integrity Guard](https://github.com/Sut
 *Moonpost, bir teslimat hizmeti olarak sanatsal bir hizmettir. Bu örnekte yer alan ekranlar gerçek bir Veil ekranıdır. Örnek, yerel dosya düzenlemeleri ve simüle edilmiş bir Guard alıcısı kullanmaktadır. Kodu hiçbir modela göndermeden tekrarlayabilirsiniz.*
 
 **Hiçbir otomatik denetim %100 gizlilik garantisi vermez.** Göndermeden önce her dosyayı ve görev metnini kendiniz inceleyin. Özgün klasöre erişim izni olan yerel bir ajan içeriği hâlâ okuyabilir.
+
+Oturum ve kart kimlikleri dahil tüm Moonpost verileri kurgusaldır.
 
 ## Gizlilik kontrolüyle başlayın
 
@@ -48,11 +50,9 @@ Eski bir sürüm bu güncellemeyi bulamazsa sözlükleri kaydedip Veil’den ç�
 
 **Satırlar aynı görünüyor. Ne değişti?** İnceleme sırasında **Boşlukları göster** seçeneğini açın. Nokta boşluğu, ⇥ sekmeyi, ↵ satır sonunu gösterir. Değişikliği kabul etmeden önce Unicode kodlarını inceleyin. İşaretler yalnızca önizlemede görünür.
 
-## Çevrimdışı modu
+![Paylaşmadan önce · Gizlilik raporu](media/veil-compare-tr.png)
 
-**Veil → Güvenlik ve Gizlilik**'e tıklayarak Mac'inizde ne kalır, uygulama nasıl bağlanır ve nasıl kurulu sürümü kontrol edileceğini görebilirsiniz. **Çevrimdışı modu**'yu açarak, güncelleme kontrolü, indirme, uzak bütünlük kontrolü ve geri bildirim işlemleri durdurulur. Yine de yerel imzası doğrulayabilirsiniz. Orijinal projenize erişim sahibi bir agent, projeyi hâlâ okuyabilir.
-
-Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya sistem hizmetleri arasında izole edilmez. Güncelleme almayı durdurmak için devre dışı bırakın.
+[Maskeleme ilkesi · Sayı işleme](media/veil-policy-tr.png)
 
 ## Güvenlik ve şeffaflık
 
@@ -62,17 +62,28 @@ Geliştirici denetimleri yalnızca belirtilen derlemeleri ve senaryoları kapsar
 
 | Sürüm | Derleme | Testler · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
 |---|---:|---:|---:|---:|---|
+| [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
+
+### Çevrimdışı modu
+
+**Veil → Güvenlik ve Gizlilik**'e tıklayarak Mac'inizde ne kalır, uygulama nasıl bağlanır ve nasıl kurulu sürümü kontrol edileceğini görebilirsiniz. **Çevrimdışı modu**'yu açarak, güncelleme kontrolü, indirme, uzak bütünlük kontrolü ve geri bildirim işlemleri durdurulur. Yine de yerel imzası doğrulayabilirsiniz. Orijinal projenize erişim sahibi bir agent, projeyi hâlâ okuyabilir.
+
+Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya sistem hizmetleri arasında izole edilmez. Güncelleme almayı durdurmak için devre dışı bırakın.
+
+![Çevrimdışı modu](media/veil-privacy-tr.png)
 
 ### Yükleme dosyasını doğrulayın
 
-Aynı sürüme ait DMG ve `veil-privacy-0.24.2.1.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
+Aynı sürüme ait DMG ve `veil-privacy-0.25.0.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
 openssl dgst -sha256 -verify public.pem -signature SHA256SUMS.sig SHA256SUMS &&
 shasum -a 256 -c SHA256SUMS
 ```
+
+[Erişilebilirlik](media/veil-accessibility-tr.png)
 
 ## Geri alınabilir bir değişikliği dene
 
@@ -96,9 +107,17 @@ Görev, Moonpost uçuşunun yakıt rezervini 5%’den 8%’e çıkarmaktır. Age
 
 Örnek, Codex'e 7%, Claude Code'a 9% ve Antigravity'e 8% atıyor. Bu test girişleri. Aynı başlangıç komitini kullanarak önerileri karşılaştırın. 8% değişikliği seçip proje testlerini çalıştırın ve sonra değişikliği kaydedin.
 
+**Araçlar → Ajanları karşılaştır** · İki kopyayı yenileyin, iki aracı seçip farklı düzenlemeleri veya yalnızca birinin değiştirdiği dosyaları filtreleyin. Geri yüklenen adları kontrol edip boşlukları gösterin. Eksik kopya değişiklik olmadığı anlamına gelmez. Karşılaştırma salt okunurdur. Seçilen kopyaya dönüp düzenlemeleri yeniden inceleyin ve proje planında istediğiniz değişiklikleri onaylayın.
+
+![Ajanları karşılaştır](media/veil-choices-tr.gif)
+
 ### Ultra daha az belirteç kullanır mı?
 
 [Token karşılaştırması](media/veil-tokens-tr.png)’nı açın. Ultra ile standart maskleme **ve** orijinali karşılaştırın. Daha kısa aliaslar, maskleme maliyetini azaltabilir, ancak küçük bir dosya hâlâ orijinalinden daha fazla token alabilir. Sayılar tokenizer ve aliaslara göre değişir. Bu değerler, sağlayıcı ücretleri veya cevap kalitesini ölçmez.
+
+![Yeni takma adlar · Token tahmini](media/veil-tokens-tr.png)
+
+[Ajanları karşılaştır](media/veil-proposals-tr.png)
 
 ## Bir oturumu Guard ile koru
 
@@ -106,6 +125,10 @@ Görev, Moonpost uçuşunun yakıt rezervini 5%’den 8%’e çıkarmaktır. Age
 2. **Bu oturumu Guard ile koru** seçin. Onay bekleyin ve Agent Pulse'da oturum ID'sini eşleştirin. Yedekleme durumunu gerçekten kontrol edin ve geriye dönük işleme güvenmek için bunu yapmadan önce.
 3. Bir [handoff](media/veil-guard-tr.png) için, diğer aktif sözlükleri önce kaydedin. **Guard'a aktar** seçin. Alınan uygulama kopyayı ve alias'leri yeniden kullanır. Seçiminizi tekrar inceleyin. Yazma izni aktarılmaz.
 4. Guard'da önerilen değişiklikleri inceleyin. Yazma onayı vermeden yolları ve yedekleri kontrol edin veya ayrı bir şekilde kaydedin. Uzay az ise ya da orijinal dosya değiştiyse, durup tekrar değerlendirin.
+
+![Bir oturumu Guard ile koru](media/veil-guard-tr.png)
+
+[Konuk macOS · Guard](media/veil-guest-tr.png)
 
 ## Terminal ve MCP
 
@@ -127,11 +150,17 @@ Guard içinde **Ayarlar → Durum denetimi → MCP'yi kur** bölümünü aç ve 
 
 Antigravity, Claude Code, Gemini CLI ya da Kiro için `veil run` komutu, tek bir geçiş oluşturur. Onay öncesinde kodu, alıcıyı, gizlendirilmiş görevi ve dosyaları kontrol edin. Cevaplanmamış bir istek 120 saniye sonra süresi dolur. Beklenmeyen bir istek iptal edilir.
 
+![İsteğe · Codex CLI](media/veil-prompt-tr.png)
+
+![veil --help](media/cli.png)
+
 ## Bir ara sonra devam et
 
 **Sağlık Kontrolü**'sü, uzun bir görevden önce Git, yerel politikalar, tokenizer ve geriye dönük işlemi kontrol edin. **Araçlar → Maskleme politikası → Gelişmiş gizlilik** bölümünde, isimlerin nasıl atandığına dair seçim yapın. Yeni bir hazırlık, yeniden tanımlanmış alias'lar oluşturur. Mevcut bir oturumu yeniden açarak, sözlüğünü koruyabilirsiniz.
 
 **Tools → Veri yönet…** menüsünde, vault'ı dışa aktarın ve anahtarını ayrı olarak saklayın. Veri-archive'yi dışa aktarın ve verileri silmeden önce onu doğrulayın. Etkinlik kesildiysa, onun alındığı kabulü tekrar açın ve commit ve çalışma alanını kontrol edin, sonra düzenlemeleri içeri aktarın.
+
+![Veri yönet · Veil kasası](media/veil-vault-tr.png)
 
 ## Sınır ve geriye dönük destek
 
@@ -139,3 +168,5 @@ Antigravity, Claude Code, Gemini CLI ya da Kiro için `veil run` komutu, tek bir
 - İsimler değişebilir, ancak yapı, sayılar, bağımlılıklar ve davranışlar tanımlanabilir. Maskeli kod derlenemez. Döner kodu inceleyin ve yerel olarak test edin.
 - Bir kapaklı klasör, bir işlemi Mac'in diğer bölümlerinden izole edemez. İzole edilme gerekiyorsa, sadece onaylanan kopya üzerinde erişime sahip olan bir ayrı birim kullanın.
 - Bir kaybolmuş sözlük, orijinal isimleri geri almak için imkansız hale getirebilir.
+
+![Düzenlemeleri geri al · Değişiklik aktarım kuralları](media/veil-rules-tr.png)
