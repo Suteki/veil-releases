@@ -1,0 +1,19 @@
+/* Keep small Pulse sheets close to their native size. Click either image to inspect it. */
+.pulse-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 292px), 1fr));
+  align-items: start;
+  gap: 18px;
+  margin-block: 24px;
+}
+.pulse-pair figure {
+  width: min(100%, 392px);
+  margin: 0 auto;
+}
+.pulse-pair figcaption {
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+@media print {
+  .pulse-pair { grid-template-columns: 1fr 1fr; break-inside: avoid; }
+}

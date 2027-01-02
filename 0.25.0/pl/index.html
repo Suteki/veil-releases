@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="pl" dir="ltr" data-product="veil" data-version="0.25.0">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Veil to aplikacja na macOS, która pomaga ukryć wewnętrzne nazwy i udostępnić agentowi AI tylko potrzebny mu kod."><title>Veil 0.25.0 · Podręcznik użytkownika</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/veil/0.25.0/pl/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/veil/0.25.0/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/veil/0.25.0/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/veil/0.25.0/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/veil/0.25.0/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/veil/0.25.0/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/veil/0.25.0/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/veil/0.25.0/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/veil/0.25.0/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/veil/0.25.0/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/veil/0.25.0/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/veil/0.25.0/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/veil/0.25.0/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/veil/0.25.0/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/veil/0.25.0/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/veil/0.25.0/nl/">
+<link rel="icon" href="../../veil.png"><link rel="stylesheet" href="../../book.css"><link rel="stylesheet" href="../../cards.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="Kopiuj" data-done="Skopiowano" data-empty="Brak wyników. Spróbuj innego słowa.">
+<a href="#content" class="skip">Przejdź do treści</a>
+<header><div class="bar">
+<button id="menu" aria-label="Wszystkie rozdziały" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="Veil" href="#overview"><img width="40" height="40" src="../../veil.png" alt=""><bdi>Veil</bdi></a>
+<span class="kind">Podręcznik użytkownika</span><span class="version" id="version"><span class="sr">Wersja </span><bdi>0.25.0</bdi></span>
+<button id="find" aria-haspopup="dialog" aria-label="Przeszukaj podręcznik"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>Przeszukaj podręcznik</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>Polski</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="Język"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" >简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" selected>Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="Zmień motyw" title="Zmień motyw"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/veil">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="Wszystkie rozdziały"><h2>Pierwsze kroki</h2><a href="#overview">Przegląd</a><a href="#install">Zacznij od sprawdzenia prywatności</a><a href="#cases">Udostępnianie kodu do przeglądu</a><a href="#limits">Limity i odbudowa</a><h2>Przykładowy projekt</h2><a href="#moonpost-git">Moonpost · Git</a><a href="#moonpost">Wypróbuj zmianę, którą możesz cofnąć</a><a href="#compare">Porównaj trzy propozycje</a><h2>Instrukcje</h2><a href="#v-demo">Demo · Maskowanie i przywracanie</a><a href="#v-audit">Kontrola prywatności · Powody pominięcia</a><a href="#v-scope">Gałąź i pliki · Zależności</a><a href="#v-numbers">Zasady maskowania · Obsługa numerów</a><a href="#v-rotation">Nowe aliasy · Szacowana liczba tokenów</a><a href="#v-export">Przed udostępnieniem · Raport prywatności</a><a href="#v-recipients">Na agenta · Porównaj agentów</a><a href="#v-zip">Kopia dla innego agenta · ZIP</a><a href="#v-codex">Wskazówka · Codex CLI</a><a href="#v-guard">Chroń tę sesję w Guard</a><a href="#v-guest">Gościnny macOS · Guard</a><a href="#v-return">Odzyskaj zmiany · Reguły odzyskiwania</a><a href="#review-changes">Pokaż białe znaki</a><a href="#v-apply">Przegląd planu projektu · Cofnij</a><a href="#v-recovery">Wznów sesję · Zaszyfrowany sejf</a><a href="#v-vault">Zarządzaj danymi · Sejf Veil</a><a href="#v-diagnostics">Diagnostyka · Raporty</a><a href="#v-updates">Całkowita autentyczność aplikacji · Aktualizacje Veil</a><a href="#connected">Ochrona sesji za pomocą Guard</a><a href="#recovery">Contynuuj po przerwie</a><h2>Informacje techniczne</h2><a href="#shortcuts">Skróty i ustawienia</a><a href="#accessibility">Dostępność</a><a href="#terminal">Terminal i MCP</a><a href="#cli-reference">Poradnik CLI</a><a href="#mcp-tools">Narzędzia MCP</a><a href="#offline">Tryb offline</a><a href="#cancel">Kontrolowanie działającego zadania</a><a href="#release">Informacje o wersji</a><div class="navtools"><a href="https://github.com/Suteki/veil/releases/tag/v0.25.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Pobierz na Maca</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> Drukuj podręcznik</button><a class="pair" href="https://suteki.github.io/ai-integrity-guard/0.25.0/pl/#connected"><img src="../../guard.png" alt="" width="26" height="26"><bdi>AI Integrity Guard</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/veil/releases/tag/v0.25.0">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="Przegląd" data-category="start">
+        <div class="crumb"><span>Pierwsze kroki</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Veil</h1>
+        <div class="text"><div class="lead"><p><strong>Veil</strong> to aplikacja na macOS, która pomaga ukryć wewnętrzne nazwy i udostępnić agentowi AI tylko potrzebny mu kod.</p>
+</div>
+            <p>Wybierz pliki Swift lub TypeScript z pojedynczego kommitu w Git. Veil tworzy osobny kopię na Twoim Macu i zastępuje nazwy plików, funkcji i zmiennych aliasami. Gdy agent zwraca edycje, Veil przywraca oryginalne nazwy do sprawdzenia. Ty decydujesz, co wchodzi do repozytorium.</p>
+
+            <div class="ctas"><a class="primary" href="#install">Instalacja<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/veil-flow-pl.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>Obejrzyj demo</a></div>
+            <figure><a class="shot" href="../media/veil-compare-pl.png" title="Otwórz obraz"><img src="../media/veil-compare-pl.png" alt="Veil · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost to fikcyjna firma kurierska. Na rzeczywistych ekranach Veil widać lokalne zmiany plików i symulację odbioru sesji przez Guard. Możesz powtórzyć ten przykład bez wysyłania kodu do modelu.</em> Dane Moonpost są fikcyjne, w tym identyfikatory sesji i kart.</p>
+</figcaption></figure>
+            <p>Veil działa samodzielnie. <a href="https://suteki.github.io/ai-integrity-guard/0.25.0/pl/">AI Integrity Guard</a> dodaje monitorowanie sesji, snappy i cofnięcie.</p>
+<p><a href="https://github.com/Suteki/gatecheck">GateCheck</a> sprawdza ustawienia zabezpieczeń macOS, DNS i repozytoria Git bez wprowadzania zmian.</p>
+<p><strong>Żadna automatyczna kontrola nie gwarantuje prywatności w 100%.</strong> Przed wysłaniem samodzielnie sprawdź każdy plik i treść zadania. Lokalny agent z dostępem do oryginalnego folderu nadal może odczytać jego zawartość.</p>
+</div>
+        <footer><span></span><a href="#install"><small>Dalej</small><span>Zacznij od sprawdzenia prywatności</span></a></footer></article><article id="install" data-nav="Zacznij od sprawdzenia prywatności" data-category="start">
+        <div class="crumb"><span>Pierwsze kroki</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Zacznij od sprawdzenia prywatności</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/veil/releases/tag/v0.25.0">Pobierz na Maca · 0.25.0</a></p>
+<p>Jeśli starsza wersja Veil nie może się zaktualizować, zainstaluj aktualną wersję ręcznie jeden raz. Zapisz słowniki, zamknij Veil i zastąp aplikację w folderze Aplikacje. Otwórz ją ponownie i sprawdź wersję.</p>
+<p>Ponowne uruchomienie przywraca aktywne okno tego samego konta macOS. CLI i MCP mogą działać równolegle.</p>
+<p>Na Macu z układem Apple i systemem macOS 14 lub nowszym otwórz podpisany i poświadczony obraz DMG. Przeciągnij <strong>Veil</strong> do folderu Aplikacje i otwórz program. Na <a class="picture" href="../media/veil-home-pl.png">ekranie głównym</a> możesz osobno uruchomić <strong>kontrolę prywatności</strong> przed utworzeniem kopii. Język zmienisz w menu globusa na pasku narzędzi.</p>
+<ul>
+<li>Wybierz folder, aby w nim zostały uwzględnione bieżące pliki, ukryte elementy oraz lokalne edycje. Wybierz lokalną gałąź Git, aby sprawdzić pliki w niej zapisane. Opcja gałęzi nie uwzględnia niezapisanych edycji.</li>
+<li>Dodaj prywatne terminy, takie jak nazwa produktu. Otwórz znalezienie, aby je sprawdzić lokalnie. Sprawdź pliki pominięte i ograniczenia, nawet jeśli skan nie wykrył nic.</li>
+<li>Eksportuj wybrane sekcje lub podsumowanie jako raport w formacie PDF lub TXT. Przeczytaj raport przed jego udostępnieniem. Ukończenie kontroli nie świadczy o bezpiecznym projekcie.</li>
+</ul>
+<p><a class="shot" href="../media/veil-audit-pl.png" title="Otwórz obraz"><img alt="Cztery pliki zaznaczone po dodaniu Moonpost do lokalnego wyszukiwania" decoding="async" loading="lazy" src="../media/veil-audit-pl.png"/></a></p>
+</div>
+        <footer><a href="#overview"><small>Wstecz</small><span>Przegląd</span></a><a href="#cases"><small>Dalej</small><span>Udostępnianie kodu do przeglądu</span></a></footer></article><article id="cases" data-nav="Udostępnianie kodu do przeglądu" data-category="start">
+        <div class="crumb"><span>Pierwsze kroki</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Udostępnianie kodu do przeglądu</h1>
+        <div class="text"><p><strong>Czy w ostatnich zmianach pojawia się nazwa klienta?</strong> Uruchom <a class="picture" href="../media/veil-audit-pl.png">kontrolę prywatności</a> dla folderu, podając nazwę klienta jako szukaną frazę. Powtórz dla gałęzi. Wynik tylko w folderze może wskazywać na niezatwierdzoną zmianę. Sprawdź obie listy pominiętych plików.</p>
+<p><strong>Wzór na rabat jest poufny.</strong> Przeczytaj <a class="picture" href="../media/veil-compare-pl.png">zamaskowaną kopię</a>. Jeśli <code>0.17</code> ujawnia ustaloną stawkę, pomiń wzór. Przygotuj osobny test z fikcyjnymi stawkami i sprawdź też treść polecenia.</p>
+<p><strong>Potrzebuję dwóch niezależnych propozycji.</strong> Z tego samego commitu utwórz osobne kopie dla <a class="picture" href="../media/veil-agents-pl.png">Codex i Claude Code</a>. Zachowaj słownik każdej kopii. Przywróć nazwy i przetestuj obie propozycje tym samym zestawem testów.</p>
+<p><strong>Ktoś poprawił plik podczas pracy agenta.</strong> <a class="picture" href="../media/veil-review-pl.png">Przejrzyj zmiany</a> i zapisz propozycję osobno. Porównaj ją z aktualnym plikiem i przenieś tylko brakującą zmianę, aby zachować wcześniejszą poprawkę.</p>
+<p><a class="shot" href="../media/veil-compare-pl.png" title="Otwórz obraz"><img alt="Przed udostępnieniem · Raport prywatności" decoding="async" loading="lazy" src="../media/veil-compare-pl.png"/></a></p>
+</div>
+        <footer><a href="#install"><small>Wstecz</small><span>Zacznij od sprawdzenia prywatności</span></a><a href="#limits"><small>Dalej</small><span>Limity i odbudowa</span></a></footer></article><article id="limits" data-nav="Limity i odbudowa" data-category="start">
+        <div class="crumb"><span>Pierwsze kroki</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Limity i odbudowa</h1>
+        <div class="text"><ul>
+<li>Ten workflow dotyczy wybranych plików Swift i TypeScript z jednego kommitu. Historia Git, pliki niepowiązane oraz pliki multimedialne nie są uwzględniane w kopiowaniu ukrytym. Nigdy nie przesyłaj słownika, oryginalnego porównania, ścieżek lokalnych ani nieprzeglądanych instrukcji wraz z kopią.</li>
+<li>Nazy mogą się zmieniać, podczas gdy struktura, liczby, zależności i zachowanie pozostają zidentyfikowalne. Kod ukryty może nie kompilować się. Sprawdź ponownie odtworzony kod i przetestuj go lokalnie.</li>
+<li>Katalog z maską nie może izolować procesu od pozostałej części Maca. W przypadku, gdy izolacja jest istotna, użyj osobnego gościa z dostępem tylko do sprawdzonej kopii.</li>
+<li>Przegubiona słownik może sprawić, że nie będzie możliwe odbudowanie oryginalnych nazw.</li>
+</ul>
+<p><a class="shot" href="../media/veil-policy-pl.png" title="Otwórz obraz"><img alt="Zasady maskowania · Obsługa numerów" decoding="async" loading="lazy" src="../media/veil-policy-pl.png"/></a></p>
+</div>
+        <footer><a href="#cases"><small>Wstecz</small><span>Udostępnianie kodu do przeglądu</span></a><a href="#moonpost-git"><small>Dalej</small><span>Moonpost · Git</span></a></footer></article><article id="moonpost-git" data-nav="Moonpost · Git" data-category="example">
+        <div class="crumb"><span>Przykładowy projekt</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Moonpost · Git</h1>
+        <div class="text"><p><a href="../examples/moonpost.zip">Pobierz siedem przykładowych plików</a></p>
+<p>Zespół dostaw na Księżycu chce zwiększyć rezerwę paliwa na lądowanie z 5% do 8%. Archiwum ZIP zawiera przykładowy kod Swift i TypeScript, konfigurację oraz fikcyjne dane kontaktowe z zarezerwowanymi domenami. Nie ma w nim danych logowania ani historii Git.</p>
+<p>Rozpakuj archiwum w nowym folderze poza istniejącymi repozytoriami. Upewnij się, że Git jest zainstalowany. W Terminalu przejdź do folderu <code>Moonpost</code> i wykonaj poniższe polecenia. Dane testowego autora dotyczą tylko tego commita.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">git init -b flight/reserve
+git add -- Contacts.md Dispatch.ts FlightPlan.swift Payload.swift Reserve.swift Settings.json Telemetry.swift
+git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review landing reserve'
+</code></pre></div>
+<p><a class="shot" href="../media/veil-scope-pl.png" title="Otwórz obraz"><img alt="Gałąź i pliki · Zależności" decoding="async" loading="lazy" src="../media/veil-scope-pl.png"/></a></p>
+</div>
+        <footer><a href="#limits"><small>Wstecz</small><span>Limity i odbudowa</span></a><a href="#moonpost"><small>Dalej</small><span>Wypróbuj zmianę, którą możesz cofnąć</span></a></footer></article><article id="moonpost" data-nav="Wypróbuj zmianę, którą możesz cofnąć" data-category="example">
+        <div class="crumb"><span>Przykładowy projekt</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Wypróbuj zmianę, którą możesz cofnąć</h1>
+        <div class="text"><p>Zadaniem jest zwiększenie rezerwy paliwa dla lotu Moonpost z 5% do 8%. Agent potrzebuje tylko <code>Reserve.swift</code>. Dane kontaktowe oraz adresy dyspanserów można pominąć.</p>
+<p><a href="../examples/moonpost.zip">Pobierz siedem plików przykładowych</a> i postępuj z <a href="#moonpost-git">lokalnym ustawieniem Git</a>. Użyj nowego katalogu poza istniejącymi repozytoriami.</p>
+<ol>
+<li>Odczytaj <code>flight/reserve</code> z użyciem <code>Moonpost</code> jako wyrażenia niestandardowego. Cztery z siedmiu plików powinny zostać zaznaczone.</li>
+<li>Otwórz tę gałąź do ukrywania. <a class="picture" href="../media/veil-scope-pl.png">Wybierz tylko <code>Reserve.swift</code></a>, wybierz <strong>Per Agent → Antigravity</strong> i włącz <strong>Ultra</strong>. Brak agenta zostanie uruchomiony przez to ustawienie.</li>
+<li><a class="picture" href="../media/veil-compare-pl.png">Porównaj obie wersje</a> w Veil. Nazwy <code>landingReserve</code>, <code>usableFuel</code> i <code>safetyMargin</code> nie powinny występować w <a class="picture" href="../media/veil-ultra-pl.png">zamaskowanej kopii</a>. Mnożnik powinien pozostać widoczny.</li>
+<li>Eksportuj do nowego folderu poza repozytorium. W eksportowanym pliku Swift zmień tylko <code>0.05</code> na <code>0.08</code> za pomocą edytora tekstu.</li>
+<li>Wybierz <strong>Sprawdź edycje</strong>. Przeczytaj różnicę z oryginalnymi nazwami, zaznacz <code>Reserve.swift</code> i wybierz <strong>Zapisz oddzielnie…</strong>. Porównaj zapisany projekt z oryginalnym. W repozytorium powinno nadal być <code>0.05</code>.</li>
+</ol>
+<p><a class="shot" href="../media/veil-review-pl.png" title="Otwórz obraz"><img alt="Przeglądanie zaproponowanego zmiany z nazwami funkcji przywróconymi" decoding="async" loading="lazy" src="../media/veil-review-pl.png"/></a></p>
+</div>
+        <footer><a href="#moonpost-git"><small>Wstecz</small><span>Moonpost · Git</span></a><a href="#compare"><small>Dalej</small><span>Porównaj trzy propozycje</span></a></footer></article><article id="compare" data-nav="Porównaj trzy propozycje" data-category="example">
+        <div class="crumb"><span>Przykładowy projekt</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Porównaj trzy propozycje</h1>
+        <div class="text"><p>Użyj <strong>Per Session</strong>, aby uzyskać nową listę aliasów podczas każdej sesji. Wybierz <strong>Per Agent</strong>, aby każdy odbiorca otrzymał osobny zestaw i słownik. Zachowuj każdą propozycję z osobnym słownikiem. Zapisz szyfrowane kopiowanie słowników przed zakończeniem sesji lub przekazaniem pracy.</p>
+<p><a class="shot" href="../media/veil-agents-pl.png" title="Otwórz obraz"><img alt="Oddzielne kopiowe dla Codex, Claude Code i Antigravity" decoding="async" loading="lazy" src="../media/veil-agents-pl.png"/></a></p>
+<p>Przykład przypisuje 7% do Codex, 9% do Claude Code i 8% do Antigravity. Są to testowe dane wejściowe. Porównaj propozycje względem tego samego wstępnej kommitu. Wybierz zmianę o 8% i uruchom testy projektu przed zatwierdzeniem.</p>
+<h3 id="compare--1">Czy tryb Ultra zużywa mniej tokenów?</h3>
+<p>Otwórz <a class="picture" href="../media/veil-tokens-pl.png">porównanie tokenów</a>. Porównaj Ultra z standardowym maskowaniem <strong>i</strong> oryginalne. Krótsze aliasy mogą zmniejszyć koszty maskowania, ale nawet mały plik może wymagać więcej tokenów niż oryginalny. Liczby różnią się w zależności od tokenizera i aliasów. Nie są to miary kosztów dostawcy ani jakości odpowiedzi.</p>
+<p><strong>Narzędzia → Porównaj agentów</strong> · <a href="#v-recipients">Na agenta · Porównaj agentów</a></p>
+<p><a class="shot" href="../media/veil-proposals-pl.png" title="Otwórz obraz"><img alt="Porównaj agentów" decoding="async" loading="lazy" src="../media/veil-proposals-pl.png"/></a></p>
+</div>
+        <footer><a href="#moonpost"><small>Wstecz</small><span>Wypróbuj zmianę, którą możesz cofnąć</span></a><a href="#v-demo"><small>Dalej</small><span>Demo · Maskowanie i przywracanie</span></a></footer></article><article id="v-demo" data-nav="Demo · Maskowanie i przywracanie" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Demo · Maskowanie i przywracanie</h1>
+        <div class="text"><p>Wypróbuj cały proces bez modelu we wbudowanej demonstracji. Projekt Moonpost do pobrania zawiera inne zadanie.</p>
+<ol>
+<li><strong>Demo → Podgląd kopii</strong> · <code>Reserve.swift</code></li>
+<li><strong>Przegląd i utwórz… → Porównaj → Utwórz kopię</strong> · Potwierdź podgląd, utwórz folder i zamień wyłącznie <code>+</code> na <code>-</code> w wyeksportowanym pliku Swift.</li>
+<li><strong>Sprawdź edycje → Zapisz oddzielnie…</strong> Wybierz folder, który można zmienić, poza źródłem i kopią agenta.</li>
+<li><strong>Otwórz wynik</strong> · Porównaj oba pliki. W zapisanej propozycji powinien zmienić się tylko operator. Przykładowe repozytorium nadal zawiera <code>+</code>.</li>
+</ol>
+<p><a class="shot" href="../media/veil-home-pl.png" title="Otwórz obraz"><img alt="Veil" decoding="async" loading="lazy" src="../media/veil-home-pl.png"/></a></p>
+</div>
+        <footer><a href="#compare"><small>Wstecz</small><span>Porównaj trzy propozycje</span></a><a href="#v-audit"><small>Dalej</small><span>Kontrola prywatności · Powody pominięcia</span></a></footer></article><article id="v-audit" data-nav="Kontrola prywatności · Powody pominięcia" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Kontrola prywatności · Powody pominięcia</h1>
+        <div class="text"><p><strong>Kategorie</strong> · <strong>Wykluczenia projektu</strong> → <strong>Zastosuj i skanuj</strong></p>
+<p>Jedna reguła w wierszu. Wykluczenia są zapisywane na tym Macu dla wybranego folderu i jego gałęzi.</p>
+<p>W raporcie kod taki jak F00001 zastępuje ścieżkę pliku. Wyszukaj go w wynikach tego skanowania. Po kolejnym skanowaniu kody mogą się zmienić.</p>
+<p>Wykonaj dwa sprawdzenia z tymi samymi hasłami. Wynik tylko w folderze może pochodzić z ignorowanego pliku lub zmian poza commitem.</p>
+<ol>
+<li><strong>Narzędzia → Kontrola prywatności → Katalog</strong> · Zawiera pliki ukryte, edycje lokalne oraz pliki ignorowane przez Git. Pomina metadane .git.</li>
+<li><strong>Gałąź Git</strong> · Sprawdza punkt jednej lokalnej gałęzi bez przekazywania gałęzi. Nie uwzględnia historii i lokalnych edycji.</li>
+<li><strong>Dodatkowe nazwy do wyszukania</strong> · Marki, klienci lub nazwy wewnętrzne, oddzielone przecinkiem. <code>Moonpost, Skylark</code>. Użyj do 128 nazw, w tym terminów zasad, z maksymalnie 256 bajtów na nazwę.</li>
+<li><strong>Sprawdź → Przeglądaj pierwszy</strong> · Przeglądaj potencjalne sekrety i dopasowania do wybranych wyrazów.</li>
+<li><strong>Pominęte</strong> · Pozostałe pozycje sprawdź osobno. Sprawdza nazwy plików i tekst UTF-8 do 1 MiB na plik na klucze, hasła, adresy, ścieżki lokalne, metadane i znaki ukryte. Do 100 000 pozycji i 256 MiB treści.</li>
+</ol>
+<p><strong>Raport · PDF / TXT</strong> · Filtry listy nie ograniczają raportu. Raporty używają kodów i numerów linii bez ścieżek plików lub treści. Veil zachowuje wyniki tylko w pamięci.</p>
+<p><strong>Wyczyścić wynik</strong> · To usunie wyniki i ustawienia sprawdzenia. Pliki i zapisane raporty pozostaną na dysku.</p>
+<p>Ta kontrola nie daje 100% gwarancji. Przed udostępnieniem sprawdź pliki ręcznie.</p>
+<p><a class="shot" href="../media/veil-audit-pl.png" title="Otwórz obraz"><img alt="Kontrola prywatności · Powody pominięcia" decoding="async" loading="lazy" src="../media/veil-audit-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-demo"><small>Wstecz</small><span>Demo · Maskowanie i przywracanie</span></a><a href="#v-scope"><small>Dalej</small><span>Gałąź i pliki · Zależności</span></a></footer></article><article id="v-scope" data-nav="Gałąź i pliki · Zależności" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Gałąź i pliki · Zależności</h1>
+        <div class="text"><p>Upuść folder Git lub naciśnij ⌘O. Wybierz gałąź i pliki z pojedynczego kommitu. Kopia nie zawiera lokalnych edycji.</p>
+<ol>
+<li><strong>Szukaj ścieżek</strong> · <code>Reserve.swift</code>. Sprawdź identyfikator commita. Wyszukanie pliku nie usuwa wcześniejszego zaznaczenia.</li>
+<li><strong>Tylko zaznaczone</strong> · Wybierz do 40 plików, łącznie 1 MiB. Dla skomplikowanego kodu zredukuj liczbę plików.</li>
+<li><strong>Narzędzia → Zależności → Początek pliku → Szukaj zależności</strong> · Najpierw zaznacz potencjalne zależności. Wybierz plik początkowy i sprawdź proponowany zestaw. Uzupełnij brakujące importy samodzielnie.</li>
+<li><strong>Zastąpienie wyboru i sprawdzenie</strong> · Veil odczytuje tylko wybrane pliki z kommitu. Zalecenia dotyczące zależności są przybliżone. Przeglądaj je i uruchom testy.</li>
+</ol>
+<p><strong>Brak plików pasujących do tych filtrów</strong> · <strong>Pokaż wszystkie pliki</strong> · Jeżeli nie można zaznaczyć pliku, sprawdź jego rozszerzenie i rozmiar. Pliki puste i większe niż 256 KiB są wykluczone. Odrzuć inne pliki, by stworzyć miejsce. Liczba plików oraz ich całkowity rozmiar są ograniczone.</p>
+<p><strong>Ponownie załadować gałęzie i wyczyścić zaznaczenie</strong> · Gałąź została zmieniona. Odśwież listę i wybierz gałąź ponownie.</p>
+<p><a class="shot" href="../media/veil-scope-pl.png" title="Otwórz obraz"><img alt="Gałąź i pliki · Zależności" decoding="async" loading="lazy" src="../media/veil-scope-pl.png"/></a></p>
+<p><a class="shot" href="../media/veil-agents-pl.png" title="Otwórz obraz"><img alt="Na agenta · Porównaj agentów" decoding="async" loading="lazy" src="../media/veil-agents-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-audit"><small>Wstecz</small><span>Kontrola prywatności · Powody pominięcia</span></a><a href="#v-numbers"><small>Dalej</small><span>Zasady maskowania · Obsługa numerów</span></a></footer></article><article id="v-numbers" data-nav="Zasady maskowania · Obsługa numerów" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Zasady maskowania · Obsługa numerów</h1>
+        <div class="text"><p>Ustaw zasady przed podglądem. Jeśli w kodzie występuje poufna stawka, np. <code>0.17</code>, oceń, czy agent potrzebuje rzeczywistej wartości.</p>
+<ol>
+<li><strong>Narzędzia → Zasady maskowania</strong> · Opcja Standardowy zachowuje proste liczby, a Strukturalny jedynie krótkie liczby. Opcja Maksymalna zastępuje wszystkie liczby. Po przywróceniu sprawdź obliczenia.</li>
+<li><strong>Dostosowany → Obsługa numerów</strong> · Przy małym zadaniu obniż limit plików. Pozostaw włączoną kontrolę kompilatorem, jeśli jest dostępna.</li>
+<li><strong>Ograniczone terminy, jeden na linii</strong> · <code>Moonpost</code> ↵ <code>Skylark</code>.</li>
+<li><strong>Zastosuj zasadę</strong> · Administrator może ustawić bardziej ostrzeżone ograniczenia. Te ustawienia są ważne azdo okno zostanie zamknięte.</li>
+</ol>
+<p><strong>Podgląd kopii → Raport prywatności → Porównaj</strong> · Struktura kodu i zależności mogą wskazywać na projekt. Ten raport obejmuje pliki. Omówienie promptu należy przeprowadzić osobno.</p>
+<p><a class="shot" href="../media/veil-compare-pl.png" title="Otwórz obraz"><img alt="Zasady maskowania · Obsługa numerów" decoding="async" loading="lazy" src="../media/veil-compare-pl.png"/></a></p>
+<p><a class="shot" href="../media/veil-policy-pl.png" title="Otwórz obraz"><img alt="Zasady maskowania · Obsługa numerów" decoding="async" loading="lazy" src="../media/veil-policy-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-scope"><small>Wstecz</small><span>Gałąź i pliki · Zależności</span></a><a href="#v-rotation"><small>Dalej</small><span>Nowe aliasy · Szacowana liczba tokenów</span></a></footer></article><article id="v-rotation" data-nav="Nowe aliasy · Szacowana liczba tokenów" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Nowe aliasy · Szacowana liczba tokenów</h1>
+        <div class="text"><p>Przed utworzeniem folderu wypróbuj drugi zestaw nazw i porównaj wyniki.</p>
+<ol>
+<li><strong>Narzędzia → Zasady maskowania → Zaawansowana prywatność → Na sesję</strong> · Każda sesja ma nowy słownik. Przekazywanie do Veil lub Guard zachowuje go.</li>
+<li><strong>Ultra · krótkie aliasy</strong> · Najczęstsze nazwy mają najkrótsze skróty. Wybór plików, odróżnienie i zasady prywatności pozostają niezmienione. Imię skrócone jest bardziej prawdopodobne, że się powtarza w niezależnych sesjach. Veil sprawdza przekrój między kopiami agentów w otwartej sesji.</li>
+<li><strong>Podgląd kopii → Nowe aliasy → Porównaj kopie</strong> · Podobna struktura kodu może wskazać projekt, nawet po zmianie nazw.</li>
+<li><strong>Raport prywatności → Podsumowanie</strong> · Porównaj liczbę tokenów oryginału, kopii standardowej i bieżącej. Nawet skrócona kopia może przewyższyć oryginał. Tylko treści plików. Wskazówki, odpowiedzi, cache i wielokrotne odczyty są wykluczane. Model może liczyć tokeny inaczej.</li>
+</ol>
+<p><a class="shot" href="../media/veil-tokens-pl.png" title="Otwórz obraz"><img alt="Nowe aliasy · Szacowana liczba tokenów" decoding="async" loading="lazy" src="../media/veil-tokens-pl.png"/></a></p>
+<p><a class="shot" href="../media/veil-ultra-pl.png" title="Otwórz obraz"><img alt="Ultra" decoding="async" loading="lazy" src="../media/veil-ultra-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-numbers"><small>Wstecz</small><span>Zasady maskowania · Obsługa numerów</span></a><a href="#v-export"><small>Dalej</small><span>Przed udostępnieniem · Raport prywatności</span></a></footer></article><article id="v-export" data-nav="Przed udostępnieniem · Raport prywatności" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Przed udostępnieniem · Raport prywatności</h1>
+        <div class="text"><p>Przejrzyj każdy plik lokalnie. Import może zdradzić markę nawet po zmianie nazw wszystkich funkcji.</p>
+<ol>
+<li><strong>Weryfikacja w pełni zrealizowana</strong> · Test potwierdza, że Veil potrafi odzyskać oryginał przed edycją. Nie ocenia, co może wywnioskować recenzent.</li>
+<li><strong>Przegląd i utwórz… → Porównaj → Pokaż oryginał</strong> · Struktura kodu i zależności mogą wskazywać na projekt. Sprawdź kopię i wskazówki osobno. Ten raport obejmuje pliki przygotowane do eksportu.</li>
+<li><strong>Utwórz kopię</strong> · Sprawdź każdy plik, zaznacz pole potwierdzenia i wybierz pusty folder poza repozytorium. Lokalny agent może nadal odczytać oryginał. Aby odizolować pracę, otwórz tylko kopię w maszynie wirtualnej z macOS.</li>
+<li><strong>Narzędzia → Zapisz słownik</strong> · Aby przywrócić oryginalne nazwy, potrzebujesz słownika lub kodu odzyskiwania. Przechowuj kody poza folderami roboczymi.</li>
+</ol>
+<p><strong>Otwórz kopię</strong> · Udzielaj tylko folderu wygenerowanego. Zachowuj nazwy plików i aliasy. Sprawdź edycje i zapisz słownik przed zamknięciem.</p>
+<p>Ta kontrola nie daje 100% gwarancji. Przed udostępnieniem sprawdź pliki ręcznie.</p>
+<p><a class="shot" href="../media/veil-compare-pl.png" title="Otwórz obraz"><img alt="Przed udostępnieniem · Raport prywatności" decoding="async" loading="lazy" src="../media/veil-compare-pl.png"/></a></p>
+<p><a class="shot" href="../media/veil-tokens-pl.png" title="Otwórz obraz"><img alt="Nowe aliasy · Szacowana liczba tokenów" decoding="async" loading="lazy" src="../media/veil-tokens-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-rotation"><small>Wstecz</small><span>Nowe aliasy · Szacowana liczba tokenów</span></a><a href="#v-recipients"><small>Dalej</small><span>Na agenta · Porównaj agentów</span></a></footer></article><article id="v-recipients" data-nav="Na agenta · Porównaj agentów" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Na agenta · Porównaj agentów</h1>
+        <div class="text"><p class="ctas"><a class="demo" href="../media/veil-choices-pl.gif"><svg aria-hidden="true" class="i play" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><path d="M8 5v14l11-7Z"></path></svg>Obejrzyj demo</a></p>
+<p>Udostępnij tę samą wersję początkową dwóm recenzentom z oddzielnymi słownikami. Wybierz odbiorców i utwórz osobny folder dla każdego.</p>
+<ol>
+<li><strong>Narzędzia → Zasady maskowania → Zaawansowana prywatność → Na agenta</strong> · Każdy agent ma swoje unikaty i katalog. Przełącz się powróć, aby wziąć pod uwagę edycje danego agenta.</li>
+<li><strong>Codex → Claude Code → Codex</strong> · Nowa kopia używa tej samej kommitu z własnymi nazwami i kodem odzysku. Edycje z pierwszego agenta pozostają w Twojej aktualnej sesji.</li>
+<li><strong>Sprawdź edycje</strong> · Powtórz sprawdzenie dla każdego odbiorcy po zapisaniu zmian w jego kopii.</li>
+<li><strong>Narzędzia → Porównaj agentów</strong> · Odśwież obie kopie, wybierz dwóch agentów i odfiltruj rozbieżne zmiany lub pliki zmienione tylko przez jednego agenta. Sprawdź przywrócone nazwy i pokaż białe znaki. Brak kopii nie oznacza braku zmian. Porównanie tylko odczytuje pliki. Wróć do wybranej kopii, ponownie sprawdź poprawki i zatwierdź wybrane zmiany w planie projektu.</li>
+</ol>
+<p><strong>Zakończ sesję</strong> · Słowniki wszystkich agentów zostaną zamknięte. Zapisz kod odzyskiwania lub słownik każdej kopii. Foldery pozostaną na dysku.</p>
+<p><a class="shot" href="../media/veil-agents-pl.png" title="Otwórz obraz"><img alt="Na agenta · Porównaj agentów" decoding="async" loading="lazy" src="../media/veil-agents-pl.png"/></a></p>
+<p><a class="shot" href="../media/veil-proposals-pl.png" title="Otwórz obraz"><img alt="Porównaj agentów" decoding="async" loading="lazy" src="../media/veil-proposals-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-export"><small>Wstecz</small><span>Przed udostępnieniem · Raport prywatności</span></a><a href="#v-zip"><small>Dalej</small><span>Kopia dla innego agenta · ZIP</span></a></footer></article><article id="v-zip" data-nav="Kopia dla innego agenta · ZIP" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Kopia dla innego agenta · ZIP</h1>
+        <div class="text"><p>Recenzję zewnętrzną zacznij od istniejącego folderu roboczego. Nigdy nie dołączaj kodu odzyskiwania do wysyłanego archiwum.</p>
+<ol>
+<li><strong>Narzędzia → Kopia dla innego agenta… → Agent</strong> · Inny agent otrzymuje osobny kopię.</li>
+<li><strong>Formatuj → ZIP bez metadanych źródłowych</strong> · ZIP zawiera tylko przewidziane pliki. Oryginalne czasy tworzenia oraz ukryte dane Finder są odrzucone. Archiwum nie jest szyfrowane.</li>
+<li><strong>Sprawdzono nową kopię → Utwórz kopię</strong> · Uruchomienie zewnętrzne nie dziedziczy ochrony Guard. Przerywaj sesję w Veil, aby ją włączyć.</li>
+<li><strong>Prywatny kod odzyskiwania</strong> · Zapisz ten kod osobno. Udzielaj tylko kopii agentowi. Aby sprawdzić edycje, wybierz ten sam branch, pliki i zasady, a następnie kliknij Przerysuj. Najpierw wyciągnij ZIP.</li>
+</ol>
+<p><strong>Przywróć… → Wybierz kopię → Sprawdź edycje</strong> · Sprawdź kod powrotu, gałąź, komitet, zasady i wybrane pliki.</p>
+<p><a class="shot" href="../media/veil-policy-pl.png" title="Otwórz obraz"><img alt="Zasady maskowania · Obsługa numerów" decoding="async" loading="lazy" src="../media/veil-policy-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-recipients"><small>Wstecz</small><span>Na agenta · Porównaj agentów</span></a><a href="#v-codex"><small>Dalej</small><span>Wskazówka · Codex CLI</span></a></footer></article><article id="v-codex" data-nav="Wskazówka · Codex CLI" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Wskazówka · Codex CLI</h1>
+        <div class="text"><p>Aby wysłać prośbę bezpośrednio, użyj kopii dla Codex i zainstaluj Codex CLI. Sprawdź zasady przed utworzeniem kopii.</p>
+<ol>
+<li><strong>Narzędzia → Zasady maskowania → Pozwól na zatwierdzone prośby Codex i sieć dla gościa → Zastosuj zasadę</strong> · Codex CLI działa na tym Macu i wysyła dostawcy zadanie oraz kontekst obszaru roboczego. Przed uruchomieniem sprawdzany jest dostęp poleceń do oryginału. To nie jest maszyna wirtualna.</li>
+<li><strong>Wskazówka → Komunikat zadania lub kompilatora → Podgląd dokładnego żądania</strong> · Zastąp nazwy klientów rolami. Usuń ścieżki z komunikatów kompilatora i przeczytaj każdą linię wysyłanego tekstu.</li>
+<li><strong>Sprawdzono żądanie i kopię → Wyślij do Codex</strong> · Zatwierdź tylko wtedy, gdy zarówno kopia, jak i wiadomość mogą opuścić tego Maca.</li>
+</ol>
+<p><strong>Zapisz ponownie na Macie · Sugeruj nazwy</strong> · Zalecania lokalne wymagają modelu Apple w urządzeniu. Wklejanie ręczne i rozmowy bezpośrednie są poza Veil.</p>
+<p><strong>Zapytania sieciowe zostały wyłączone przez zasady sesji.</strong> Zapisz słownik i sprawdź zasady przed przygotowaniem kolejnej sesji. Nie omijaj ograniczeń administratora.</p>
+<p><strong>Zatrzymanie żądania</strong> · Prośba zatrzymana. Sprawdź, czy zostały już wprowadzone zmiany.</p>
+<p><a class="shot" href="../media/veil-prompt-pl.png" title="Otwórz obraz"><img alt="Wskazówka · Codex CLI" decoding="async" loading="lazy" src="../media/veil-prompt-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-zip"><small>Wstecz</small><span>Kopia dla innego agenta · ZIP</span></a><a href="#v-guard"><small>Dalej</small><span>Chroń tę sesję w Guard</span></a></footer></article><article id="v-guard" data-nav="Chroń tę sesję w Guard" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Chroń tę sesję w Guard</h1>
+        <div class="text"><p>Przekaż agentowi tylko sprawdzoną kopię. Potwierdź ochronę Guard osobno dla każdej sesji. Po aktualizacji uruchom klienta ponownie lub połącz ponownie MCP.</p>
+<p>Otwórz Guard na tym samym Macu i utwórz folder w Veil. Samo połączenie nie potwierdza istnienia migawki projektu.</p>
+<ol>
+<li><strong>Sprawdź połączenie → Chroń tę sesję w Guard</strong> · Pulse otrzymuje liczniki. Guard wykonuje snapshot przed zapisaniem do projektu.</li>
+<li><strong>Statystyki sesji</strong> · Porównaj identyfikator sesji w Pulse. Sprawdź ścieżkę i wolne miejsce przed zatwierdzeniem zapisu.</li>
+<li><strong>Przekazywanie do Guard</strong> · Przeniesiona zostanie tylko aktywna kopia. Słowniki innych agentów zostaną zamknięte. Najpierw zapisz te słowniki lub ich kody odzyskiwania.</li>
+<li><strong>Przenieś sesję</strong> · Słownik, ścieżki obszaru roboczego i reguły odzyskiwania trafią do drugiej aplikacji na tym Macu. Kopia pozostanie na miejscu. Po potwierdzeniu okno zwolni sesję. Przed zastosowaniem ponownie sprawdź zmiany.</li>
+</ol>
+<p><strong>Brak potwierdzenia ochrony sesji przez Guard</strong> · Ochrona nie potwierdzona. Prośby o Codex i pisanie projektów zostały wstrzymane.</p>
+<p>Brak potwierdzenia. Sprawdź oba okna przed zapisaniem.</p>
+<p><a class="shot" href="../media/veil-guard-pl.png" title="Otwórz obraz"><img alt="Chroń tę sesję w Guard" decoding="async" loading="lazy" src="../media/veil-guard-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-codex"><small>Wstecz</small><span>Wskazówka · Codex CLI</span></a><a href="#v-guest"><small>Dalej</small><span>Gościnny macOS · Guard</span></a></footer></article><article id="v-guest" data-nav="Gościnny macOS · Guard" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Gościnny macOS · Guard</h1>
+        <div class="text"><p>System gościa uruchomisz w widoku Veil w aplikacji Guard. Użyj obsługiwanego odbiorcy i wyeksportowanego folderu.</p>
+<ol>
+<li><strong>Guard · Veil → Narzędzia → Gościnny macOS</strong> · Wybierz przygotowaną czystą wersję macOS z systemem APFS bez danych osobowych. Veil stworzy kopię. Brak aktywowanego filtra systemowego. NAT może się docierać do lokalnych adresów.</li>
+<li><strong>Agent → Pozwól na sieciowanie gościa przez NAT</strong> · W zadaniu lokalnym pozostaw sieć wyłączoną. Nigdy nie montuj oryginalnego repozytorium w systemie gościa.</li>
+<li><strong>Wybierz podstawę i uruchom klonowanie</strong> · W systemie gościa skopiuj pliki z <code>Input</code> do <code>Export/Project</code>. Otwórz Terminal w <code>Export/Project</code> i uruchom agenta. Po edycji wyłącz system gościa.</li>
+<li><strong>Wynik importu</strong> · Przejrzyj zwrócone pliki i odrzuć nieoczekiwane dodatki.</li>
+</ol>
+<p><a class="shot" href="../media/veil-guest-pl.png" title="Otwórz obraz"><img alt="Gościnny macOS · Guard" decoding="async" loading="lazy" src="../media/veil-guest-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-guard"><small>Wstecz</small><span>Chroń tę sesję w Guard</span></a><a href="#v-return"><small>Dalej</small><span>Odzyskaj zmiany · Reguły odzyskiwania</span></a></footer></article><article id="v-return" data-nav="Odzyskaj zmiany · Reguły odzyskiwania" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Odzyskaj zmiany · Reguły odzyskiwania</h1>
+        <div class="text"><p>Jeśli nowy identyfikator lub zmiana nazwy pliku blokuje przegląd, zachowaj edytowany folder. Najpierw sprawdź odbiorcę i kod odzyskiwania.</p>
+<ol>
+<li><strong>Sprawdź edycje</strong> · Zachowaj oryginalny zestaw plików. Sprawdź nazwy, rozmiary, linki i pliki dodatkowe.</li>
+<li><strong>Narzędzia → Reguły odzyskiwania</strong> · Ustawiaj własne ścieżki dla nowych plików i zmian nazw, aliasy do usunięcia oraz lokalne nazwy dla nowych symboli. Nigdy nie wklejaj zasad dostarczonych przez agenta.</li>
+<li><strong>Zapisz zasady → Sprawdź edycje</strong> · Przykładowo przypisz nowemu identyfikatorowi <code>extra</code> nazwę <code>amount</code> tylko wtedy, gdy jest wolna. Ponownie przejrzyj różnice.</li>
+</ol>
+<p><code>{"create":{},"delete":[],"rename":{},"names":{"extra":"amount"}}</code></p>
+<p>Nieznany lub uszkodzony placeholder. Prośba o zachowanie aliasów i znaków łańcuchowych przez agenta.</p>
+<p>Nazwa niejasna lub nowa. Ustaw alias lub dodaj nazwę w zasadach zwrócenia.</p>
+<p><strong>Odzyskiwanie wstrzymane</strong> · Zachowaj swój kopię i prywatny kod odzysku. Sprawdź powód powyżej.</p>
+<p><a class="shot" href="../media/veil-review-pl.png" title="Otwórz obraz"><img alt="Odzyskaj zmiany · Reguły odzyskiwania" decoding="async" loading="lazy" src="../media/veil-review-pl.png"/></a></p>
+<p><a class="shot" href="../media/veil-rules-pl.png" title="Otwórz obraz"><img alt="Odzyskaj zmiany · Reguły odzyskiwania" decoding="async" loading="lazy" src="../media/veil-rules-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-guest"><small>Wstecz</small><span>Gościnny macOS · Guard</span></a><a href="#review-changes"><small>Dalej</small><span>Pokaż białe znaki</span></a></footer></article><article id="review-changes" data-nav="Pokaż białe znaki" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Pokaż białe znaki</h1>
+        <div class="text"><p><strong>Sprawdź edycje → Tylko zmiany</strong> · Po weryfikacji strzałki pod listą przełączają pliki, a strzałki nad kodem prowadzą do kolejnych zmian.</p>
+<p><strong>Pokaż białe znaki</strong> · Sprawdź wcięcia i końce wierszy. Znaczniki pojawiają się automatycznie, jeśli zmieniły się tylko białe lub ukryte znaki.</p>
+<p><strong>Przegląd planu projektu…</strong> · Możesz zachować nowy mnożnik i pominąć inną zmianę w osobnym fragmencie. Całe odtworzone pliki zapisz osobno. Przed zatwierdzeniem fragmentów, usuwania lub zmiany nazwy sprawdź plan. Zmiana nazwy zaznacza obie ścieżki.</p>
+<p><a class="shot" href="../media/veil-review-pl.png" title="Otwórz obraz"><img alt="Pokaż białe znaki" decoding="async" loading="lazy" src="../media/veil-review-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-return"><small>Wstecz</small><span>Odzyskaj zmiany · Reguły odzyskiwania</span></a><a href="#v-apply"><small>Dalej</small><span>Przegląd planu projektu · Cofnij</span></a></footer></article><article id="v-apply" data-nav="Przegląd planu projektu · Cofnij" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Przegląd planu projektu · Cofnij</h1>
+        <div class="text"><p>Aby wypróbować część poprawki, zaznacz jej fragmenty i sprawdź plan. Dla oddzielnej propozycji wybierz całe pliki.</p>
+<ol>
+<li><strong>Sprawdź edycje → Zapisz oddzielnie…</strong> Zapis do osobnego folderu wymaga całych plików bez usunięć.</li>
+<li><strong>Przegląd planu projektu…</strong> Sprawdź repozytorium, gałąź i commit. Przejrzyj każdy dodany, zastąpiony i usunięty element. Zatrzymaj się, jeśli ktoś zmienił te same linie. Rozwiąż zmiany Git w trybie zaznaczonych przed zapisaniem.</li>
+<li><strong>Zgadzam się na podane zmiany → Zapisz w projekcie</strong> · Przed zapisem Veil tworzy zaszyfrowaną kopię zapasową. Cofnięcie wymaga dostępu do pęku kluczy. Commit nie zostanie utworzony. Sprawdź zmiany w Git i uruchom testy.</li>
+<li><strong>Narzędzia → Zaszyfrowany sejf → Kopie zapasowe → Sprawdź anulowanie</strong> · Zależności. Otwórz odpowiedni repozytorium, aby cofnąć.</li>
+</ol>
+<p><strong>Zapis przez Guard</strong> · Przekazaj tę sesję do Guard, aby zapisać do projektu</p>
+<p><strong>Połącz nieprzekraczające edycje przed przeglądaniem</strong> · Zmieniono zawartość. Odśwież podgląd lub przeanalizuj połączenie trzymane.</p>
+<p><a class="shot" href="../media/veil-rules-pl.png" title="Otwórz obraz"><img alt="Odzyskaj zmiany · Reguły odzyskiwania" decoding="async" loading="lazy" src="../media/veil-rules-pl.png"/></a></p>
+</div>
+        <footer><a href="#review-changes"><small>Wstecz</small><span>Pokaż białe znaki</span></a><a href="#v-recovery"><small>Dalej</small><span>Wznów sesję · Zaszyfrowany sejf</span></a></footer></article><article id="v-recovery" data-nav="Wznów sesję · Zaszyfrowany sejf" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Wznów sesję · Zaszyfrowany sejf</h1>
+        <div class="text"><p>Użyj zapisanej sesji lub prywatnego kodu. Nowa kopia tej samej gałęzi otrzyma inne aliasy.</p>
+<ol>
+<li><strong>Narzędzia → Zaszyfrowany sejf → Ustawienia → Automatyczne zapisywanie słowników</strong> · Działa dla nowych folderów przestrzeni roboczej. Veil szyfrowa dictionary na tym Macie i oferuje odzyskiwanie po przerywaniu. W przypadku eksportów w formacie ZIP, zapisz kod zwrócony osobno.</li>
+<li><strong>Sesje → Otwórz</strong> · Otwórz skrzynię i wybierz zapisany przykład. Nie zostanie automatycznie uruchomiony agent.</li>
+<li><strong>Wybierz nowe ścieżki…</strong> Jeśli ścieżki zostały zmienione, wybierz repozytorium i skopiuj folder ponownie w wózku.</li>
+<li><strong>Przywróć… → Wybierz kopię</strong> · Wybierz te same pliki i zatwierdź. Wprowadź prywatny kod i wybierz folder z edycjami.</li>
+</ol>
+<p><strong>Sesja odrzucona. Sprawdź gałąź, kopiowanie i zasady.</strong> Sprawdź kod powrotu, gałąź, komitet, zasady i wybrane pliki.</p>
+<p><strong>Usuń wpis</strong> · Przestrzeń, kody zakończenia i kopie zapasowe są dostępne.</p>
+<p><a class="shot" href="../media/veil-vault-pl.png" title="Otwórz obraz"><img alt="Zarządzaj danymi · Sejf Veil" decoding="async" loading="lazy" src="../media/veil-vault-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-apply"><small>Wstecz</small><span>Przegląd planu projektu · Cofnij</span></a><a href="#v-vault"><small>Dalej</small><span>Zarządzaj danymi · Sejf Veil</span></a></footer></article><article id="v-vault" data-nav="Zarządzaj danymi · Sejf Veil" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Zarządzaj danymi · Sejf Veil</h1>
+        <div class="text"><p>Zapisane słowniki, kopie zapasowe i lokalny dziennik. Wersje samodzielne Veil i Guard używają oddzielnych skrzyni.</p>
+<ol>
+<li><strong>Narzędzia → Zarządzaj danymi… → Eksportuj…</strong> Archiwum zawiera rekordy nieupłynięte. Przenieś oryginalne projekty, folderzy agentów i edycje osobno. Daty wygaśnięcia pozostają niezmienione. Pokaż lub skopiuj klucz, a następnie zapisz go w bezpiecznym miejscu.</li>
+<li><strong>Klucz został zapisany → Wybierz folder i eksportuj…</strong> Każde archiwum otrzymuje nowy klucz. Trzeba go użyć, aby otworzyć archiwum. Zapisz klucz oddzielnie od arkusza.</li>
+<li><strong>Importuj… → Wybierz archiwum… → Klucz archiwu → Weryfikacja arkusza</strong> · Przed importem sprawdź klucz i planowane dodatki. Zachowaj oryginalny sejf do czasu weryfikacji eksportu.</li>
+<li><strong>Importuj</strong> · Otwórz tylko swoje arkusze. Import nie zmienia projektów i pominie identyczne rekordy.</li>
+</ol>
+<p><strong>Wyczyścić wszystko…</strong> To usunie wszystkie słowniki, kopie zapasowe i zdarzenia w tym skrzyni Veil. Nie będzie można wznowić tych sesji ani cofnąć zapisu za pomocą tych kopii zapasowych. Foldery udostępnione i osobne pliki ZIP pozostaną na miejscu. Wpisz wyświetlone słowo tylko wówczas, gdy chcesz wyczyścić cały sejf.</p>
+<p><strong>Nieprawidłowy klucz, uszkodzony plik lub niesprawny format arkusza.</strong> Sprawdź dostęp do klucza i archiwum. Zrób kopię zapasową przed odbudową.</p>
+<p><a class="shot" href="../media/veil-vault-pl.png" title="Otwórz obraz"><img alt="Zarządzaj danymi · Sejf Veil" decoding="async" loading="lazy" src="../media/veil-vault-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-recovery"><small>Wstecz</small><span>Wznów sesję · Zaszyfrowany sejf</span></a><a href="#v-diagnostics"><small>Dalej</small><span>Diagnostyka · Raporty</span></a></footer></article><article id="v-diagnostics" data-nav="Diagnostyka · Raporty" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Diagnostyka · Raporty</h1>
+        <div class="text"><p>Sprawdź stan systemu przed dłuższą pracą. Jeśli brakuje szacunków, skontroluj licznik tokenów przed zmianą zasad maskowania.</p>
+<ol>
+<li><strong>Diagnostyka</strong> · Ten przegląd skrzyni obejmuje maksymalnie jedno dane. Eksportuj archiwalny plik, aby zweryfikować wszystkie rekordy.</li>
+<li><strong>Diagnostyka w JSON…</strong> Sprawdź tylko wyniki i liczby. Brak ścieżek, treści plików lub kluczy.</li>
+<li><strong>Raport → Zgłoś treści</strong> · Po przygotowaniu kopii otwórz raport. Zaznacz tylko liczby, które chcesz udostępnić. Do krótkiej notatki wybierz TXT.</li>
+<li><strong>Formatuj · PDF / TXT</strong> · Scieżki, kod i klucze zostały wykluczone. Plik eksportowany nie jest zaszyfrowany.</li>
+</ol>
+<p><strong>Veil → Wysłać opinie…</strong> Opisz problem bez poleceń, kodu lub formatowania. Twoje uwagi są przekazywane do developera. Brak plików ani logów.</p>
+<p><a class="shot" href="../media/veil-audit-pl.png" title="Otwórz obraz"><img alt="Kontrola prywatności · Powody pominięcia" decoding="async" loading="lazy" src="../media/veil-audit-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-vault"><small>Wstecz</small><span>Zarządzaj danymi · Sejf Veil</span></a><a href="#v-updates"><small>Dalej</small><span>Całkowita autentyczność aplikacji · Aktualizacje Veil</span></a></footer></article><article id="v-updates" data-nav="Całkowita autentyczność aplikacji · Aktualizacje Veil" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Całkowita autentyczność aplikacji · Aktualizacje Veil</h1>
+        <div class="text"><p>Jeśli starsza wersja Veil nie może się zaktualizować, zainstaluj aktualną wersję ręcznie jeden raz. Zapisz słowniki, zamknij Veil i zastąp aplikację w folderze Aplikacje. Otwórz ją ponownie i sprawdź wersję.</p>
+<p>Przed aktualizacją zapisz słowniki i zamknij projekt. Sprawdź dane dla zainstalowanej wersji.</p>
+<ol>
+<li><strong>Veil → Bezpieczeństwo i prywatność → Weryfikacja lokalnie</strong> · Raporty są dostępne tylko w przypadku ich publikowania dla tej wersji. Podpis prawidłowy nie gwarantuje prywatności.</li>
+<li><strong>Porównaj z GitHub</strong> · GitHub otrzymuje żądanie wersji etykiety. Hashy są porównywane na tym Macie.</li>
+<li><strong>Sprawdź aktualizacje…</strong> Veil uruchamia ponownie tylko wtedy, gdy nie jest otwarty żaden projekt. Sprawdzanie aktualizacji nie przesyła plików ani słowników do GitHub.</li>
+</ol>
+<p>Sumy kontrolne różnią się. Zatrzymaj dzielenie projektów i zainstaluj ponownie zaszyfrowany build.</p>
+<p><strong>Tryb offline</strong> · Sprawdzanie sieci i dostarczanie informacji są przywrócone. Możesz nadal lokalnie sprawdzić podpis. Tylko ten program jest offline. Agenty, przeglądarki, usługi systemu i inne aplikacje mogą nadal działać.</p>
+<p><a class="shot" href="../media/veil-privacy-pl.png" title="Otwórz obraz"><img alt="Tryb offline" decoding="async" loading="lazy" src="../media/veil-privacy-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-diagnostics"><small>Wstecz</small><span>Diagnostyka · Raporty</span></a><a href="#connected"><small>Dalej</small><span>Ochrona sesji za pomocą Guard</span></a></footer></article><article id="connected" data-nav="Ochrona sesji za pomocą Guard" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Ochrona sesji za pomocą Guard</h1>
+        <div class="text"><ol>
+<li>Otwórz zgodne wersje obu aplikacji w tym samym użytkowniku macOS. Przygotuj kopię zaszyfrowaną poza repozytorium źródłowym.</li>
+<li>Wybierz <strong>Zabezpiecz tę sesję przy użyciu Guard</strong>. Oczekuj na potwierdzenie i porównaj ID sesji w Agent Pulse. Sprawdź stan snaptu przed zależnościem od odbudowy.</li>
+<li>Aby przekazać <a class="picture" href="../media/veil-guard-pl.png">handoff</a>, zapisz najpierw inne aktywne słowniki. Wybierz <strong>Przekaz do Guard</strong>. Odbierający program wykorzystuje kopię i aliasy. Sprawdź ponownie swój wybór. Uprawnienie do zapisu nie przenosi się.</li>
+<li>Przeglądaj zaproponowane zmiany w Guard. Sprawdź ścieżki i zrób kopię zapasową przed zatwierdzeniem zapisu, lub zapisz osobno. Jeśli miejsce jest ograniczone lub oryginalny plik został zmieniony, zatrzymaj się i przeprowadź ponowną ocenę.</li>
+</ol>
+<p><a class="shot" href="../media/veil-guard-pl.png" title="Otwórz obraz"><img alt="Ochrona sesji za pomocą Guard" decoding="async" loading="lazy" src="../media/veil-guard-pl.png"/></a></p>
+</div>
+        <footer><a href="#v-updates"><small>Wstecz</small><span>Całkowita autentyczność aplikacji · Aktualizacje Veil</span></a><a href="#recovery"><small>Dalej</small><span>Contynuuj po przerwie</span></a></footer></article><article id="recovery" data-nav="Contynuuj po przerwie" data-category="guides">
+        <div class="crumb"><span>Instrukcje</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Contynuuj po przerwie</h1>
+        <div class="text"><p>Użyj <strong>Health Check</strong>, aby sprawdzić Git, lokalne zasady, tokenizator i możliwość odzyskania przed długim zadaniem. W <strong>Tools → Masking policy → Advanced privacy</strong> wybierz, jak są przypisywane imiona. Nowa przygotowanie generuje nowe aliasy. Otwórz ponownie istniejącą sesję, aby zachować jej słownik.</p>
+<p>W <strong>Narzędzia → Zarządzaj danymi…</strong>, eksportuj skrzynię i zachowaj klucz osobno. Sprawdź archiwum przed usunięciem danych. Jeśli sesja została przerwana, ponownie otwórz potwierdzenie sesji i sprawdź kommit i workspace przed zaimportowaniem edytów.</p>
+<p><a class="shot" href="../media/veil-vault-pl.png" title="Otwórz obraz"><img alt="Zarządzaj danymi · Sejf Veil" decoding="async" loading="lazy" src="../media/veil-vault-pl.png"/></a></p>
+</div>
+        <footer><a href="#connected"><small>Wstecz</small><span>Ochrona sesji za pomocą Guard</span></a><a href="#shortcuts"><small>Dalej</small><span>Skróty i ustawienia</span></a></footer></article><article id="shortcuts" data-nav="Skróty i ustawienia" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Skróty i ustawienia</h1>
+        <div class="text"><p>Te skróty działają w aplikacji. Najpierw zamknij okna dialogowe. Wyszukiwanie obejmuje bieżącą listę.</p>
+<ul>
+<li><code>⌘O</code> · Wybierz repozytorium</li>
+<li><code>⌘K</code> · Znajdź polecenie</li>
+<li><code>⌘F</code> · Szukaj</li>
+</ul>
+<h3 id="shortcuts--1">Temat</h3>
+<p>Systemowy · Jasny · Ciemny · MIL</p>
+<h3 id="shortcuts--2">Veil → Sprawdź aktualizacje…</h3>
+<p>Przed aktualizacją zakończ zadania i zapisz pracę. Otwórz ponownie program z folderu Aplikacje i sprawdź wersję.</p>
+<h3 id="shortcuts--3">Veil → Wysłać opinie…</h3>
+<p>Podaj wersję, kroki i oczekiwany wynik. Przed wysłaniem usuń prywatne ścieżki, klucze i tekst projektu.</p>
+<p><a class="shot" href="../media/veil-home-pl.png" title="Otwórz obraz"><img alt="Veil" decoding="async" loading="lazy" src="../media/veil-home-pl.png"/></a></p>
+</div>
+        <footer><a href="#recovery"><small>Wstecz</small><span>Contynuuj po przerwie</span></a><a href="#accessibility"><small>Dalej</small><span>Dostępność</span></a></footer></article><article id="accessibility" data-nav="Dostępność" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Dostępność</h1>
+        <div class="text"><p><strong>Temat → Dostępność</strong> · Wybierz profil widzenia barw lub tryb monochromatyczny. Włącz kształty i zwiększ kontrast. Każda aplikacja ma własne ustawienia.</p>
+<p><strong>Paleta kolorów</strong></p>
+<ul>
+<li>
+<p>Protanopia · czerwony</p>
+</li>
+<li>
+<p>Deuteranopia · zielony</p>
+</li>
+<li>
+<p>Tritanopia · niebieski</p>
+</li>
+<li>
+<p>Monochromatyczny</p>
+</li>
+<li>
+<p>Używaj kształtów i wzorów</p>
+</li>
+<li>
+<p>Zwiększ kontrast</p>
+</li>
+</ul>
+<p><a class="shot" href="../media/veil-accessibility-pl.png" title="Otwórz obraz"><img alt="Dostępność" decoding="async" loading="lazy" src="../media/veil-accessibility-pl.png"/></a></p>
+</div>
+        <footer><a href="#shortcuts"><small>Wstecz</small><span>Skróty i ustawienia</span></a><a href="#terminal"><small>Dalej</small><span>Terminal i MCP</span></a></footer></article><article id="terminal" data-nav="Terminal i MCP" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Terminal i MCP</h1>
+        <div class="text"><p>Z folderu Moonpost, po utworzeniu gałęzi demo, uruchom te lokalne sprawdzenia.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+"$veil" connected
+"$veil" mcp-config
+</code></pre></div>
+<p>Przykład w CLI wykorzystuje wbudowane reguły i flagi trzech plików. Czwarty trafienie w szkicu pochodzi z dodania nazwy <code>Moonpost</code>.</p>
+<p>Użyj <code>"$veil" --help</code> do wyboru zakresu, zarządzania pakietami z szyfrowaniem, przeglądania propozycji, zgłaszania problemów i odbudowy. Interfejs wiersza polecenia (CLI) przechowuje oddzielne rekordy sesji od aplikacji. Konfiguracja podstawowego MCP nie udziela dostępu do dowolnych folderów.</p>
+<p>W Guard otwórz <strong>Ustawienia → Diagnostyka → Skonfiguruj MCP</strong> i skonfiguruj Guard oraz Veil oddzielnie dla tego samego klienta. Uruchom go ponownie i sprawdź <code>guard_status</code> oraz <code>veil_status</code>. Aby przekazać sesję z ochroną, włącz <strong>Zabezpieczone zadania z zatwierdzeniem</strong> na obu serwerach, ponownie uruchom klienta i sprawdź <code>guard_preflight</code> oraz <code>veil_connected</code>.</p>
+<p>W przypadku Antigravity, Claude Code, Gemini CLI lub Kiro polecenie <code>veil run</code> przygotowuje jednorazowe przekazanie. Przed zatwierdzeniem sprawdź kod, odbiorcę, zamaskowane zadanie i pliki. Żądanie wygasa po 120 sekundach bez odpowiedzi. Anuluj każde nieoczekiwane żądanie.</p>
+<p><a class="shot" href="../media/veil-prompt-pl.png" title="Otwórz obraz"><img alt="Wskazówka · Codex CLI" decoding="async" loading="lazy" src="../media/veil-prompt-pl.png"/></a></p>
+</div>
+        <footer><a href="#accessibility"><small>Wstecz</small><span>Dostępność</span></a><a href="#cli-reference"><small>Dalej</small><span>Poradnik CLI</span></a></footer></article><article id="cli-reference" data-nav="Poradnik CLI" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Poradnik CLI</h1>
+        <div class="text"><p>Uruchamiaj przykłady w Terminalu. Zastąp symbole zapisane wielkimi literami swoimi wartościami. Ścieżki ze spacjami ujmuj w cudzysłów.</p>
+<p>Pracuj w repozytorium Moonpost. Użyj lokalnej gałęzi i ścieżek względnych. Nie udostępniaj potwierdzeń, identyfikatorów ani różnic.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" --version
+"$veil" branches "$PWD"
+"$veil" files "$PWD" flight/reserve
+"$veil" --ultra preview "$PWD" flight/reserve Reserve.swift
+printf '%s' 'demo@example.invalid' | "$veil" scan
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Polecenie</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>Sprawdź zainstalowaną wersję i dozwolone argumenty.</td>
+</tr>
+<tr>
+<td><code>scan</code></td>
+<td>Przeskanuj do 12 000 bajtów UTF-8 ze standardowego wejścia.</td>
+</tr>
+<tr>
+<td><code>audit FOLDER [LOCAL_BRANCH]</code></td>
+<td>Sprawdź folder lub commit gałęzi. Przejrzyj pominięte elementy nawet po sukcesie.</td>
+</tr>
+<tr>
+<td><code>branches REPO</code> · <code>files REPO BRANCH</code></td>
+<td>Wyświetl gałęzie z commitami lub dostępność plików.</td>
+</tr>
+<tr>
+<td><code>scope REPO BRANCH ROOT FILE...</code></td>
+<td>Oszacuj zależności wśród wybranych plików.</td>
+</tr>
+<tr>
+<td><code>preview REPO BRANCH FILE...</code></td>
+<td>Sprawdź zamaskowaną treść i porównaj liczbę tokenów.</td>
+</tr>
+<tr>
+<td><code>privacy REPO BRANCH FILE...</code></td>
+<td>Przejrzyj podsumowanie ryzyka. Sprawdź pliki ręcznie.</td>
+</tr>
+<tr>
+<td><code>report pdf NEW_FILE REPO BRANCH FILE...</code> · <code>report txt NEW_FILE REPO BRANCH FILE...</code></td>
+<td>Zapisz podsumowanie w nowym pliku.</td>
+</tr>
+<tr>
+<td><code>export REPO BRANCH PARENT FILE...</code> · <code>pack REPO BRANCH PARENT FILE...</code></td>
+<td>Utwórz folder roboczy lub niezaszyfrowane archiwum ZIP. Zachowaj potwierdzenie osobno.</td>
+</tr>
+<tr>
+<td><code>connected</code> · <code>run REPO BRANCH [FILE...]</code></td>
+<td>Sprawdź Guard i przekaż zadanie przez standardowe wejście. Po zatwierdzeniu Codex uruchamia się bezpośrednio. Pozostali obsługiwani klienci korzystają z kodu jednorazowego.</td>
+</tr>
+<tr>
+<td><code>check REPO BRANCH RECEIPT KIND FILE...</code></td>
+<td>Kontrole lokalne wymagają zgody i mogą wykonywać kod projektu.</td>
+</tr>
+<tr>
+<td><code>undo REPO BACKUP_ID</code></td>
+<td>Najpierw sprawdź podgląd cofnięcia. Zatwierdzenie zapisuje zmiany.</td>
+</tr>
+<tr>
+<td><code>sample PARENT WIDTH HEIGHT</code></td>
+<td>Wygeneruj pliki testowe.</td>
+</tr>
+<tr>
+<td><code>--consent diagnostics</code></td>
+<td>Wyświetl zbiorcze dane diagnostyczne za zgodą użytkownika.</td>
+</tr>
+<tr>
+<td><code>mcp-config</code></td>
+<td>Wyświetl konfigurację klienta. Po zmianie uruchom go ponownie.</td>
+</tr>
+<tr>
+<td><code>mcp</code> · <code>mcp REPO BRANCH FILE...</code> · <code>--workflow mcp</code></td>
+<td>Lokalny serwer korzysta ze standardowego wejścia i wyjścia. Control-D kończy test ręczny.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>KIND</strong> · <code>typecheck</code>, <code>swiftTest</code>, <code>swiftBuild</code>.</p>
+<p>Pomyślny audyt tworzy raport. Sprawdź <code>flagged</code>, <code>skipped</code>, <code>truncated</code>, <code>detailsOmitted</code>. Porównaj folder z gałęzią, by wykryć zmiany lokalne.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">"$veil" audit "$PWD"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+</code></pre></div>
+<h3 id="cli-reference--1">RECEIPT · WORKSPACE</h3>
+<p>Wpisz opcje przed poleceniem. Po eksporcie używaj tego samego commita, plików, ustawień i prywatnego potwierdzenia. Jeśli plan się zmieni, przejrzyj go ponownie. Nigdy nie automatyzuj zatwierdzania.</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Polecenie</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>review REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>restore REPO BRANCH RECEIPT WORKSPACE PARENT FILE...</code></td>
+<td>Przejrzyj zmiany lub zapisz odtworzone pliki osobno.</td>
+</tr>
+<tr>
+<td><code>plan REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>apply REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>Przeczytaj plan. Zatwierdzaj wyłącznie zweryfikowaną sumę kontrolną. Zastosowanie planu zmienia oryginał.</td>
+</tr>
+<tr>
+<td><code>prompt REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>codex REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>Odczytaj zadanie ze standardowego wejścia. Sprawdź podgląd przed wysłaniem do Codex.</td>
+</tr>
+<tr>
+<td><code>reply REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>Przywróć nazwy w odpowiedzi ze standardowego wejścia.</td>
+</tr>
+<tr>
+<td><code>archive REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>list</code> · <code>resume SESSION_ID</code> · <code>reconnect SESSION_ID</code> · <code>revoke SESSION_ID</code></td>
+<td>Zapisz, wyświetl, wznów lub przekaż sesję do przeglądu. Unieważnienie uniemożliwia odzyskanie sesji.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cli-reference--2">Opcje</h3>
+<p><code>veil [OPTIONS] COMMAND [ARGS...]</code></p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Opcje</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>policy JSON</code> · <code>--policy JSON</code></td>
+<td>Stosuj te same zasady przez całą sesję.</td>
+</tr>
+<tr>
+<td><code>--ultra</code> · <code>--agent NAME</code></td>
+<td>Krótkie aliasy lub kopia dla każdego odbiorcy.</td>
+</tr>
+<tr>
+<td><code>--compiler</code> · <code>--stub PATH</code></td>
+<td>Wymagaj kontroli kompilatora lub stałego zamiennika zależności.</td>
+</tr>
+<tr>
+<td><code>--decisions JSON</code></td>
+<td>Lokalne decyzje o plikach i nazwach.</td>
+</tr>
+<tr>
+<td><code>--pick PATH</code> · <code>--hunk PATH INDEX</code> · <code>--merge</code></td>
+<td>Wybierz ścieżki lub fragmenty numerowane od zera. Scalaj tylko rozłączne zmiany.</td>
+</tr>
+<tr>
+<td><code>--approve DIGEST</code></td>
+<td>Powiąż zatwierdzenie z wyświetloną sumą kontrolną.</td>
+</tr>
+<tr>
+<td><code>--codex PATH</code></td>
+<td>Zaufany lokalny plik wykonywalny Codex.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>NAME</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>, <code>cursor</code>, <code>local</code>, <code>other</code>. <strong>run</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<h3 id="cli-reference--3">Przykład · --policy</h3>
+<p>Przechowuj plik JSON poza projektem i podaj ścieżkę do niego. Zasady systemowe mogą nakładać surowsze ograniczenia.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "version": 1,
+  "level": "strict",
+  "forbidden": ["Moonpost"],
+  "retentionDays": 7,
+  "permitModel": false,
+  "requireCompiler": false,
+  "maxFiles": 40
+}
+</code></pre></div>
+<p><a class="shot" href="../media/cli.png" title="Otwórz obraz"><img alt="veil --help" decoding="async" loading="lazy" src="../media/cli.png"/></a></p>
+</div>
+        <footer><a href="#terminal"><small>Wstecz</small><span>Terminal i MCP</span></a><a href="#mcp-tools"><small>Dalej</small><span>Narzędzia MCP</span></a></footer></article><article id="mcp-tools" data-nav="Narzędzia MCP" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Narzędzia MCP</h1>
+        <div class="text"><p>Klient może przekazać wyniki dalej. Nie umieszczaj sekretów w argumentach.</p>
+<p>Wyświetl konfigurację klienta. Po zmianie uruchom go ponownie.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.veil]
+command = "/Applications/Veil.app/Contents/MacOS/veil"
+args = ["mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dostęp</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_status</code></td>
+<td>Poziom dostępu i wersja.</td>
+</tr>
+<tr>
+<td><code>veil_scan {"text":"demo@example.invalid"}</code></td>
+<td>Przeskanuj przekazany tekst do 12 000 bajtów UTF-8. Klient już widzi ten tekst.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">veil_privacy</h3>
+<p>Wybór ustalony przy uruchomieniu. Aby zmienić pliki, uruchom serwer ponownie.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["mcp", "/absolute/path/to/Moonpost", "flight/reserve", "Reserve.swift"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_privacy</code></td>
+<td>Przejrzyj podsumowanie ryzyka. Sprawdź pliki ręcznie.</td>
+</tr>
+<tr>
+<td><code>veil_report {"format":"txt"}</code> · <code>veil_report {"format":"pdf"}</code></td>
+<td>Tekst lub PDF w formacie base64.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--share-masked</h3>
+<p>Zezwalaj na odczyt zamaskowanej treści tylko po weryfikacji i przy ustawieniu <code>"permitModel": true</code>.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-text">veil --policy JSON --share-masked mcp REPO BRANCH FILE...
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_files</code> · <code>veil_read {"id":"1"}</code></td>
+<td>Wyświetl aliasy i czytaj według ID. Aby kontynuować, przekaż <code>nextOffset</code> jako <code>offset</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--4">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--workflow", "mcp"]
+</code></pre></div>
+<p><code>mode</code> · <code>standard</code>, <code>ultra</code>. <code>veil_accept</code> · <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>Wynik</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_connected</code></td>
+<td>Sprawdź połączenie z Guard.</td>
+</tr>
+<tr>
+<td><code>veil_accept {"agent":"kiro","code":"CODE"}</code> · <code>veil_start {"task":"Review 0.05","mode":"ultra"}</code></td>
+<td>Odbierz przekazanie w ciągu trzech minut lub zacznij od zadania bez sekretów. Zatwierdź lokalnie.</td>
+</tr>
+<tr>
+<td><code>veil_files</code> · <code>veil_read {"id":"1"}</code></td>
+<td>Wyświetl aliasy i czytaj według ID. Aby kontynuować, przekaż <code>nextOffset</code> jako <code>offset</code>.</td>
+</tr>
+<tr>
+<td><code>veil_submit {"id":"1","text":"MASKED_FILE_TEXT"}</code></td>
+<td>Prześlij cały zamaskowany plik do pamięci.</td>
+</tr>
+<tr>
+<td><code>veil_report {"format":"txt"}</code> · <code>veil_report {"format":"pdf"}</code></td>
+<td>Tekst lub PDF w formacie base64.</td>
+</tr>
+<tr>
+<td><code>veil_review</code> · <code>veil_end</code></td>
+<td>Prześlij do oceny bez wprowadzania zmian lub odrzuć oczekujące zmiany.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Zacznij od <code>veil_start</code> lub <code>veil_accept</code>. Pozostaw ten sam serwer otwarty do przeglądu. Po 15 minutach bezczynności ponownie zatwierdź dostęp. Awaria usuwa zmiany przechowywane w pamięci. Po ponownym uruchomieniu Guard sprawdź migawkę i otwórz nową sesję.</p>
+<p>Te ustawienia dotyczą wyłącznie tego serwera. Osobno sprawdź pozostałe uprawnienia klienta do plików i powłoki.</p>
+<h3 id="mcp-tools--5">Jeśli brakuje narzędzia</h3>
+<p>Zastąp argumenty w obecnym wpisie bez dodawania drugiego serwera. Uruchom ponownie klienta i sprawdź listę narzędzi. Po aktualizacji sprawdź ścieżkę pliku wykonywalnego. Aby rozłączyć, usuń wpis i uruchom ponownie klienta.</p>
+<p><a class="shot" href="../media/veil-guard-pl.png" title="Otwórz obraz"><img alt="Ochrona sesji za pomocą Guard" decoding="async" loading="lazy" src="../media/veil-guard-pl.png"/></a></p>
+</div>
+        <footer><a href="#cli-reference"><small>Wstecz</small><span>Poradnik CLI</span></a><a href="#offline"><small>Dalej</small><span>Tryb offline</span></a></footer></article><article id="offline" data-nav="Tryb offline" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Tryb offline</h1>
+        <div class="text"><p>Otwórz <strong>Veil → Bezpieczeństwo i prywatność</strong>, aby zobaczyć, co pozostaje na Twoim Macu, kiedy aplikacja się połączy, oraz jak sprawdzić wersję zainstalowaną. Włącz tryb <strong>offline</strong>, aby zatrzymać sprawdzanie aktualizacji, pobieranie plików, analizę integralności odległej i zwrot informacji. Możesz nadal sprawdzić podpis lokalny. Agent z dostępem do oryginalnego projektu może nadal go odczytać.</p>
+<p>Włącz to osobno w każdej aplikacji. Nie izoluje innych agentów, przeglądarków ani usług systemowych. Wyłącz to, aby ponownie otrzymywać aktualizacje.</p>
+<p><a class="shot" href="../media/veil-privacy-pl.png" title="Otwórz obraz"><img alt="Tryb offline" decoding="async" loading="lazy" src="../media/veil-privacy-pl.png"/></a></p>
+</div>
+        <footer><a href="#mcp-tools"><small>Wstecz</small><span>Narzędzia MCP</span></a><a href="#cancel"><small>Dalej</small><span>Kontrolowanie działającego zadania</span></a></footer></article><article id="cancel" data-nav="Kontrolowanie działającego zadania" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Kontrolowanie działającego zadania</h1>
+        <div class="text"><ul>
+<li>Odczytywanie repozytorium, skanowanie szczegółów prywatnych i przygotowywanie kopii pokazuje bieżącą fazę, spinner oraz upływ czasu. Aby przerwać, naciśnij Cancel lub klawisz Esc, aby opuścić przegląd. Wynik pozwolony pozwala na ponowne otwarcie zamkniętego panelu lub zastąpienie nowszego wyboru.</li>
+<li>Okno CLI i MCP pokazuje czas pozostałego. Veil odrzuca żądanie z ukrytym kontekstem po 120 sekundach bez zatwierdzenia lub gdy klient MCP rozłączy się.</li>
+<li>Po zakończeniu agenta, poczekaj na zakończenie jego procesu przed ponownym użyciem folderu. Przed rozpoczęciem kolejnego chronionego uruchomienia sprawdź połączenie z Guard.</li>
+</ul>
+<p><a class="shot" href="../media/veil-vault-pl.png" title="Otwórz obraz"><img alt="Zarządzaj danymi · Sejf Veil" decoding="async" loading="lazy" src="../media/veil-vault-pl.png"/></a></p>
+</div>
+        <footer><a href="#offline"><small>Wstecz</small><span>Tryb offline</span></a><a href="#release"><small>Dalej</small><span>Informacje o wersji</span></a></footer></article><article id="release" data-nav="Informacje o wersji" data-category="reference">
+        <div class="crumb"><span>Informacje techniczne</span><span>/</span><bdi>0.25.0</bdi></div>
+        <h1 tabindex="-1">Informacje o wersji</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/veil/releases/tag/v0.25.0">Informacje o wersji · v0.25.0</a></p>
+<p><a href="#v-recipients">Na agenta · Porównaj agentów</a> · Odśwież obie kopie, wybierz dwóch agentów i odfiltruj rozbieżne zmiany lub pliki zmienione tylko przez jednego agenta. Sprawdź przywrócone nazwy i pokaż białe znaki. Brak kopii nie oznacza braku zmian. Porównanie tylko odczytuje pliki. Wróć do wybranej kopii, ponownie sprawdź poprawki i zatwierdź wybrane zmiany w planie projektu.</p>
+<h3 id="release--1">Zainstaluj</h3>
+<p>Użyj podpisanego DMG dla Apple Silicon z macOS 14 lub nowszego. Aplikacja również wykorzystuje DMG do automatycznych aktualizacji. ZIP zawiera tę samą aplikację do ręcznego zainstalowania. Aby zweryfikować dyskowy obraz, pobierz <code>SHA256SUMS</code> do tej samej folderu i uruchom poniższy komendę tam.</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">grep '  Veil-0.25.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+</code></pre></div>
+<p>Żadne skanowanie nie gwarantuje prywatności w 100%. Przed udostępnieniem samodzielnie sprawdź zamaskowany kod i treść zadania.</p>
+<p><a class="shot" href="../media/veil-proposals-pl.png" title="Otwórz obraz"><img alt="Porównaj agentów" decoding="async" loading="lazy" src="../media/veil-proposals-pl.png"/></a></p>
+</div>
+        <footer><a href="#cancel"><small>Wstecz</small><span>Kontrolowanie działającego zadania</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="Na tej stronie" data-tasks="Typowe zadania">Typowe zadania</h2><div id="toc"><a href="#install">Zacznij od sprawdzenia prywatności</a><a href="#moonpost-git">Moonpost · Git</a><a href="#connected">Ochrona sesji za pomocą Guard</a><a href="#terminal">Terminal i MCP</a><a href="#limits">Limity i odbudowa</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/veil/releases/tag/v0.25.0"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Pobierz na Maca</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>Informacje o wersji</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>Drukuj podręcznik</button>
+</section>
+<section class="quick"><h2>Powiązane podręczniki</h2><a class="pair" href="https://suteki.github.io/ai-integrity-guard/0.25.0/pl/#connected"><img src="../../guard.png" alt="" width="26" height="26"><bdi>AI Integrity Guard</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="Przeszukaj podręcznik"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="Przeszukaj podręcznik" aria-label="Przeszukaj podręcznik" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="Zamknij"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="Otwórz obraz"><button data-close aria-label="Zamknij"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>
