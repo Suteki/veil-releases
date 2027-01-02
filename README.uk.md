@@ -1,6 +1,6 @@
 # Veil
 
-[![Версія 0.25.1](badges/uk/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Тести 182 пройдено](badges/uk/tests.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![Версія 0.25.1](badges/uk/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Тести 187/187](badges/uk/total.svg)](#безпека-та-прозорість) [![Перевірено окремо 5/5](badges/uk/separate.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Перевірки розробника та історія релізів](#безпека-та-прозорість)
 
@@ -63,6 +63,8 @@ Veil працює самостійно. [AI Integrity Guard](https://github.com/
 [Політика маскування · Правила чисел](media/veil-policy-uk.png)
 
 ## Безпека та прозорість
+
+**0.25.1 · 2027-01-02** · Усі 187 тестів пройшли успішно. П’ять тестів, пропущених під час основного запуску, пройшли окремо. У таблиці нижче наведено початкові результати з підписаних звітів.
 
 Розробник підписує підсумок тестів, навантажувальних випробувань і перевірок безпеки та приватності для цього інсталятора. Пропущені тести вказано окремо.
 

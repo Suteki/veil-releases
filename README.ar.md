@@ -1,6 +1,6 @@
 # Veil
 
-[![الإصدار 0.25.1](badges/ar/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![الاختبارات 182 ناجحة](badges/ar/tests.svg)](#الأمان-والشفافية) [![تم تخطيها 5](badges/ar/skips.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![الإصدار 0.25.1](badges/ar/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![الاختبارات 187/187](badges/ar/total.svg)](#الأمان-والشفافية) [![اختبارات منفصلة 5/5](badges/ar/separate.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [فحوصات المطوّر وسجل الإصدارات](#الأمان-والشفافية)
 
@@ -63,6 +63,8 @@
 [سياسة التمويه · معالجة الأرقام](media/veil-policy-ar.png)
 
 ## الأمان والشفافية
+
+**0.25.1 · 2027-01-02** · نجحت الاختبارات كلها وعددها 187. شغّلنا الاختبارات الخمسة التي تخطيناها في البداية بشكل منفصل ونجحت كلها. يعرض الجدول أدناه النتائج الأصلية الواردة في التقارير الموقّعة.
 
 يوقّع المطوّر ملخص نتائج الاختبارات واختبارات الضغط وفحوصات الأمان والخصوصية لهذا المثبّت. تُحتسب الاختبارات المتخطاة بشكل منفصل.
 

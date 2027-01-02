@@ -1,6 +1,6 @@
 # Veil
 
-[![Versie 0.25.1](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 182 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![Versie 0.25.1](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 187/187](badges/nl/total.svg)](#beveiliging-en-transparantie) [![Apart getest 5/5](badges/nl/separate.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Controles door de ontwikkelaar en versiegeschiedenis](#beveiliging-en-transparantie)
 
@@ -63,6 +63,8 @@ De regels gelden ook voor submappen en bestanden die Git bijhoudt. Schakel deze 
 [Maskeerbeleid · Aantal verwerken](media/veil-policy-nl.png)
 
 ## Beveiliging en transparantie
+
+**0.25.1 · 2027-01-02** · Alle 187 tests zijn geslaagd. De 5 aanvankelijk overgeslagen tests zijn apart uitgevoerd en ook geslaagd. De tabel toont de oorspronkelijke resultaten uit de ondertekende rapporten.
 
 De ontwikkelaar ondertekent een samenvatting van de tests, belastingstests en beveiligings- en privacycontroles voor dit installatiebestand. Overgeslagen tests worden apart geteld.
 

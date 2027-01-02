@@ -1,6 +1,6 @@
 # Veil
 
-[![版本 0.25.1](badges/zh-Hans/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![测试 182 项通过](badges/zh-Hans/tests.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![版本 0.25.1](badges/zh-Hans/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![测试 187/187](badges/zh-Hans/total.svg)](#安全与透明度) [![单独测试 5/5](badges/zh-Hans/separate.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [开发者检查与版本历史](#安全与透明度)
 
@@ -63,6 +63,8 @@ Moonpost 的所有数据均为虚构，包括会话和卡片 ID。
 [脱敏策略 · 数量处理](media/veil-policy-zh-Hans.png)
 
 ## 安全与透明度
+
+**0.25.1 · 2027-01-02** · 全部 187 项测试均已通过。首次运行时跳过的 5 项测试已单独运行并全部通过。下表列出已签名报告中的原始结果。
 
 开发者会对该安装包的测试统计、压力测试、安全和隐私检查摘要进行签名。跳过的测试单独统计。
 

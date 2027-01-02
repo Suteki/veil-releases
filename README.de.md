@@ -1,6 +1,6 @@
 # Veil
 
-[![Version 0.25.1](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 182 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![Version 0.25.1](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 187/187](badges/de/total.svg)](#sicherheit-und-transparenz) [![Separat geprüft 5/5](badges/de/separate.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
@@ -63,6 +63,8 @@ Die Regeln gelten auch in Unterordnern und für versionierte Dateien. Deaktivier
 [Maskierungsrichtlinie · Umgang mit Zahlen](media/veil-policy-de.png)
 
 ## Sicherheit und Transparenz
+
+**0.25.1 · 2027-01-02** · Alle 187 Tests bestanden. Die 5 zunächst übersprungenen Tests wurden separat ausgeführt und bestanden. Die Tabelle zeigt die ursprünglichen Ergebnisse aus den signierten Berichten.
 
 Der Entwickler signiert eine Zusammenfassung der Tests, Lasttests sowie Sicherheits- und Datenschutzprüfungen für dieses Installationspaket. Übersprungene Tests werden separat gezählt.
 

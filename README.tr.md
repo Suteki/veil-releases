@@ -1,6 +1,6 @@
 # Veil
 
-[![Sürüm 0.25.1](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Testler 182 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![Sürüm 0.25.1](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Testler 187/187](badges/tr/total.svg)](#güvenlik-ve-şeffaflık) [![Ayrı testler 5/5](badges/tr/separate.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
@@ -63,6 +63,8 @@ Kurallar alt klasörler ve Git’in izlediği dosyalar için de geçerlidir. Bu 
 [Maskeleme ilkesi · Sayı işleme](media/veil-policy-tr.png)
 
 ## Güvenlik ve şeffaflık
+
+**0.25.1 · 2027-01-02** · 187 testin tümü geçti. İlk çalıştırmada atlanan 5 test de ayrı olarak çalıştırıldı ve geçti. Aşağıdaki tabloda imzalı raporlardaki ilk sonuçlar yer alıyor.
 
 Geliştirici bu yükleyicinin test sayılarını, yük testlerini, güvenlik ve gizlilik kontrollerini özetleyen raporu imzalar. Atlanan testler ayrı sayılır.
 

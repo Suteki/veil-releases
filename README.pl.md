@@ -1,6 +1,6 @@
 # Veil
 
-[![Wersja 0.25.1](badges/pl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Testy 182 zaliczone](badges/pl/tests.svg)](#bezpieczeństwo-i-przejrzystość) [![Pominięte 5](badges/pl/skips.svg)](#bezpieczeństwo-i-przejrzystość) [![Bezpieczeństwo i prywatność 8/8](badges/pl/checks.svg)](#bezpieczeństwo-i-przejrzystość) [![macOS Notaryzacja Apple](badges/pl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Raporty Podpisane](badges/pl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![Wersja 0.25.1](badges/pl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Testy 187/187](badges/pl/total.svg)](#bezpieczeństwo-i-przejrzystość) [![Testy osobne 5/5](badges/pl/separate.svg)](#bezpieczeństwo-i-przejrzystość) [![Bezpieczeństwo i prywatność 8/8](badges/pl/checks.svg)](#bezpieczeństwo-i-przejrzystość) [![macOS Notaryzacja Apple](badges/pl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Raporty Podpisane](badges/pl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Kontrole dewelopera i historia wersji](#bezpieczeństwo-i-przejrzystość)
 
@@ -63,6 +63,8 @@ Reguły dotyczą też podfolderów i plików śledzonych przez Git. Odznacz tę 
 [Zasady maskowania · Obsługa numerów](media/veil-policy-pl.png)
 
 ## Bezpieczeństwo i przejrzystość
+
+**0.25.1 · 2027-01-02** · Wszystkie testy (187) zakończyły się powodzeniem. Dotyczy to również 5 testów pominiętych za pierwszym razem i uruchomionych osobno. Tabela zawiera pierwotne wyniki z podpisanych raportów.
 
 Deweloper podpisuje podsumowanie testów, prób obciążeniowych oraz kontroli bezpieczeństwa i prywatności tego instalatora. Pominięte testy są liczone oddzielnie.
 

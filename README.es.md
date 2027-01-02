@@ -1,6 +1,6 @@
 # Veil
 
-[![Versión 0.25.1](badges/es/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Pruebas 182 superadas](badges/es/tests.svg)](#seguridad-y-transparencia) [![Omitidas 5](badges/es/skips.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
+[![Versión 0.25.1](badges/es/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Pruebas 187/187](badges/es/total.svg)](#seguridad-y-transparencia) [![Pruebas aparte 5/5](badges/es/separate.svg)](#seguridad-y-transparencia) [![Seguridad y privacidad 8/8](badges/es/checks.svg)](#seguridad-y-transparencia) [![macOS Notarizada](badges/es/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Informes Firmados](badges/es/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Pruebas del desarrollador e historial de versiones](#seguridad-y-transparencia)
 
@@ -63,6 +63,8 @@ Las reglas se aplican también en subcarpetas y a los archivos bajo control de G
 [Política de enmascaramiento · Tratamiento de números](media/veil-policy-es.png)
 
 ## Seguridad y transparencia
+
+**0.25.1 · 2027-01-02** · Se superaron las 187 pruebas. Las 5 que se omitieron en la ejecución inicial se superaron por separado. La tabla muestra los resultados originales de los informes firmados.
 
 El desarrollador firma un resumen de las pruebas, las pruebas de carga y las comprobaciones de seguridad y privacidad de este instalador. Las pruebas omitidas se cuentan por separado.
 
