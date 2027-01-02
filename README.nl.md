@@ -14,6 +14,8 @@ Kies Swift- of TypeScript-bestanden uit een enkele Git-commit. Veil maakt een ap
 
 Veil werkt op zijn eigen. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) voegt sessiecontrole, schermen en herstel toe.
 
+[GateCheck](https://github.com/Suteki/gatecheck) controleert de beveiligingsinstellingen van macOS, DNS en Git-repositories zonder iets te wijzigen.
+
 [Eerste gebruik](#begin-met-een-privacycontrole) · [Praktijkvoorbeelden](#code-delen-voor-beoordeling) · [Moonpost proberen](#probeer-een-herstelbare-bewerking) · [Veil + Guard](#de-sessie-beveiligen-met-guard) · [CLI / MCP](#terminal-en-mcp)
 
 ![Een bestand selecteren, het maskeren, de vermenigvuldiger controleren en een handover voorbereiden](media/veil-flow-nl.gif)

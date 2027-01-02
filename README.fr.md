@@ -14,6 +14,8 @@ Sélectionnez des fichiers Swift ou TypeScript à partir d'un seul commit Git. V
 
 Veil fonctionne seul. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) ajoute un suivi de session, des snapshots et un retour en arrière.
 
+[GateCheck](https://github.com/Suteki/gatecheck) vérifie les réglages de sécurité de macOS, le DNS et les dépôts Git sans rien modifier.
+
 [Premier lancement](#commencez-par-un-contrôle-de-confidentialité) · [Cas pratiques](#partager-du-code-pour-une-revue) · [Essayer Moonpost](#essayer-une-modification-réversible) · [Veil + Guard](#protégez-la-session-avec-guard) · [CLI / MCP](#terminal-et-mcp)
 
 ![Sélectionner un fichier, le masquer, vérifier le multiplicateur et préparer la livraison](media/veil-flow-fr.gif)

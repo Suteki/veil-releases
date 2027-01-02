@@ -14,6 +14,8 @@ Bir Git işleminden Swift veya TypeScript dosyalarını seçin. Veil, Mac'inizde
 
 Veil bağımsız olarak çalışır. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) oturum izleme, anlık görüntü ve geri alma özellikleri ekler.
 
+[GateCheck](https://github.com/Suteki/gatecheck) macOS güvenlik ayarlarını, DNS’i ve Git depolarını değişiklik yapmadan denetler.
+
 [İlk açılış](#gizlilik-kontrolüyle-başlayın) · [Kullanım örnekleri](#i̇nceleme-için-kod-paylaşma) · [Moonpost denemesi](#geri-alınabilir-bir-değişikliği-dene) · [Veil + Guard](#bir-oturumu-guard-ile-koru) · [CLI / MCP](#terminal-ve-mcp)
 
 ![Bir dosya seçme, dosyayı maskleme, çarpanı inceleme ve elden geçişi hazırlama](media/veil-flow-tr.gif)

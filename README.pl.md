@@ -14,6 +14,8 @@ Wybierz pliki Swift lub TypeScript z pojedynczego kommitu w Git. Veil tworzy oso
 
 Veil działa samodzielnie. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) dodaje monitorowanie sesji, snappy i cofnięcie.
 
+[GateCheck](https://github.com/Suteki/gatecheck) sprawdza ustawienia zabezpieczeń macOS, DNS i repozytoria Git bez wprowadzania zmian.
+
 [Pierwsze uruchomienie](#zacznij-od-sprawdzenia-prywatności) · [Przykłady zastosowań](#udostępnianie-kodu-do-przeglądu) · [Wypróbuj Moonpost](#wypróbuj-zmianę-którą-możesz-cofnąć) · [Veil + Guard](#ochrona-sesji-za-pomocą-guard) · [CLI / MCP](#terminal-i-mcp)
 
 ![Wybór jednego pliku, ukrywanie go, sprawdzenie mnożnika i przygotowanie przekazania](media/veil-flow-pl.gif)

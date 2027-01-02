@@ -14,6 +14,8 @@ Select Swift or TypeScript files from a single Git commit. Veil creates a separa
 
 Veil works on its own. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) adds session monitoring, snapshots and rollback.
 
+[GateCheck](https://github.com/Suteki/gatecheck) checks macOS security settings, DNS and Git repositories without changing them.
+
 [First run](#start-with-a-privacy-check) · [Everyday tasks](#sharing-code-for-review) · [Try Moonpost](#try-one-reversible-edit) · [Veil + Guard](#protect-the-session-with-guard) · [CLI / MCP](#terminal-and-mcp)
 
 ![Selecting one file, masking it, reviewing the multiplier and preparing a handoff](media/veil-flow-en.gif)

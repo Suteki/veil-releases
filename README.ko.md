@@ -14,6 +14,8 @@
 
 Veil는 자체적으로 작동합니다. [AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard)는 세션 모니터링, 스토리지 및 롤백 기능을 추가합니다.
 
+[GateCheck](https://github.com/Suteki/gatecheck)는 macOS 보안 설정, DNS 및 Git 저장소를 변경하지 않고 점검합니다.
+
 [첫 실행](#개인정보-점검부터-시작하세요) · [사용 사례](#검토용-코드-공유) · [Moonpost 체험](#되돌릴-수-있는-편집-실습) · [Veil + Guard](#세션을-guard로-보호하세요) · [CLI / MCP](#터미널-및-mcp)
 
 ![하나의 파일을 선택하고 마스킹, 증가율 확인 및 손over 준비](media/veil-flow-ko.gif)

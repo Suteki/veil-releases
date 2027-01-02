@@ -14,6 +14,8 @@
 
 Veil 單獨運作。[AI Integrity Guard](https://github.com/Suteki/ai-integrity-guard) 提供會話監控、快照與回滾功能。
 
+[GateCheck](https://github.com/Suteki/gatecheck) 以唯讀方式檢查 macOS 安全性設定、DNS 和 Git 儲存庫。
+
 [首次使用](#從隱私檢查開始) · [使用情境](#分享程式碼以供審查) · [試用 Moonpost](#試一個可逆編輯) · [Veil + Guard](#使用-guard-保護會話) · [CLI / MCP](#terminal-與-mcp)
 
 ![選擇一個檔案、遮罩它、檢視乘數並準備移交](media/veil-flow-zh-Hant.gif)
