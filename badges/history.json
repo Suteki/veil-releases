@@ -7,24 +7,6 @@
       "passed": 165,
       "skipped": 5,
       "version": "0.24.2.1"
-    },
-    {
-      "build": "42",
-      "checks": 8,
-      "passed": 139,
-      "skipped": 5,
-      "version": "0.23.1.1"
-    },
-    {
-      "build": "38",
-      "checks": 8,
-      "passed": 133,
-      "skipped": 4,
-      "version": "0.23.0.1"
-    },
-    {
-      "build": "36",
-      "version": "0.22.1"
     }
   ]
 }

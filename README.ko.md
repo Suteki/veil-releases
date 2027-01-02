@@ -63,9 +63,6 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 | 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
-| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
-| 0.22.1 | 36 | · | · | · | 공개된 보고서 없음 |
 
 ### 설치 프로그램을 확인하세요
 

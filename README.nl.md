@@ -63,9 +63,6 @@ Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scen
 | Versie | Build | Tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
-| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
-| 0.22.1 | 36 | · | · | · | Geen rapport gepubliceerd |
 
 ### Installeer de installer
 

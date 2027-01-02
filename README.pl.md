@@ -63,9 +63,6 @@ Kontrole dewelopera dotyczą tylko wskazanych kompilacji i scenariuszy. Nie obej
 | Wersja | Kompilacja | Testy · zaliczone | Pominięte | Bezpieczeństwo i prywatność | Raporty |
 |---|---:|---:|---:|---:|---|
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
-| 0.23.1.1 | 42 | 139 | 5 | 8/8 | · |
-| 0.23.0.1 | 38 | 133 | 4 | 8/8 | · |
-| 0.22.1 | 36 | · | · | · | Brak opublikowanego raportu |
 
 ### Zweryfikuj instalator
 
