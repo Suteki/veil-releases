@@ -82,6 +82,15 @@ h3{font-size:1.33em;letter-spacing:-.022em;line-height:1.33;margin-top:1.7em;scr
 .demo svg{color:var(--accent);fill:currentColor}
 .shot{display:block;cursor:zoom-in;line-height:0;overflow:hidden;border:1px solid var(--rule);border-radius:14px;background:var(--surface);box-shadow:0 4px 16px #14213609}
 .shot img{width:100%;height:auto}
+.text .screens{display:grid;gap:1em;grid-template-columns:repeat(auto-fit,minmax(min(100%,286px),1fr));align-items:start}
+.text li .screens{margin-block:.8em 1.5em}
+.screens figure{min-width:0;max-width:100%;width:100%}
+.screens .shot{max-width:100%;width:100%;margin-inline:auto}
+.screens img{display:block;object-fit:contain;max-height:clamp(300px,65vh,600px);background:var(--surface)}
+.screens figcaption{text-align:center;margin-top:8px;text-wrap:balance}
+.screens bdi{display:inline-block;min-width:1.7em;padding:1px .45em;border-radius:6px;font-weight:650;color:var(--accent);background:var(--chip);margin-inline-end:.3em;font-variant-numeric:tabular-nums}
+@media print{.text .screens{display:block}.screens figure{margin-block:10px}.screens .shot{box-shadow:none}.screens .shot img{max-height:47vh}}
+
 .shot:hover{border-color:var(--accent)}
 figcaption{font-size:13.5px;line-height:1.55;color:var(--muted);margin-top:12px}
 figcaption em{font-style:normal}

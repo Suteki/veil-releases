@@ -45,20 +45,25 @@
 <p>Install the current version manually once if your older Veil cannot update. Save the dictionaries first, quit Veil and replace it in Applications. Reopen it and verify the version.</p>
 <p>Opening the app again returns to the active window under the same macOS account. CLI and MCP can still run in parallel.</p>
 <p>Open the signed, notarized DMG on a Mac with Apple silicon and macOS 14 or later. Drag <strong>Veil</strong> into Applications and open it. The <a class="picture" href="../media/veil-home-en.png">home screen</a> offers a separate <strong>Privacy Check</strong> before you create a copy. To change the language, open the globe menu in the toolbar.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-home-en.png" title="Open image"><img alt="Veil" decoding="async" height="1592" loading="lazy" src="../media/veil-home-en.png" width="2360"/></a><figcaption>Veil</figcaption></figure></div>
 <ul>
 <li>Choose a folder to include current files, hidden items and local edits. Choose a local Git branch to inspect its committed files. The branch option leaves uncommitted edits out.</li>
 <li>Add private terms such as the product name. Open a finding to review it locally. Inspect skipped files and limits even if the scan found nothing.</li>
 <li>Export selected sections or the summary as a PDF or TXT report. Read the report before sharing it. A completed check does not certify the project as safe.</li>
 </ul>
-<p><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="Four files flagged after adding Moonpost to the local search" decoding="async" loading="lazy" src="../media/veil-audit-en.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/veil-scan-en.png" title="Open image"><img alt="Privacy Check" decoding="async" height="1180" loading="lazy" src="../media/veil-scan-en.png" width="1408"/></a><figcaption>Privacy Check</figcaption></figure> <figure><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="Privacy Check · Reasons for skipping" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-en.png" width="1680"/></a><figcaption>Privacy Check · Reasons for skipping</figcaption></figure></div>
 </div>
         <footer><a href="#overview"><small>Previous</small><span>Overview</span></a><a href="#cases"><small>Next</small><span>Sharing code for review</span></a></footer></article><article id="cases" data-nav="Sharing code for review" data-category="start">
         <div class="crumb"><span>Getting started</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Sharing code for review</h1>
         <div class="text"><p><strong>Did my last edit expose a client name?</strong> Run a <a class="picture" href="../media/veil-audit-en.png">privacy check</a> on the folder with the client name as a search term. Repeat on the branch. A match only in the folder may be an uncommitted change. Check skipped files in both scans.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="Privacy Check · Reasons for skipping" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-en.png" width="1680"/></a><figcaption>Privacy Check · Reasons for skipping</figcaption></figure></div>
 <p><strong>A discount formula is confidential.</strong> Read the <a class="picture" href="../media/veil-compare-en.png">masked copy</a>. If <code>0.17</code> still reveals a negotiated rate, exclude the file containing it. Give the agent a separate test with fictional rates and review the task text too.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="Review and create… → Compare → Reveal original" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-en.png" width="1780"/></a><figcaption>Review and create… → Compare → Reveal original</figcaption></figure></div>
 <p><strong>I need two independent reviews.</strong> Create separate copies for <a class="picture" href="../media/veil-agents-en.png">Codex and Claude Code</a> from one commit. Keep each dictionary with its copy. Restore the names and run the same tests on both proposals before choosing one.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-agents-en.png" title="Open image"><img alt="Per Agent · Compare agents" decoding="async" height="1360" loading="lazy" src="../media/veil-agents-en.png" width="1780"/></a><figcaption>Per Agent · Compare agents</figcaption></figure></div>
 <p><strong>A teammate fixed the file while the agent was working.</strong> <a class="picture" href="../media/veil-review-en.png">Review the edits</a> and save the proposal separately. Compare it with the latest file and bring over just the missing change. The teammate’s fix stays in place.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="Return edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption>Return edits</figcaption></figure></div>
 </div>
         <footer><a href="#install"><small>Previous</small><span>Start with a privacy check</span></a><a href="#limits"><small>Next</small><span>Limits and recovery</span></a></footer></article><article id="limits" data-nav="Limits and recovery" data-category="start">
         <div class="crumb"><span>Getting started</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -69,6 +74,7 @@
 <li>A masked folder cannot isolate a process from the rest of the Mac. Use a separate guest with access only to the reviewed copy when isolation matters.</li>
 <li>A lost dictionary can make it impossible to recover the original names.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-policy-en.png" title="Open image"><img alt="Masking policy" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-en.png" width="1120"/></a><figcaption>Masking policy</figcaption></figure></div>
 </div>
         <footer><a href="#cases"><small>Previous</small><span>Sharing code for review</span></a><a href="#moonpost-git"><small>Next</small><span>Moonpost · Git</span></a></footer></article><article id="moonpost-git" data-nav="Moonpost · Git" data-category="example">
         <div class="crumb"><span>Example project</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -81,6 +87,7 @@
 git add -- Contacts.md Dispatch.ts FlightPlan.swift Payload.swift Reserve.swift Settings.json Telemetry.swift
 git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review landing reserve'
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="Branch and files" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption>Branch and files</figcaption></figure></div>
 </div>
         <footer><a href="#limits"><small>Previous</small><span>Limits and recovery</span></a><a href="#moonpost"><small>Next</small><span>Try one reversible edit</span></a></footer></article><article id="moonpost" data-nav="Try one reversible edit" data-category="example">
         <div class="crumb"><span>Example project</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -88,32 +95,60 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <div class="text"><p>The task is to raise the fuel reserve for a Moonpost flight from 5% to 8%. The agent only needs <code>Reserve.swift</code>. Contact details and dispatch addresses can stay out of the copy.</p>
 <p><a href="../examples/moonpost.zip">Download the seven sample files</a> and follow <a href="#moonpost-git">the local Git setup</a>. Use a fresh directory outside existing repositories.</p>
 <ol>
-<li>Scan <code>flight/reserve</code> with <code>Moonpost</code> as a custom term. Four of seven files should be flagged.</li>
-<li>Open that branch for masking. <a class="picture" href="../media/veil-scope-en.png">Select only <code>Reserve.swift</code></a>, choose <strong>Per Agent → Antigravity</strong> and enable <strong>Ultra</strong>. No agent is launched by this choice.</li>
-<li><a class="picture" href="../media/veil-compare-en.png">Compare both versions</a> in Veil. The names <code>landingReserve</code>, <code>usableFuel</code> and <code>safetyMargin</code> should be absent from the <a class="picture" href="../media/veil-ultra-en.png">masked copy</a>. The multiplier should still be visible.</li>
-<li>Export to a new folder outside the repository. In the exported Swift file, change only <code>0.05</code> to <code>0.08</code> with a text editor.</li>
-<li>Choose <strong>Check edits</strong>. Read the diff with original names, select <code>Reserve.swift</code> and choose <strong>Save Separately…</strong>. Compare the saved proposal with the original. The repository should still say <code>0.05</code>.</li>
+<li>
+<p>Scan <code>flight/reserve</code> with <code>Moonpost</code> as a custom term. Four of seven files should be flagged.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="1 · Privacy Check · Reasons for skipping" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-en.png" width="1680"/></a><figcaption><bdi dir="ltr">1</bdi> Privacy Check · Reasons for skipping</figcaption></figure></div>
+</li>
+<li>
+<p>Open that branch for masking. <a class="picture" href="../media/veil-scope-en.png">Select only <code>Reserve.swift</code></a>, choose <strong>Per Agent → Antigravity</strong> and enable <strong>Ultra</strong>. No agent is launched by this choice.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="2 · Branch and files" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption><bdi dir="ltr">2</bdi> Branch and files</figcaption></figure></div>
+</li>
+<li>
+<p><a class="picture" href="../media/veil-compare-en.png">Compare both versions</a> in Veil. The names <code>landingReserve</code>, <code>usableFuel</code> and <code>safetyMargin</code> should be absent from the <a class="picture" href="../media/veil-ultra-en.png">masked copy</a>. The multiplier should still be visible.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="3 · Review and create… → Compare → Reveal original" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-en.png" width="1780"/></a><figcaption><bdi dir="ltr">3</bdi> Review and create… → Compare → Reveal original</figcaption></figure></div>
+</li>
+<li>
+<p>Export to a new folder outside the repository. In the exported Swift file, change only <code>0.05</code> to <code>0.08</code> with a text editor.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-ultra-en.png" title="Open image"><img alt="4 · Ultra · New aliases · Token estimate" decoding="async" height="1592" loading="lazy" src="../media/veil-ultra-en.png" width="2360"/></a><figcaption><bdi dir="ltr">4</bdi> Ultra · New aliases · Token estimate</figcaption></figure></div>
+</li>
+<li>
+<p>Choose <strong>Check edits</strong>. Read the diff with original names, select <code>Reserve.swift</code> and choose <strong>Save Separately…</strong>. Compare the saved proposal with the original. The repository should still say <code>0.05</code>.</p>
+<div class="screens"><figure data-steps="5"><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="5 · Return edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption><bdi dir="ltr">5</bdi> Return edits</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="Reviewing the proposed change with the function names restored" decoding="async" loading="lazy" src="../media/veil-review-en.png"/></a></p>
 </div>
         <footer><a href="#moonpost-git"><small>Previous</small><span>Moonpost · Git</span></a><a href="#compare"><small>Next</small><span>Compare three proposals</span></a></footer></article><article id="compare" data-nav="Compare three proposals" data-category="example">
         <div class="crumb"><span>Example project</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Compare three proposals</h1>
         <div class="text"><p>Use <strong>Per Session</strong> for a fresh set of aliases each time. Choose <strong>Per Agent</strong> to give each recipient a separate copy and dictionary. Keep each proposal with its own dictionary. Save encrypted copies of the dictionaries before closing a session or transferring work.</p>
-<p><a class="shot" href="../media/veil-agents-en.png" title="Open image"><img alt="Separate copies for Codex, Claude Code and Antigravity" decoding="async" loading="lazy" src="../media/veil-agents-en.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/veil-agents-en.png" title="Open image"><img alt="Per Agent · Compare agents" decoding="async" height="1360" loading="lazy" src="../media/veil-agents-en.png" width="1780"/></a><figcaption>Per Agent · Compare agents</figcaption></figure></div>
 <p>The sample assigns 7% to Codex, 9% to Claude Code and 8% to Antigravity. These are test inputs. Compare the proposals against the same starting commit. Pick the 8% change and run the project’s tests before committing.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="Return edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption>Return edits</figcaption></figure></div>
 <h3 id="compare--1">Does Ultra use fewer tokens?</h3>
 <p>Open <a class="picture" href="../media/veil-tokens-en.png">the token comparison</a>. Compare Ultra with standard masking <strong>and</strong> the original. Shorter aliases can reduce the cost of masking, yet a small file can still take more tokens than its original. Counts vary by tokenizer and aliases. They do not measure provider charges or answer quality.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-tokens-en.png" title="Open image"><img alt="New aliases · Token estimate" decoding="async" height="1360" loading="lazy" src="../media/veil-tokens-en.png" width="1780"/></a><figcaption>New aliases · Token estimate</figcaption></figure></div>
 </div>
         <footer><a href="#moonpost"><small>Previous</small><span>Try one reversible edit</span></a><a href="#v-demo"><small>Next</small><span>Demo · Masking and restoration</span></a></footer></article><article id="v-demo" data-nav="Demo · Masking and restoration" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Demo · Masking and restoration</h1>
         <div class="text"><p>Try a complete round trip without a model. Use the built-in demo for this exercise. The downloadable Moonpost project has a different task.</p>
 <ol>
-<li><strong>Demo → Preview copy</strong> · <code>Reserve.swift</code></li>
-<li><strong>Review and create… → Compare → Create copy</strong> · Confirm the preview, create the folder and replace only <code>+</code> with <code>-</code> in the exported Swift file.</li>
-<li><strong>Check edits → Save Separately…</strong> Choose a writable folder outside the source and the agent copy.</li>
-<li><strong>Open result</strong> · Compare both files. Only the operator should change in the saved proposal. The sample repository still contains <code>+</code>.</li>
+<li>
+<p><strong>Demo → Preview copy</strong> · <code>Reserve.swift</code></p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-home-en.png" title="Open image"><img alt="1 · Veil" decoding="async" height="1592" loading="lazy" src="../media/veil-home-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Veil</figcaption></figure> <figure data-steps="1"><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="1 · Branch and files" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Branch and files</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Review and create… → Compare → Create copy</strong> · Confirm the preview, create the folder and replace only <code>+</code> with <code>-</code> in the exported Swift file.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="2 · Review and create… → Compare → Reveal original" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-en.png" width="1780"/></a><figcaption><bdi dir="ltr">2</bdi> Review and create… → Compare → Reveal original</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Check edits → Save Separately…</strong> Choose a writable folder outside the source and the agent copy.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="3 · Return edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption><bdi dir="ltr">3</bdi> Return edits</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Open result</strong> · Compare both files. Only the operator should change in the saved proposal. The sample repository still contains <code>+</code>.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-saved-en.png" title="Open image"><img alt="4 · Open result" decoding="async" height="1592" loading="lazy" src="../media/veil-saved-en.png" width="2360"/></a><figcaption><bdi dir="ltr">4</bdi> Open result</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#compare"><small>Previous</small><span>Compare three proposals</span></a><a href="#v-audit"><small>Next</small><span>Privacy Check · Reasons for skipping</span></a></footer></article><article id="v-audit" data-nav="Privacy Check · Reasons for skipping" data-category="guides">
@@ -121,65 +156,121 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Privacy Check · Reasons for skipping</h1>
         <div class="text"><p>Run two checks with the same terms. A match only in the folder may come from an ignored file or an uncommitted edit.</p>
 <ol>
-<li><strong>Tools → Privacy Check → Folder</strong> · Includes hidden files, local edits and files ignored by Git. Skips .git metadata.</li>
-<li><strong>Git branch</strong> · Checks the tip of one local branch without switching branches. Excludes history and local edits.</li>
-<li><strong>Additional names to find</strong> · Brands, customers or internal names separated by commas. <code>Moonpost, Skylark</code>. Use up to 128 names including policy terms, with up to 256 bytes per name.</li>
-<li><strong>Check → Review first</strong> · Review potential secrets and matches for custom terms first.</li>
-<li><strong>Skipped</strong> · Review skipped items separately. Checks file names and UTF-8 text up to 1 MiB per file for keys, passwords, addresses, local paths, metadata and hidden characters. Up to 100,000 items and 256 MiB of content.</li>
+<li>
+<p><strong>Tools → Privacy Check → Folder</strong> · Includes hidden files, local edits and files ignored by Git. Skips .git metadata.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-home-en.png" title="Open image"><img alt="1 · Veil" decoding="async" height="1592" loading="lazy" src="../media/veil-home-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Veil</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Git branch</strong> · Checks the tip of one local branch without switching branches. Excludes history and local edits.</p>
+</li>
+<li>
+<p><strong>Additional names to find</strong> · Brands, customers or internal names separated by commas. <code>Moonpost, Skylark</code>. Use up to 128 names including policy terms, with up to 256 bytes per name.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/veil-scan-en.png" title="Open image"><img alt="2–3 · Privacy Check" decoding="async" height="1180" loading="lazy" src="../media/veil-scan-en.png" width="1408"/></a><figcaption><bdi dir="ltr">2–3</bdi> Privacy Check</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Check → Review first</strong> · Review potential secrets and matches for custom terms first.</p>
+</li>
+<li>
+<p><strong>Skipped</strong> · Review skipped items separately. Checks file names and UTF-8 text up to 1 MiB per file for keys, passwords, addresses, local paths, metadata and hidden characters. Up to 100,000 items and 256 MiB of content.</p>
+<div class="screens"><figure data-steps="4–5"><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="4–5 · Privacy Check · Reasons for skipping" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-en.png" width="1680"/></a><figcaption><bdi dir="ltr">4–5</bdi> Privacy Check · Reasons for skipping</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Report · PDF / TXT</strong> · List filters do not limit the report. Reports use codes and line numbers without paths or file contents. Veil keeps results in memory only.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-audit-report-en.png" title="Open image"><img alt="Report · PDF / TXT" decoding="async" height="1252" loading="lazy" src="../media/veil-audit-report-en.png" width="1840"/></a><figcaption>Report · PDF / TXT</figcaption></figure></div>
 <p><strong>Clear Result</strong> · This clears the results and check settings. Files and saved reports will stay on disk.</p>
 <p>This check is not a 100% guarantee. Review the files manually before sharing.</p>
-<p><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="Privacy Check · Reasons for skipping" decoding="async" loading="lazy" src="../media/veil-audit-en.png"/></a></p>
 </div>
         <footer><a href="#v-demo"><small>Previous</small><span>Demo · Masking and restoration</span></a><a href="#v-scope"><small>Next</small><span>Branch and files · Dependencies</span></a></footer></article><article id="v-scope" data-nav="Branch and files · Dependencies" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Branch and files · Dependencies</h1>
         <div class="text"><p>Drop a Git folder or press ⌘O. Select a branch and files from a single commit. The copy excludes local edits.</p>
 <ol>
-<li><strong>Search paths</strong> · <code>Reserve.swift</code>. Check the commit ID. Searching for a file does not clear previous selections.</li>
-<li><strong>Selected only</strong> · Select up to 40 files totaling 1 MiB. For complex code, reduce the selection.</li>
-<li><strong>Tools → Dependencies → Starting file → Find dependencies</strong> · Select candidate files first. Pick the starting file and inspect the suggested subset. Resolve missing imports yourself.</li>
-<li><strong>Replace selection and review</strong> · Veil reads only selected files from the commit. Dependency suggestions are approximate. Review them and run tests.</li>
+<li>
+<p><strong>Search paths</strong> · <code>Reserve.swift</code>. Check the commit ID. Searching for a file does not clear previous selections.</p>
+</li>
+<li>
+<p><strong>Selected only</strong> · Select up to 40 files totaling 1 MiB. For complex code, reduce the selection.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="1–2 · Search paths" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1–2</bdi> Search paths</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Tools → Dependencies → Starting file → Find dependencies</strong> · Select candidate files first. Pick the starting file and inspect the suggested subset. Resolve missing imports yourself.</p>
+</li>
+<li>
+<p><strong>Replace selection and review</strong> · Veil reads only selected files from the commit. Dependency suggestions are approximate. Review them and run tests.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/veil-context-en.png" title="Open image"><img alt="3–4 · Branch and files · Dependencies" decoding="async" height="1040" loading="lazy" src="../media/veil-context-en.png" width="1120"/></a><figcaption><bdi dir="ltr">3–4</bdi> Branch and files · Dependencies</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>No files match these filters</strong> · <strong>Show All Files</strong> · If one file cannot be selected, check its extension and size. Empty files and files over 256 KiB are excluded. Deselect other files to make room. Both the file count and the total size are limited.</p>
 <p><strong>Reload branches and clear selection</strong> · The branch changed. Refresh the list and select the branch again.</p>
-<p><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="Branch and files · Dependencies" decoding="async" loading="lazy" src="../media/veil-scope-en.png"/></a></p>
 </div>
         <footer><a href="#v-audit"><small>Previous</small><span>Privacy Check · Reasons for skipping</span></a><a href="#v-numbers"><small>Next</small><span>Masking policy · Number handling</span></a></footer></article><article id="v-numbers" data-nav="Masking policy · Number handling" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Masking policy · Number handling</h1>
         <div class="text"><p>Set the policy before previewing. If the task involves a confidential rate such as <code>0.17</code>, decide whether the agent needs the real number.</p>
 <ol>
-<li><strong>Tools → Masking policy</strong> · Standard keeps simple numbers. Strict keeps short numbers. Maximum replaces all numbers. Recheck arithmetic after restoring.</li>
-<li><strong>Custom → Number handling</strong> · Lower the file limit for a narrow task. Keep compiler checks enabled when available.</li>
-<li><strong>Restricted terms, one per line</strong> · <code>Moonpost</code> ↵ <code>Skylark</code>.</li>
-<li><strong>Apply policy</strong> · The administrator can set stricter limits. These settings last until the window closes.</li>
+<li>
+<p><strong>Tools → Masking policy</strong> · Standard keeps simple numbers. Strict keeps short numbers. Maximum replaces all numbers. Recheck arithmetic after restoring.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-policy-en.png" title="Open image"><img alt="1 · Tools → Masking policy" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-en.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Tools → Masking policy</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Custom → Number handling</strong> · Lower the file limit for a narrow task. Keep compiler checks enabled when available.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-numbers-en.png" title="Open image"><img alt="2 · Custom → Number handling" decoding="async" height="1096" loading="lazy" src="../media/veil-numbers-en.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> Custom → Number handling</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Restricted terms, one per line</strong> · <code>Moonpost</code> ↵ <code>Skylark</code>.</p>
+</li>
+<li>
+<p><strong>Apply policy</strong> · The administrator can set stricter limits. These settings last until the window closes.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/veil-terms-en.png" title="Open image"><img alt="3–4 · Restricted terms, one per line" decoding="async" height="1096" loading="lazy" src="../media/veil-terms-en.png" width="1120"/></a><figcaption><bdi dir="ltr">3–4</bdi> Restricted terms, one per line</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Preview copy → Privacy Report → Compare</strong> · Code structure and dependencies may identify the project. This report covers files only. Review the prompt separately.</p>
-<p><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="Masking policy · Number handling" decoding="async" loading="lazy" src="../media/veil-compare-en.png"/></a></p>
+<div class="screens"><figure><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="Review and create… → Compare → Reveal original" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-en.png" width="1780"/></a><figcaption>Review and create… → Compare → Reveal original</figcaption></figure></div>
 </div>
         <footer><a href="#v-scope"><small>Previous</small><span>Branch and files · Dependencies</span></a><a href="#v-rotation"><small>Next</small><span>New aliases · Token estimate</span></a></footer></article><article id="v-rotation" data-nav="New aliases · Token estimate" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">New aliases · Token estimate</h1>
         <div class="text"><p>Before creating the folder, try a second set of names and measure what changes.</p>
 <ol>
-<li><strong>Tools → Masking policy → Advanced privacy → Per Session</strong> · Each session gets a fresh dictionary. Transferring to Veil or Guard keeps it.</li>
-<li><strong>Ultra · short aliases</strong> · The most common names get the shortest aliases. Your file selection, indentation and privacy rules stay the same. Short names are more likely to recur across independent sessions. Veil checks for overlaps between agents’ copies in the open session.</li>
-<li><strong>Preview copy → New aliases → Compare copies</strong> · Similar code structure can reveal the project even after every name changes.</li>
-<li><strong>Privacy Report → Summary</strong> · Compare the original, standard and current counts. A smaller copy may still exceed the original. File contents only. Prompts, replies, cache and repeated reads are excluded. Models can count tokens differently.</li>
+<li>
+<p><strong>Tools → Masking policy → Advanced privacy → Per Session</strong> · Each session gets a fresh dictionary. Transferring to Veil or Guard keeps it.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-policy-en.png" title="Open image"><img alt="1 · Tools → Masking policy → Advanced privacy → Per Session" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-en.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Tools → Masking policy → Advanced privacy → Per Session</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Ultra · short aliases</strong> · The most common names get the shortest aliases. Your file selection, indentation and privacy rules stay the same. Short names are more likely to recur across independent sessions. Veil checks for overlaps between agents’ copies in the open session.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="2 · Ultra · short aliases" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption><bdi dir="ltr">2</bdi> Ultra · short aliases</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Preview copy → New aliases → Compare copies</strong> · Similar code structure can reveal the project even after every name changes.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-ultra-en.png" title="Open image"><img alt="3 · Preview copy → New aliases → Compare copies" decoding="async" height="1592" loading="lazy" src="../media/veil-ultra-en.png" width="2360"/></a><figcaption><bdi dir="ltr">3</bdi> Preview copy → New aliases → Compare copies</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Privacy Report → Summary</strong> · Compare the original, standard and current counts. A smaller copy may still exceed the original. File contents only. Prompts, replies, cache and repeated reads are excluded. Models can count tokens differently.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-tokens-en.png" title="Open image"><img alt="4 · New aliases · Token estimate" decoding="async" height="1360" loading="lazy" src="../media/veil-tokens-en.png" width="1780"/></a><figcaption><bdi dir="ltr">4</bdi> New aliases · Token estimate</figcaption></figure></div>
+</li>
 </ol>
-<p><a class="shot" href="../media/veil-tokens-en.png" title="Open image"><img alt="New aliases · Token estimate" decoding="async" loading="lazy" src="../media/veil-tokens-en.png"/></a></p>
 </div>
         <footer><a href="#v-numbers"><small>Previous</small><span>Masking policy · Number handling</span></a><a href="#v-export"><small>Next</small><span>Before sharing · Privacy Report</span></a></footer></article><article id="v-export" data-nav="Before sharing · Privacy Report" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Before sharing · Privacy Report</h1>
         <div class="text"><p>Inspect each file locally. A brand may be obvious from an import even if every function name changed.</p>
 <ol>
-<li><strong>Round-trip verified</strong> · This confirms that Veil can recover the original before editing. It does not assess what a reviewer could infer.</li>
-<li><strong>Review and create… → Compare → Reveal original</strong> · Code structure and dependencies may identify the project. Review the copy and prompt separately. This report covers the files prepared for export.</li>
-<li><strong>Create copy</strong> · Inspect each file, tick the confirmation box and choose an empty destination outside the repository. A local agent may still read the original. For isolation, open only the copy in a macOS guest.</li>
-<li><strong>Tools → Save dictionary</strong> · You need a dictionary or a return code to recover original names. Keep the codes separate from workspace folders.</li>
+<li>
+<p><strong>Round-trip verified</strong> · This confirms that Veil can recover the original before editing. It does not assess what a reviewer could infer.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-ultra-en.png" title="Open image"><img alt="1 · Ultra · New aliases · Token estimate" decoding="async" height="1592" loading="lazy" src="../media/veil-ultra-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Ultra · New aliases · Token estimate</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Review and create… → Compare → Reveal original</strong> · Code structure and dependencies may identify the project. Review the copy and prompt separately. This report covers the files prepared for export.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="2 · Review and create… → Compare → Reveal original" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-en.png" width="1780"/></a><figcaption><bdi dir="ltr">2</bdi> Review and create… → Compare → Reveal original</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Create copy</strong> · Inspect each file, tick the confirmation box and choose an empty destination outside the repository. A local agent may still read the original. For isolation, open only the copy in a macOS guest.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-confirmation-en.png" title="Open image"><img alt="3 · Create copy" decoding="async" height="1360" loading="lazy" src="../media/veil-confirmation-en.png" width="1780"/></a><figcaption><bdi dir="ltr">3</bdi> Create copy</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Tools → Save dictionary</strong> · You need a dictionary or a return code to recover original names. Keep the codes separate from workspace folders.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-library-en.png" title="Open image"><img alt="4 · Resume a session · Encrypted vault" decoding="async" height="1040" loading="lazy" src="../media/veil-library-en.png" width="1120"/></a><figcaption><bdi dir="ltr">4</bdi> Resume a session · Encrypted vault</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Open copy</strong> · Share only the generated folder. Keep filenames and aliases. Inspect edits and save the dictionary before closing.</p>
 <p>This check is not a 100% guarantee. Review the files manually before sharing.</p>
@@ -189,23 +280,45 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Per Agent · Compare agents</h1>
         <div class="text"><p>Give two reviewers the same starting point without sharing a dictionary. Select the recipient and create each folder separately.</p>
 <ol>
-<li><strong>Tools → Masking policy → Advanced privacy → Per Agent</strong> · Each agent has its own aliases and folder. Switch back to pick up that agent’s edits.</li>
-<li><strong>Codex → Claude Code → Codex</strong> · The new copy uses the same commit with its own names and recovery code. Edits from the first agent stay in your current session.</li>
-<li><strong>Check edits</strong> · Repeat for each recipient after saving edits in their own copy.</li>
-<li><strong>Tools → Compare agents</strong> · Last review of each copy. Check again after edits.</li>
+<li>
+<p><strong>Tools → Masking policy → Advanced privacy → Per Agent</strong> · Each agent has its own aliases and folder. Switch back to pick up that agent’s edits.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-policy-en.png" title="Open image"><img alt="1 · Tools → Masking policy → Advanced privacy → Per Agent" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-en.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Tools → Masking policy → Advanced privacy → Per Agent</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Codex → Claude Code → Codex</strong> · The new copy uses the same commit with its own names and recovery code. Edits from the first agent stay in your current session.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="2 · Codex → Claude Code → Codex" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption><bdi dir="ltr">2</bdi> Codex → Claude Code → Codex</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Check edits</strong> · Repeat for each recipient after saving edits in their own copy.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="3 · Check edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption><bdi dir="ltr">3</bdi> Check edits</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Tools → Compare agents</strong> · Last review of each copy. Check again after edits.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-agents-en.png" title="Open image"><img alt="4 · Per Agent · Compare agents" decoding="async" height="1360" loading="lazy" src="../media/veil-agents-en.png" width="1780"/></a><figcaption><bdi dir="ltr">4</bdi> Per Agent · Compare agents</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>End session</strong> · All agent dictionaries will close. Save the recovery code or dictionary for each copy. The folders will remain on disk.</p>
-<p><a class="shot" href="../media/veil-agents-en.png" title="Open image"><img alt="Per Agent · Compare agents" decoding="async" loading="lazy" src="../media/veil-agents-en.png"/></a></p>
 </div>
         <footer><a href="#v-export"><small>Previous</small><span>Before sharing · Privacy Report</span></a><a href="#v-zip"><small>Next</small><span>Copy for another agent · ZIP</span></a></footer></article><article id="v-zip" data-nav="Copy for another agent · ZIP" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Copy for another agent · ZIP</h1>
         <div class="text"><p>For an external review, start from an existing workspace. Never put a recovery code in the outgoing archive.</p>
 <ol>
-<li><strong>Tools → Copy for another agent… → Agent</strong> · Another agent gets a separate copy.</li>
-<li><strong>Format → ZIP without source metadata</strong> · The ZIP contains only the previewed files. Original timestamps and hidden Finder data are excluded. The archive is unencrypted.</li>
-<li><strong>I reviewed the new copy → Create copy</strong> · An external run does not inherit Guard protection. Resume the session in Veil to enable it.</li>
-<li><strong>Private recovery code</strong> · Store this code separately. Share only the copy with the agent. To review edits, select the same branch, files and policy, then choose Resume. Extract the ZIP first.</li>
+<li>
+<p><strong>Tools → Copy for another agent… → Agent</strong> · Another agent gets a separate copy.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-zip-en.png" title="Open image"><img alt="1 · Tools → Copy for another agent… → Agent" decoding="async" height="1128" loading="lazy" src="../media/veil-zip-en.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Tools → Copy for another agent… → Agent</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Format → ZIP without source metadata</strong> · The ZIP contains only the previewed files. Original timestamps and hidden Finder data are excluded. The archive is unencrypted.</p>
+</li>
+<li>
+<p><strong>I reviewed the new copy → Create copy</strong> · An external run does not inherit Guard protection. Resume the session in Veil to enable it.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/veil-format-en.png" title="Open image"><img alt="2–3 · Format → ZIP without source metadata" decoding="async" height="1128" loading="lazy" src="../media/veil-format-en.png" width="1132"/></a><figcaption><bdi dir="ltr">2–3</bdi> Format → ZIP without source metadata</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Private recovery code</strong> · Store this code separately. Share only the copy with the agent. To review edits, select the same branch, files and policy, then choose Resume. Extract the ZIP first.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-receipt-en.png" title="Open image"><img alt="4 · Private recovery code" decoding="async" height="1128" loading="lazy" src="../media/veil-receipt-en.png" width="1132"/></a><figcaption><bdi dir="ltr">4</bdi> Private recovery code</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Resume… → Choose copy → Check edits</strong> · Check the return code, branch, commit, policy and selected files.</p>
 </div>
@@ -214,9 +327,18 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Prompt · Codex CLI</h1>
         <div class="text"><p>For a direct request, use a Codex workspace with Codex CLI installed. Check the policy before creating the copy.</p>
 <ol>
-<li><strong>Tools → Masking policy → Allow approved Codex requests and guest networking → Apply policy</strong> · Codex CLI runs on this Mac and sends the task and workspace context to the provider. Command access to the original is checked before launch. This is not a virtual machine.</li>
-<li><strong>Prompt → Task or compiler message → Preview exact request</strong> · Replace customer names with roles. Remove paths from compiler messages and verify the outgoing text line by line.</li>
-<li><strong>I reviewed the request and copy → Send to Codex</strong> · Approve only if both the copy and the message can leave this Mac.</li>
+<li>
+<p><strong>Tools → Masking policy → Allow approved Codex requests and guest networking → Apply policy</strong> · Codex CLI runs on this Mac and sends the task and workspace context to the provider. Command access to the original is checked before launch. This is not a virtual machine.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-terms-en.png" title="Open image"><img alt="1 · Tools → Masking policy → Allow approved Codex requests and guest networking → Apply policy" decoding="async" height="1096" loading="lazy" src="../media/veil-terms-en.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Tools → Masking policy → Allow approved Codex requests and guest networking → Apply policy</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Prompt → Task or compiler message → Preview exact request</strong> · Replace customer names with roles. Remove paths from compiler messages and verify the outgoing text line by line.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-draft-en.png" title="Open image"><img alt="2 · Prompt → Task or compiler message → Preview exact request" decoding="async" height="1040" loading="lazy" src="../media/veil-draft-en.png" width="1120"/></a><figcaption><bdi dir="ltr">2</bdi> Prompt → Task or compiler message → Preview exact request</figcaption></figure></div>
+</li>
+<li>
+<p><strong>I reviewed the request and copy → Send to Codex</strong> · Approve only if both the copy and the message can leave this Mac.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-consent-en.png" title="Open image"><img alt="3 · I reviewed the request and copy → Send to Codex" decoding="async" height="1040" loading="lazy" src="../media/veil-consent-en.png" width="1120"/></a><figcaption><bdi dir="ltr">3</bdi> I reviewed the request and copy → Send to Codex</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Rewrite on Mac · Suggest names</strong> · Local suggestions require the Apple on-device model. Manual pasting and direct chats are outside Veil.</p>
 <p><strong>Network requests are disabled by this session policy.</strong> Save the dictionary and review the policy before preparing a new session. Do not bypass an administrator restriction.</p>
@@ -227,24 +349,43 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Protect this session with Guard</h1>
         <div class="text"><p>Start Guard on the same Mac and create the folder in Veil. A link alone does not prove the project has a snapshot.</p>
 <ol>
-<li><strong>Check connection → Protect this session with Guard</strong> · Pulse receives counters. Guard takes a snapshot before writing to the project.</li>
-<li><strong>Session statistics</strong> · Match the session ID in Pulse. Verify the path and available space before approving a write.</li>
-<li><strong>Transfer to Guard</strong> · Only the active copy will transfer. Dictionaries for other agents will close. Save them or their recovery codes first.</li>
-<li><strong>Transfer session</strong> · The dictionary, workspace paths and return rules go to the other app on this Mac. The copy stays in place. This window releases the session after confirmation. Review the edits again before applying them.</li>
+<li>
+<p><strong>Check connection → Protect this session with Guard</strong> · Pulse receives counters. Guard takes a snapshot before writing to the project.</p>
+</li>
+<li>
+<p><strong>Session statistics</strong> · Match the session ID in Pulse. Verify the path and available space before approving a write.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/veil-guard-en.png" title="Open image"><img alt="1–2 · Check connection → Protect this session with Guard" decoding="async" height="1592" loading="lazy" src="../media/veil-guard-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1–2</bdi> Check connection → Protect this session with Guard</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Transfer to Guard</strong> · Only the active copy will transfer. Dictionaries for other agents will close. Save them or their recovery codes first.</p>
+</li>
+<li>
+<p><strong>Transfer session</strong> · The dictionary, workspace paths and return rules go to the other app on this Mac. The copy stays in place. This window releases the session after confirmation. Review the edits again before applying them.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/veil-handoff-en.png" title="Open image"><img alt="3–4 · AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/veil-handoff-en.png" width="2280"/></a><figcaption><bdi dir="ltr">3–4</bdi> AI Integrity Guard · Agent Pulse</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Guard session protection unconfirmed</strong> · Protection unconfirmed. Codex requests and project writes are paused.</p>
 <p>No acknowledgment. Check both windows before writing.</p>
-<p><a class="shot" href="../media/veil-guard-en.png" title="Open image"><img alt="Protect this session with Guard" decoding="async" loading="lazy" src="../media/veil-guard-en.png"/></a></p>
 </div>
         <footer><a href="#v-codex"><small>Previous</small><span>Prompt · Codex CLI</span></a><a href="#v-guest"><small>Next</small><span>Guest macOS · Guard</span></a></footer></article><article id="v-guest" data-nav="Guest macOS · Guard" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Guest macOS · Guard</h1>
         <div class="text"><p>The guest launcher is in Guard’s Veil view. Use a compatible recipient and an exported folder.</p>
 <ol>
-<li><strong>Guard · Veil → Tools → Guest macOS</strong> · Choose a prepared clean APFS macOS image without personal data. Veil creates a clone. No system filter is activated. NAT can reach local addresses.</li>
-<li><strong>Agent → Allow guest networking through NAT</strong> · Leave networking off for a local task. Never mount the original repository in the guest.</li>
-<li><strong>Choose base and launch clone</strong> · In the guest, copy the files from <code>Input</code> to <code>Export/Project</code>. Open Terminal in <code>Export/Project</code> and start the agent. Shut down the guest after editing.</li>
-<li><strong>Import result</strong> · Inspect the returned files and reject any unexpected additions.</li>
+<li>
+<p><strong>Guard · Veil → Tools → Guest macOS</strong> · Choose a prepared clean APFS macOS image without personal data. Veil creates a clone. No system filter is activated. NAT can reach local addresses.</p>
+</li>
+<li>
+<p><strong>Agent → Allow guest networking through NAT</strong> · Leave networking off for a local task. Never mount the original repository in the guest.</p>
+</li>
+<li>
+<p><strong>Choose base and launch clone</strong> · In the guest, copy the files from <code>Input</code> to <code>Export/Project</code>. Open Terminal in <code>Export/Project</code> and start the agent. Shut down the guest after editing.</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/veil-guest-en.png" title="Open image"><img alt="1–3 · Guest macOS · Guard" decoding="async" height="1040" loading="lazy" src="../media/veil-guest-en.png" width="1120"/></a><figcaption><bdi dir="ltr">1–3</bdi> Guest macOS · Guard</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Import result</strong> · Inspect the returned files and reject any unexpected additions.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="4 · Import result" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption><bdi dir="ltr">4</bdi> Import result</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#v-guard"><small>Previous</small><span>Protect this session with Guard</span></a><a href="#v-return"><small>Next</small><span>Return edits · Return rules</span></a></footer></article><article id="v-return" data-nav="Return edits · Return rules" data-category="guides">
@@ -252,32 +393,53 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Return edits · Return rules</h1>
         <div class="text"><p>If a new name or a renamed file blocks review, keep the edited folder. First verify the recipient and the recovery code.</p>
 <ol>
-<li><strong>Check edits</strong> · Keep the original file set. Check names, sizes, links and extra files.</li>
-<li><strong>Tools → Return rules</strong> · Set your own paths for new files and renames, aliases to delete and local names for new symbols. Never paste rules supplied by an agent.</li>
-<li><strong>Save rules → Check edits</strong> · For example, map a new identifier <code>extra</code> to <code>amount</code> only if the name is free. Verify the diff again.</li>
+<li>
+<p><strong>Check edits</strong> · Keep the original file set. Check names, sizes, links and extra files.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="1 · Check edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Check edits</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Tools → Return rules</strong> · Set your own paths for new files and renames, aliases to delete and local names for new symbols. Never paste rules supplied by an agent.</p>
+</li>
+<li>
+<p><strong>Save rules → Check edits</strong> · For example, map a new identifier <code>extra</code> to <code>amount</code> only if the name is free. Verify the diff again.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/veil-rules-en.png" title="Open image"><img alt="2–3 · Tools → Return rules" decoding="async" height="1040" loading="lazy" src="../media/veil-rules-en.png" width="1120"/></a><figcaption><bdi dir="ltr">2–3</bdi> Tools → Return rules</figcaption></figure></div>
+</li>
 </ol>
 <p><code>{"create":{},"delete":[],"rename":{},"names":{"extra":"amount"}}</code></p>
 <p>Unknown or damaged placeholder. Ask the agent to preserve aliases and string delimiters.</p>
 <p>Ambiguous or new name. Specify an alias or add a name in Return rules.</p>
 <p><strong>Return paused</strong> · Keep your copy and private recovery code. Check the reason above.</p>
-<p><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="Return edits · Return rules" decoding="async" loading="lazy" src="../media/veil-review-en.png"/></a></p>
 </div>
         <footer><a href="#v-guest"><small>Previous</small><span>Guest macOS · Guard</span></a><a href="#review-changes"><small>Next</small><span>Show whitespace</span></a></footer></article><article id="review-changes" data-nav="Show whitespace" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Show whitespace</h1>
         <div class="text"><p><strong>Check edits → Changes only</strong> · After checking the edits, use the arrows below the list for files and above the code for changes.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="Return edits" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption>Return edits</figcaption></figure></div>
 <p><strong>Show whitespace</strong> · Check indentation and line endings. Markers appear automatically if only spaces or hidden characters changed.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-whitespace-en.png" title="Open image"><img alt="Show whitespace" decoding="async" height="1592" loading="lazy" src="../media/veil-whitespace-en.png" width="2360"/></a><figcaption>Show whitespace</figcaption></figure></div>
 <p><strong>Review Project Plan…</strong> · For example, keep the multiplier edit and skip an unrelated change in another hunk. Save whole restored files separately. For specific hunks, deletions or renames, inspect the project plan before approving. A rename selects both paths.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-plan-en.png" title="Open image"><img alt="Review Project Plan" decoding="async" height="1040" loading="lazy" src="../media/veil-plan-en.png" width="1120"/></a><figcaption>Review Project Plan</figcaption></figure></div>
 </div>
         <footer><a href="#v-return"><small>Previous</small><span>Return edits · Return rules</span></a><a href="#v-apply"><small>Next</small><span>Review Project Plan · Undo</span></a></footer></article><article id="v-apply" data-nav="Review Project Plan · Undo" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Review Project Plan · Undo</h1>
         <div class="text"><p>To try only part of a fix, select its hunks and inspect the project plan. For a separate proposal, select whole files instead.</p>
 <ol>
-<li><strong>Check edits → Save Separately…</strong> Saving to a separate folder requires whole files with no deletions.</li>
-<li><strong>Review Project Plan…</strong> Check the repository, branch and commit. Read every addition, replacement and deletion. Stop if a colleague edited the same lines. Resolve staged Git changes before writing.</li>
-<li><strong>I approve the listed changes → Write to project</strong> · Veil saves an encrypted backup before writing. Undo requires Keychain access. No commit is made. Inspect the Git changes and run your tests.</li>
-<li><strong>Tools → Encrypted vault → Backups → Review undo</strong> · Backups. Open the matching repository to undo.</li>
+<li>
+<p><strong>Check edits → Save Separately…</strong> Saving to a separate folder requires whole files with no deletions.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-review-en.png" title="Open image"><img alt="1 · Check edits → Save Separately…" decoding="async" height="1592" loading="lazy" src="../media/veil-review-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Check edits → Save Separately…</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Review Project Plan…</strong> Check the repository, branch and commit. Read every addition, replacement and deletion. Stop if a colleague edited the same lines. Resolve staged Git changes before writing.</p>
+</li>
+<li>
+<p><strong>I approve the listed changes → Write to project</strong> · Veil saves an encrypted backup before writing. Undo requires Keychain access. No commit is made. Inspect the Git changes and run your tests.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/veil-plan-en.png" title="Open image"><img alt="2–3 · Review Project Plan" decoding="async" height="1040" loading="lazy" src="../media/veil-plan-en.png" width="1120"/></a><figcaption><bdi dir="ltr">2–3</bdi> Review Project Plan</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Tools → Encrypted vault → Backups → Review undo</strong> · Backups. Open the matching repository to undo.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-undo-en.png" title="Open image"><img alt="4 · Tools → Encrypted vault → Backups → Review undo" decoding="async" height="940" loading="lazy" src="../media/veil-undo-en.png" width="1120"/></a><figcaption><bdi dir="ltr">4</bdi> Tools → Encrypted vault → Backups → Review undo</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Write through Guard</strong> · Transfer this session to Guard to write to the project.</p>
 <p><strong>Merge non-overlapping edits before review</strong> · Content changed. Refresh the preview or review a three-way merge.</p>
@@ -287,10 +449,21 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Resume a session · Encrypted vault</h1>
         <div class="text"><p>Use a saved session or your private code. Making another copy of the same branch will produce different aliases.</p>
 <ol>
-<li><strong>Tools → Encrypted vault → Settings → Save dictionaries automatically</strong> · Applies to new workspace folders. Veil encrypts dictionaries on this Mac and offers recovery after an interruption. For ZIP exports, save the return code separately.</li>
-<li><strong>Sessions → Open</strong> · Open the vault and choose a saved copy. No agent will start automatically.</li>
-<li><strong>Choose new paths…</strong> If paths changed, choose the repository and copy folder again in the vault.</li>
-<li><strong>Resume… → Choose copy</strong> · Select the same files and commit. Enter the private code and choose the folder containing edits.</li>
+<li>
+<p><strong>Tools → Encrypted vault → Settings → Save dictionaries automatically</strong> · Applies to new workspace folders. Veil encrypts dictionaries on this Mac and offers recovery after an interruption. For ZIP exports, save the return code separately.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-retention-en.png" title="Open image"><img alt="1 · Tools → Encrypted vault → Settings → Save dictionaries automatically" decoding="async" height="940" loading="lazy" src="../media/veil-retention-en.png" width="1120"/></a><figcaption><bdi dir="ltr">1</bdi> Tools → Encrypted vault → Settings → Save dictionaries automatically</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Sessions → Open</strong> · Open the vault and choose a saved copy. No agent will start automatically.</p>
+</li>
+<li>
+<p><strong>Choose new paths…</strong> If paths changed, choose the repository and copy folder again in the vault.</p>
+<div class="screens"><figure data-steps="2–3"><a class="shot" href="../media/veil-library-en.png" title="Open image"><img alt="2–3 · Sessions → Open" decoding="async" height="1040" loading="lazy" src="../media/veil-library-en.png" width="1120"/></a><figcaption><bdi dir="ltr">2–3</bdi> Sessions → Open</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Resume… → Choose copy</strong> · Select the same files and commit. Enter the private code and choose the folder containing edits.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="4 · Resume… → Choose copy" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption><bdi dir="ltr">4</bdi> Resume… → Choose copy</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Session rejected. Check the branch, copy and policy.</strong> Check the return code, branch, commit, policy and selected files.</p>
 <p><strong>Delete record</strong> · The workspace, return codes and backups remain available.</p>
@@ -300,12 +473,24 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Manage data · Veil vault</h1>
         <div class="text"><p>Saved dictionaries, backups and the local journal. Standalone Veil and Guard use separate vaults.</p>
 <ol>
-<li><strong>Tools → Manage data… → Export…</strong> The archive includes unexpired records. Move original projects, agent folders and edits separately. Expiration dates stay the same. Show or copy the key, then save it somewhere safe.</li>
-<li><strong>I saved the key → Choose folder and export…</strong> Each archive gets a new key. You need it to open the archive. Save the key separately from the archive.</li>
-<li><strong>Import… → Choose archive… → Archive key → Verify archive</strong> · Verify the key and inspect the proposed additions before importing. Keep the original vault until you have checked the export.</li>
-<li><strong>Import</strong> · Only open your own archives. Import leaves projects untouched and skips identical records.</li>
+<li>
+<p><strong>Tools → Manage data… → Export…</strong> The archive includes unexpired records. Move original projects, agent folders and edits separately. Expiration dates stay the same. Show or copy the key, then save it somewhere safe.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-vault-en.png" title="Open image"><img alt="1 · Manage data · Veil vault" decoding="async" height="1096" loading="lazy" src="../media/veil-vault-en.png" width="1132"/></a><figcaption><bdi dir="ltr">1</bdi> Manage data · Veil vault</figcaption></figure></div>
+</li>
+<li>
+<p><strong>I saved the key → Choose folder and export…</strong> Each archive gets a new key. You need it to open the archive. Save the key separately from the archive.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-export-en.png" title="Open image"><img alt="2 · I saved the key → Choose folder and export…" decoding="async" height="1096" loading="lazy" src="../media/veil-export-en.png" width="1132"/></a><figcaption><bdi dir="ltr">2</bdi> I saved the key → Choose folder and export…</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Import… → Choose archive… → Archive key → Verify archive</strong> · Verify the key and inspect the proposed additions before importing. Keep the original vault until you have checked the export.</p>
+</li>
+<li>
+<p><strong>Import</strong> · Only open your own archives. Import leaves projects untouched and skips identical records.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/veil-import-en.png" title="Open image"><img alt="3–4 · Import… → Choose archive… → Archive key → Verify archive" decoding="async" height="1096" loading="lazy" src="../media/veil-import-en.png" width="1132"/></a><figcaption><bdi dir="ltr">3–4</bdi> Import… → Choose archive… → Archive key → Verify archive</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Clear all…</strong> This deletes all dictionaries, backups and events in this Veil vault. You will lose the ability to resume these sessions or undo writes from these backups. Shared folders and separate ZIP files stay in place. Enter the word shown only if you intend to erase the entire vault.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-clear-en.png" title="Open image"><img alt="Clear all…" decoding="async" height="1096" loading="lazy" src="../media/veil-clear-en.png" width="1132"/></a><figcaption>Clear all…</figcaption></figure></div>
 <p><strong>Wrong key, damaged file or incompatible archive format.</strong> Check access to the key and archive. Back up before recovery.</p>
 </div>
         <footer><a href="#v-recovery"><small>Previous</small><span>Resume a session · Encrypted vault</span></a><a href="#v-diagnostics"><small>Next</small><span>Health Check · Reports</span></a></footer></article><article id="v-diagnostics" data-nav="Health Check · Reports" data-category="guides">
@@ -313,12 +498,24 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <h1 tabindex="-1">Health Check · Reports</h1>
         <div class="text"><p>Run a health check before a long task. For example, if estimates are missing, inspect the token counter before changing the masking policy.</p>
 <ol>
-<li><strong>Health Check</strong> · This vault check reads up to one record. Export the archive to verify all records.</li>
-<li><strong>Diagnostics JSON…</strong> Only check results and counts. No paths, file contents or keys.</li>
-<li><strong>Report → Report contents</strong> · Use the report button after preparing a copy. Select only the figures you want to share. For a short note, choose TXT.</li>
-<li><strong>Format · PDF / TXT</strong> · Paths, code and keys are excluded. The exported file is unencrypted.</li>
+<li>
+<p><strong>Health Check</strong> · This vault check reads up to one record. Export the archive to verify all records.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-components-en.png" title="Open image"><img alt="1 · Health Check" decoding="async" height="1120" loading="lazy" src="../media/veil-components-en.png" width="1100"/></a><figcaption><bdi dir="ltr">1</bdi> Health Check</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Diagnostics JSON…</strong> Only check results and counts. No paths, file contents or keys.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-details-en.png" title="Open image"><img alt="2 · Diagnostics JSON…" decoding="async" height="1120" loading="lazy" src="../media/veil-details-en.png" width="1100"/></a><figcaption><bdi dir="ltr">2</bdi> Diagnostics JSON…</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Report → Report contents</strong> · Use the report button after preparing a copy. Select only the figures you want to share. For a short note, choose TXT.</p>
+</li>
+<li>
+<p><strong>Format · PDF / TXT</strong> · Paths, code and keys are excluded. The exported file is unencrypted.</p>
+<div class="screens"><figure data-steps="3–4"><a class="shot" href="../media/veil-report-en.png" title="Open image"><img alt="3–4 · Health Check · Reports" decoding="async" height="1252" loading="lazy" src="../media/veil-report-en.png" width="1840"/></a><figcaption><bdi dir="ltr">3–4</bdi> Health Check · Reports</figcaption></figure></div>
+</li>
 </ol>
 <p><strong>Veil → Send Feedback…</strong> Describe the issue without commands, code or markup. Your feedback goes to the developer. No files or logs are attached.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-feedback-en.png" title="Open image"><img alt="Veil → Send Feedback…" decoding="async" height="1208" loading="lazy" src="../media/veil-feedback-en.png" width="1084"/></a><figcaption>Veil → Send Feedback…</figcaption></figure></div>
 </div>
         <footer><a href="#v-vault"><small>Previous</small><span>Manage data · Veil vault</span></a><a href="#v-updates"><small>Next</small><span>App integrity · Veil Updates</span></a></footer></article><article id="v-updates" data-nav="App integrity · Veil Updates" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -326,9 +523,17 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <div class="text"><p>Install the current version manually once if your older Veil cannot update. Save the dictionaries first, quit Veil and replace it in Applications. Reopen it and verify the version.</p>
 <p>Save your dictionaries and close the project before updating. Use the checks for your installed version.</p>
 <ol>
-<li><strong>Veil → Security &amp; Privacy → Verify locally</strong> · Reports are available only when published for this version. A valid signature does not certify privacy.</li>
-<li><strong>Compare with GitHub</strong> · GitHub receives a request for the version tag. Checksums are compared on this Mac.</li>
-<li><strong>Check for Updates…</strong> Veil only restarts when no project is open. Update checks do not send files or dictionaries to GitHub.</li>
+<li>
+<p><strong>Veil → Security &amp; Privacy → Verify locally</strong> · Reports are available only when published for this version. A valid signature does not certify privacy.</p>
+</li>
+<li>
+<p><strong>Compare with GitHub</strong> · GitHub receives a request for the version tag. Checksums are compared on this Mac.</p>
+<div class="screens"><figure data-steps="1–2"><a class="shot" href="../media/veil-privacy-en.png" title="Open image"><img alt="1–2 · App integrity" decoding="async" height="1112" loading="lazy" src="../media/veil-privacy-en.png" width="1180"/></a><figcaption><bdi dir="ltr">1–2</bdi> App integrity</figcaption></figure></div>
+</li>
+<li>
+<p><strong>Check for Updates…</strong> Veil only restarts when no project is open. Update checks do not send files or dictionaries to GitHub.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-updates-en.png" title="Open image"><img alt="3 · Veil → Check for Updates…" decoding="async" height="844" loading="lazy" src="../media/veil-updates-en.png" width="1180"/></a><figcaption><bdi dir="ltr">3</bdi> Veil → Check for Updates…</figcaption></figure></div>
+</li>
 </ol>
 <p>Checksums differ. Stop sharing projects and reinstall the signed build.</p>
 <p><strong>Offline mode</strong> · Network checks and feedback delivery are paused. You can still verify the signature locally. Only this app goes offline. Agents, browsers, system services and other apps can still connect.</p>
@@ -337,17 +542,31 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Protect the session with Guard</h1>
         <div class="text"><ol>
-<li>Open compatible versions of both apps under the same macOS user. Prepare the masked copy outside the source repository.</li>
-<li>Choose <strong>Protect this session with Guard</strong>. Wait for confirmation and match the session ID in Agent Pulse. Check the actual snapshot status before relying on recovery.</li>
-<li>For a <a class="picture" href="../media/veil-guard-en.png">handoff</a>, save other active dictionaries first. Choose <strong>Transfer to Guard</strong>. The receiving app reuses the copy and the aliases. Review your selection again. Permission to write does not transfer.</li>
-<li>Review the proposed changes in Guard. Check the paths and backup before approving a write, or save separately. If space is low or the original has changed, stop and reassess.</li>
+<li>
+<p>Open compatible versions of both apps under the same macOS user. Prepare the masked copy outside the source repository.</p>
+<div class="screens"><figure data-steps="1"><a class="shot" href="../media/veil-ultra-en.png" title="Open image"><img alt="1 · Ultra · New aliases · Token estimate" decoding="async" height="1592" loading="lazy" src="../media/veil-ultra-en.png" width="2360"/></a><figcaption><bdi dir="ltr">1</bdi> Ultra · New aliases · Token estimate</figcaption></figure></div>
+</li>
+<li>
+<p>Choose <strong>Protect this session with Guard</strong>. Wait for confirmation and match the session ID in Agent Pulse. Check the actual snapshot status before relying on recovery.</p>
+<div class="screens"><figure data-steps="2"><a class="shot" href="../media/veil-guard-en.png" title="Open image"><img alt="2 · Protect this session with Guard" decoding="async" height="1592" loading="lazy" src="../media/veil-guard-en.png" width="2360"/></a><figcaption><bdi dir="ltr">2</bdi> Protect this session with Guard</figcaption></figure></div>
+</li>
+<li>
+<p>For a <a class="picture" href="../media/veil-guard-en.png">handoff</a>, save other active dictionaries first. Choose <strong>Transfer to Guard</strong>. The receiving app reuses the copy and the aliases. Review your selection again. Permission to write does not transfer.</p>
+<div class="screens"><figure data-steps="3"><a class="shot" href="../media/veil-handoff-en.png" title="Open image"><img alt="3 · AI Integrity Guard · Agent Pulse" decoding="async" height="1360" loading="lazy" src="../media/veil-handoff-en.png" width="2280"/></a><figcaption><bdi dir="ltr">3</bdi> AI Integrity Guard · Agent Pulse</figcaption></figure></div>
+</li>
+<li>
+<p>Review the proposed changes in Guard. Check the paths and backup before approving a write, or save separately. If space is low or the original has changed, stop and reassess.</p>
+<div class="screens"><figure data-steps="4"><a class="shot" href="../media/veil-plan-en.png" title="Open image"><img alt="4 · Review Project Plan" decoding="async" height="1040" loading="lazy" src="../media/veil-plan-en.png" width="1120"/></a><figcaption><bdi dir="ltr">4</bdi> Review Project Plan</figcaption></figure></div>
+</li>
 </ol>
 </div>
         <footer><a href="#v-updates"><small>Previous</small><span>App integrity · Veil Updates</span></a><a href="#recovery"><small>Next</small><span>Continue after a break</span></a></footer></article><article id="recovery" data-nav="Continue after a break" data-category="guides">
         <div class="crumb"><span>How-to guides</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Continue after a break</h1>
         <div class="text"><p>Use <strong>Health Check</strong> to check Git, local policies, the tokenizer and recovery before a long task. In <strong>Tools → Masking policy → Advanced privacy</strong>, choose how names are assigned. A new preparation generates fresh aliases. Reopen an existing session to keep its dictionary.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-components-en.png" title="Open image"><img alt="Health Check" decoding="async" height="1120" loading="lazy" src="../media/veil-components-en.png" width="1100"/></a><figcaption>Health Check</figcaption></figure> <figure><a class="shot" href="../media/veil-library-en.png" title="Open image"><img alt="Resume a session · Encrypted vault" decoding="async" height="1040" loading="lazy" src="../media/veil-library-en.png" width="1120"/></a><figcaption>Resume a session · Encrypted vault</figcaption></figure></div>
 <p>In <strong>Tools → Manage data…</strong>, export the vault and keep the key separately. Verify the archive before clearing data. If a session was interrupted, reopen its receipt and check the commit and workspace before importing edits.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-vault-en.png" title="Open image"><img alt="Manage data · Veil vault" decoding="async" height="1096" loading="lazy" src="../media/veil-vault-en.png" width="1132"/></a><figcaption>Manage data · Veil vault</figcaption></figure></div>
 </div>
         <footer><a href="#connected"><small>Previous</small><span>Protect the session with Guard</span></a><a href="#shortcuts"><small>Next</small><span>Shortcuts and preferences</span></a></footer></article><article id="shortcuts" data-nav="Shortcuts and preferences" data-category="reference">
         <div class="crumb"><span>Reference</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -358,17 +577,22 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
 <li><code>⌘K</code> · Find a command</li>
 <li><code>⌘F</code> · Search</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-home-en.png" title="Open image"><img alt="Veil" decoding="async" height="1592" loading="lazy" src="../media/veil-home-en.png" width="2360"/></a><figcaption>Veil</figcaption></figure></div>
 <h3 id="shortcuts--1">Theme</h3>
 <p>System · Light · Dark · MIL</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-accessibility-en.png" title="Open image"><img alt="Accessibility" decoding="async" height="820" loading="lazy" src="../media/veil-accessibility-en.png" width="1100"/></a><figcaption>Accessibility</figcaption></figure></div>
 <h3 id="shortcuts--2">Veil → Check for Updates…</h3>
 <p>Finish running tasks and save your work before installing an update. Reopen the app from Applications and check the version.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-updates-en.png" title="Open image"><img alt="Veil → Check for Updates…" decoding="async" height="844" loading="lazy" src="../media/veil-updates-en.png" width="1180"/></a><figcaption>Veil → Check for Updates…</figcaption></figure></div>
 <h3 id="shortcuts--3">Veil → Send Feedback…</h3>
 <p>Include the version, steps and expected result. Remove private paths, keys and project text before sending.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-feedback-en.png" title="Open image"><img alt="Veil → Send Feedback…" decoding="async" height="1208" loading="lazy" src="../media/veil-feedback-en.png" width="1084"/></a><figcaption>Veil → Send Feedback…</figcaption></figure></div>
 </div>
         <footer><a href="#recovery"><small>Previous</small><span>Continue after a break</span></a><a href="#accessibility"><small>Next</small><span>Accessibility</span></a></footer></article><article id="accessibility" data-nav="Accessibility" data-category="reference">
         <div class="crumb"><span>Reference</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Accessibility</h1>
         <div class="text"><p><strong>Theme → Accessibility</strong> · Choose a color vision profile or monochrome. Turn on shapes and increase contrast. Each app has its own settings.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-accessibility-en.png" title="Open image"><img alt="Accessibility" decoding="async" height="820" loading="lazy" src="../media/veil-accessibility-en.png" width="1100"/></a><figcaption>Accessibility</figcaption></figure></div>
 <p><strong>Color palette</strong></p>
 <ul>
 <li>
@@ -401,10 +625,13 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
 "$veil" connected
 "$veil" mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Open image"><img alt="CLI · --help" decoding="async" height="1618" loading="lazy" src="../media/cli.png" width="1838"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <p>The CLI example uses the built-in rules and flags three files. The fourth match in the screenshot comes from adding the name <code>Moonpost</code>.</p>
 <p>Use <code>"$veil" --help</code> for scope selection, encrypted packages, reviewing proposals, reporting and recovery. The CLI keeps separate session records from the app. A basic MCP configuration does not grant access to arbitrary folders.</p>
 <p>In Guard, open <strong>Settings → Health Check → Set up MCP</strong> and configure Guard and Veil separately for the same client. Restart it and check <code>guard_status</code> and <code>veil_status</code>. For a protected handoff, enable <strong>Protected tasks with approval</strong> on both servers, restart the client and check <code>guard_preflight</code> and <code>veil_connected</code>.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-mcp-en.png" title="Open image"><img alt="Veil · MCP" decoding="async" height="868" loading="lazy" src="../media/veil-mcp-en.png" width="1120"/></a><figcaption>Veil · MCP</figcaption></figure></div>
 <p>For Antigravity, Claude Code, Gemini CLI or Kiro, <code>veil run</code> creates a one-time handoff. Check the code, recipient, masked task and files before approving. An unanswered prompt expires after 120 seconds. Cancel an unexpected request.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-draft-en.png" title="Open image"><img alt="Prompt → Task or compiler message → Preview exact request" decoding="async" height="1040" loading="lazy" src="../media/veil-draft-en.png" width="1120"/></a><figcaption>Prompt → Task or compiler message → Preview exact request</figcaption></figure></div>
 </div>
         <footer><a href="#accessibility"><small>Previous</small><span>Accessibility</span></a><a href="#cli-reference"><small>Next</small><span>CLI reference</span></a></footer></article><article id="cli-reference" data-nav="CLI reference" data-category="reference">
         <div class="crumb"><span>Reference</span><span>/</span><bdi>0.24.2.1</bdi></div>
@@ -418,6 +645,7 @@ git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review la
 "$veil" --ultra preview "$PWD" flight/reserve Reserve.swift
 printf '%s' 'demo@example.invalid' | "$veil" scan
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="Open image"><img alt="CLI · --help" decoding="async" height="1618" loading="lazy" src="../media/cli.png" width="1838"/></a><figcaption>CLI · --help</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -530,6 +758,7 @@ printf '%s' 'demo@example.invalid' | "$veil" scan
 </tr>
 </tbody>
 </table></div>
+<div class="screens"><figure><a class="shot" href="../media/veil-scope-en.png" title="Open image"><img alt="Branch and files" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-en.png" width="2360"/></a><figcaption>Branch and files</figcaption></figure></div>
 <h3 id="cli-reference--2">Options</h3>
 <p><code>veil [OPTIONS] COMMAND [ARGS...]</code></p>
 <div class="tablebox" tabindex="0"><table>
@@ -571,6 +800,7 @@ printf '%s' 'demo@example.invalid' | "$veil" scan
 </tbody>
 </table></div>
 <p><strong>NAME</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>, <code>cursor</code>, <code>local</code>, <code>other</code>. <strong>run</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-policy-en.png" title="Open image"><img alt="Masking policy" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-en.png" width="1120"/></a><figcaption>Masking policy</figcaption></figure></div>
 <h3 id="cli-reference--3">Example · --policy</h3>
 <p>Keep the JSON file outside the project and supply its path. Machine policy may impose stricter limits.</p>
 <div class="snippet"><pre dir="ltr"><code class="language-json">{
@@ -592,6 +822,7 @@ printf '%s' 'demo@example.invalid' | "$veil" scan
 <div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
 "$veil" mcp-config
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/veil-mcp-en.png" title="Open image"><img alt="Veil · MCP" decoding="async" height="868" loading="lazy" src="../media/veil-mcp-en.png" width="1120"/></a><figcaption>Veil · MCP</figcaption></figure></div>
 <h3 id="mcp-tools--1">Codex · TOML</h3>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.veil]
 command = "/Applications/Veil.app/Contents/MacOS/veil"
@@ -617,6 +848,7 @@ args = ["mcp"]
 </table></div>
 <h3 id="mcp-tools--2">veil_privacy</h3>
 <p>Fixed selection at startup. Restart to change files.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-audit-en.png" title="Open image"><img alt="Privacy Check · Reasons for skipping" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-en.png" width="1680"/></a><figcaption>Privacy Check · Reasons for skipping</figcaption></figure></div>
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["mcp", "/absolute/path/to/Moonpost", "flight/reserve", "Reserve.swift"]
 </code></pre></div>
 <div class="tablebox" tabindex="0"><table>
@@ -641,6 +873,7 @@ args = ["mcp"]
 <p>Enable masked reads only after review and with <code>"permitModel": true</code>.</p>
 <div class="snippet"><pre dir="ltr"><code class="language-text">veil --policy JSON --share-masked mcp REPO BRANCH FILE...
 </code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/veil-compare-en.png" title="Open image"><img alt="Review and create… → Compare → Reveal original" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-en.png" width="1780"/></a><figcaption>Review and create… → Compare → Reveal original</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -659,6 +892,7 @@ args = ["mcp"]
 <div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--workflow", "mcp"]
 </code></pre></div>
 <p><code>mode</code> · <code>standard</code>, <code>ultra</code>. <code>veil_accept</code> · <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-guard-en.png" title="Open image"><img alt="Protect this session with Guard" decoding="async" height="1592" loading="lazy" src="../media/veil-guard-en.png" width="2360"/></a><figcaption>Protect this session with Guard</figcaption></figure></div>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -702,6 +936,7 @@ args = ["mcp"]
         <div class="crumb"><span>Reference</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Offline mode</h1>
         <div class="text"><p>Open <strong>Veil → Security &amp; Privacy</strong> to see what stays on your Mac, when the app connects and how to check the installed copy. Turn on <strong>Offline mode</strong> to pause update checks, downloads, remote integrity checks and feedback. You can still verify the local signature. An agent with access to your original project can still read it.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-privacy-en.png" title="Open image"><img alt="Offline mode" decoding="async" height="1112" loading="lazy" src="../media/veil-privacy-en.png" width="1180"/></a><figcaption>Offline mode</figcaption></figure></div>
 <p>Enable it separately in each app. It does not isolate other agents, browsers or system services. Turn it off to receive updates again.</p>
 </div>
         <footer><a href="#mcp-tools"><small>Previous</small><span>MCP tools</span></a><a href="#cancel"><small>Next</small><span>Control a running task</span></a></footer></article><article id="cancel" data-nav="Control a running task" data-category="reference">
@@ -712,15 +947,19 @@ args = ["mcp"]
 <li>The CLI and MCP review windows show the time remaining. Veil declines a masked context request after 120 seconds without approval or if its MCP client disconnects.</li>
 <li>After stopping an agent, wait for its process to exit before reusing the folder. Check Guard’s connection before starting another protected run.</li>
 </ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-progress-en.png" title="Open image"><img alt="Control a running task" decoding="async" height="1592" loading="lazy" src="../media/veil-progress-en.png" width="2360"/></a><figcaption>Control a running task</figcaption></figure></div>
 </div>
         <footer><a href="#offline"><small>Previous</small><span>Offline mode</span></a><a href="#release"><small>Next</small><span>Release notes</span></a></footer></article><article id="release" data-nav="Release notes" data-category="reference">
         <div class="crumb"><span>Reference</span><span>/</span><bdi>0.24.2.1</bdi></div>
         <h1 tabindex="-1">Release notes</h1>
         <div class="text"><p><a href="https://github.com/Suteki/veil/releases/tag/v0.24.2.1">Release notes · v0.24.2.1</a></p>
 <p><a href="#review-changes">Show whitespace</a> · After checking the edits, use the arrows below the list for files and above the code for changes.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-whitespace-en.png" title="Open image"><img alt="Show whitespace" decoding="async" height="1592" loading="lazy" src="../media/veil-whitespace-en.png" width="2360"/></a><figcaption>Show whitespace</figcaption></figure></div>
 <p><a href="#accessibility">Accessibility</a> · Choose a color vision profile or monochrome. Turn on shapes and increase contrast. Each app has its own settings.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-accessibility-en.png" title="Open image"><img alt="Accessibility" decoding="async" height="820" loading="lazy" src="../media/veil-accessibility-en.png" width="1100"/></a><figcaption>Accessibility</figcaption></figure></div>
 <h3 id="release--1">Install</h3>
 <p>Use the signed DMG on Apple silicon with macOS 14 or later. The app also uses the DMG for automatic updates. The ZIP contains the same app for manual installation. To verify the disk image, download <code>SHA256SUMS</code> into the same folder and run this command there.</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-updates-en.png" title="Open image"><img alt="Veil → Check for Updates…" decoding="async" height="844" loading="lazy" src="../media/veil-updates-en.png" width="1180"/></a><figcaption>Veil → Check for Updates…</figcaption></figure></div>
 <div class="snippet"><pre dir="ltr"><code class="language-sh">grep '  Veil-0.24.2.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 </code></pre></div>
 <p>No scan guarantees 100% privacy. Read the masked code and task yourself before sharing.</p>
