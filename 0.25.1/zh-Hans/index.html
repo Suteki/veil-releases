@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" data-product="veil" data-version="0.25.1">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Veil 是一款 macOS 应用，可隐藏项目中的内部名称，让你只与 AI 智能体共享它需要的代码。"><title>Veil 0.25.1 · 使用手册</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><link rel="canonical" href="https://suteki.github.io/veil/0.25.1/zh-Hans/"><link rel="alternate" hreflang="en" href="https://suteki.github.io/veil/0.25.1/en/"><link rel="alternate" hreflang="uk" href="https://suteki.github.io/veil/0.25.1/uk/"><link rel="alternate" hreflang="de" href="https://suteki.github.io/veil/0.25.1/de/"><link rel="alternate" hreflang="es" href="https://suteki.github.io/veil/0.25.1/es/"><link rel="alternate" hreflang="fr" href="https://suteki.github.io/veil/0.25.1/fr/"><link rel="alternate" hreflang="ja" href="https://suteki.github.io/veil/0.25.1/ja/"><link rel="alternate" hreflang="pt-BR" href="https://suteki.github.io/veil/0.25.1/pt-BR/"><link rel="alternate" hreflang="zh-Hans" href="https://suteki.github.io/veil/0.25.1/zh-Hans/"><link rel="alternate" hreflang="zh-Hant" href="https://suteki.github.io/veil/0.25.1/zh-Hant/"><link rel="alternate" hreflang="ko" href="https://suteki.github.io/veil/0.25.1/ko/"><link rel="alternate" hreflang="it" href="https://suteki.github.io/veil/0.25.1/it/"><link rel="alternate" hreflang="pl" href="https://suteki.github.io/veil/0.25.1/pl/"><link rel="alternate" hreflang="tr" href="https://suteki.github.io/veil/0.25.1/tr/"><link rel="alternate" hreflang="ar" href="https://suteki.github.io/veil/0.25.1/ar/"><link rel="alternate" hreflang="nl" href="https://suteki.github.io/veil/0.25.1/nl/">
+<link rel="icon" href="../../veil.png"><link rel="stylesheet" href="../../book.css"><link rel="stylesheet" href="../../cards.css">
+<script src="../../theme.js"></script><script src="../../book.js" defer></script></head>
+<body data-copy="复制" data-done="已复制" data-empty="未找到匹配项，请尝试其他关键词。">
+<a href="#content" class="skip">跳至正文</a>
+<header><div class="bar">
+<button id="menu" aria-label="所有章节" aria-controls="chapters" aria-expanded="false"><svg class="i menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" aria-label="Veil" href="#overview"><img width="40" height="40" src="../../veil.png" alt=""><bdi>Veil</bdi></a>
+<span class="kind">使用手册</span><span class="version" id="version"><span class="sr">版本 </span><bdi>0.25.1</bdi></span>
+<button id="find" aria-haspopup="dialog" aria-label="搜索手册"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg><span>搜索手册</span><kbd>⌘ K</kbd></button>
+<label class="choose lang"><svg class="i globe" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z"/></svg><span>简体中文</span><svg class="i down" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg><select id="lang" aria-label="语言"><option dir="auto" lang="en" value="en" >English</option><option dir="auto" lang="uk" value="uk" >Українська</option><option dir="auto" lang="de" value="de" >Deutsch</option><option dir="auto" lang="es" value="es" >Español</option><option dir="auto" lang="fr" value="fr" >Français</option><option dir="auto" lang="ja" value="ja" >日本語</option><option dir="auto" lang="pt-BR" value="pt-BR" >Português do Brasil</option><option dir="auto" lang="zh-Hans" value="zh-Hans" selected>简体中文</option><option dir="auto" lang="zh-Hant" value="zh-Hant" >繁體中文</option><option dir="auto" lang="ko" value="ko" >한국어</option><option dir="auto" lang="it" value="it" >Italiano</option><option dir="auto" lang="pl" value="pl" >Polski</option><option dir="auto" lang="tr" value="tr" >Türkçe</option><option dir="auto" lang="ar" value="ar" >العربية</option><option dir="auto" lang="nl" value="nl" >Nederlands</option></select></label>
+<button id="theme" aria-label="切换主题" title="切换主题"><svg class="i moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg><svg class="i sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg></button>
+<a class="repo" href="https://github.com/Suteki/veil">GitHub<svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a>
+</div></header>
+<div class="wrap">
+<div id="scrim"></div>
+<nav id="chapters" aria-label="所有章节"><h2>快速入门</h2><a href="#overview">概览</a><a href="#install">从一次隐私检查开始</a><a href="#cases">分享代码供审查</a><a href="#limits">限制与恢复</a><h2>示例项目</h2><a href="#moonpost-git">Moonpost · Git</a><a href="#moonpost">尝试一次可逆编辑</a><a href="#compare">比较三个提案</a><h2>操作指南</h2><a href="#v-demo">演示 · 脱敏与还原</a><a href="#v-audit">隐私检查 · 跳过原因</a><a href="#v-scope">分支与文件 · 依赖项</a><a href="#v-numbers">脱敏策略 · 数量处理</a><a href="#v-rotation">新别名 · 令牌估算</a><a href="#v-export">共享前 · 隐私报告</a><a href="#v-recipients">按智能体 · 比较智能体</a><a href="#v-zip">其他智能体的副本 · ZIP</a><a href="#v-codex">提示 · Codex CLI</a><a href="#v-guard">使用 Guard 保护此会话</a><a href="#v-guest">macOS 虚拟机 · Guard</a><a href="#v-return">取回更改 · 更改取回规则</a><a href="#review-changes">显示空白字符</a><a href="#v-apply">查看项目计划 · 撤销</a><a href="#v-recovery">继续会话 · 加密保险库</a><a href="#v-vault">管理数据 · Veil 保险库</a><a href="#v-diagnostics">健康检查 · 报告</a><a href="#v-updates">应用完整性 · Veil 更新</a><a href="#connected">使用 Guard 保护会话</a><a href="#recovery">断开后继续</a><h2>参考资料</h2><a href="#shortcuts">快捷键与偏好设置</a><a href="#accessibility">辅助功能</a><a href="#terminal">终端和MCP</a><a href="#cli-reference">CLI 参考</a><a href="#mcp-tools">MCP 工具</a><a href="#offline">离线模式</a><a href="#cancel">控制正在运行的任务</a><a href="#release">版本说明</a><div class="navtools"><a href="https://github.com/Suteki/veil/releases/tag/v0.25.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Mac 版</a><button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg> 打印手册</button><a class="pair" href="https://suteki.github.io/ai-integrity-guard/0.25.1/zh-Hans/#connected"><img src="../../guard.png" alt="" width="26" height="26"><bdi>AI Integrity Guard</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a href="https://github.com/Suteki/veil/releases/tag/v0.25.1">GitHub <svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></div></nav>
+<main id="content" tabindex="-1"><article id="overview" data-nav="概览" data-category="start">
+        <div class="crumb"><span>快速入门</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Veil</h1>
+        <div class="text"><div class="lead"><p><strong>Veil</strong> 是一款 macOS 应用，可隐藏项目中的内部名称，让你只与 AI 智能体共享它需要的代码。</p>
+</div>
+            <p>从单个 Git 提交中选择 Swift 或 TypeScript 文件。Veil 会在您的 Mac 上创建一个单独的副本，并将文件、函数和变量名称替换为别名。当代理返回其编辑内容时，Veil 会恢复原始名称以便您审查。您决定哪些内容会进入仓库。</p>
+
+            <div class="ctas"><a class="primary" href="#install">安装<svg class="i arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="demo" href="../media/veil-flow-zh-Hans.gif"><svg class="i play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg>查看演示</a></div>
+            <figure><a class="shot" href="../media/veil-compare-zh-Hans.png" title="打开图片"><img src="../media/veil-compare-zh-Hans.png" alt="Veil · Moonpost" fetchpriority="high"></a>
+            <figcaption><p><em>Moonpost 是一个虚构的递送服务。这些是真实的 Veil 屏幕示例。该示例使用本地文件编辑和模拟的 Guard 接收器。你可以重复操作，而无需将代码发送给任何模型。</em> Moonpost 的所有数据均为虚构，包括会话和卡片 ID。</p>
+</figcaption></figure>
+            <p>Veil 独立运行。<a href="https://suteki.github.io/ai-integrity-guard/0.25.1/zh-Hans/">AI Integrity Guard</a> 提供会话监控、快照和回滚功能。</p>
+<p><a href="https://github.com/Suteki/gatecheck">GateCheck</a> 以只读方式检查 macOS 安全设置、DNS 和 Git 仓库。</p>
+<p><strong>自动检查无法保证 100% 的隐私安全。</strong> 发送前请亲自检查每个文件和任务说明。有权访问原始文件夹的本地智能体仍能读取其中的内容。</p>
+</div>
+        <footer><span></span><a href="#install"><small>下一页</small><span>从一次隐私检查开始</span></a></footer></article><article id="install" data-nav="从一次隐私检查开始" data-category="start">
+        <div class="crumb"><span>快速入门</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">从一次隐私检查开始</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/veil/releases/tag/v0.25.1">下载 Mac 版 · 0.25.1</a></p>
+<p>如果旧版 Veil 无法更新，请手动安装一次最新版。先保存字典并退出 Veil，然后替换“应用程序”中的应用。重新打开并检查版本。</p>
+<p>再次打开应用会返回同一 macOS 账户的活动窗口。CLI 和 MCP 可同时运行。</p>
+<p>在运行 macOS 14 或更高版本的 Apple 芯片 Mac 上打开已签名并通过公证的 DMG。将 <strong>Veil</strong> 拖入“应用程序”并打开。在<a class="picture" href="../media/veil-home-zh-Hans.png">主屏幕</a>上，可在创建副本前单独运行 <strong>隐私检查</strong>。要切换语言，请打开工具栏上的地球图标菜单。</p>
+<ul>
+<li>选择一个文件夹以包含当前文件、隐藏项目以及本地编辑。选择一个本地 Git 分支以查看其已提交的文件。分支选项会排除未提交的编辑。</li>
+<li>添加私有术语，如产品名称。打开一个发现项以本地审核。检查被跳过的文件，并在扫描未发现任何问题时仍进行限制。</li>
+<li>导出选定部分或摘要为 PDF 或 TXT 报告。在分享前请务必阅读报告。完成检查并不表示项目是安全的。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-audit-zh-Hans.png" title="打开图片"><img alt="添加 Moonpost 后标记了四个文件" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-zh-Hans.png" width="1680"/></a><figcaption>添加 Moonpost 后标记了四个文件</figcaption></figure></div>
+</div>
+        <footer><a href="#overview"><small>上一页</small><span>概览</span></a><a href="#cases"><small>下一页</small><span>分享代码供审查</span></a></footer></article><article id="cases" data-nav="分享代码供审查" data-category="start">
+        <div class="crumb"><span>快速入门</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">分享代码供审查</h1>
+        <div class="text"><p><strong>最近的修改中出现了客户名称吗？</strong> 将客户名称添加为搜索词，对文件夹运行<a class="picture" href="../media/veil-audit-zh-Hans.png">隐私检查</a>，然后检查分支。如果只有文件夹命中，可能是尚未提交的修改。请查看两次扫描跳过的文件。</p>
+<p><strong>折扣公式属于机密。</strong> 阅读<a class="picture" href="../media/veil-compare-zh-Hans.png">脱敏副本</a>。如果 <code>0.17</code> 仍会暴露约定的折扣率，请排除该公式。另用虚构的折扣率编写测试交给代理，并检查任务描述。</p>
+<p><strong>我需要两份独立的方案。</strong> 从同一次提交为 <a class="picture" href="../media/veil-agents-zh-Hans.png">Codex 和 Claude Code</a> 分别创建副本。保留每个副本对应的字典。还原名称后，对两个方案运行相同的测试再做选择。</p>
+<p><strong>代理工作期间，同事已修复该文件。</strong> <a class="picture" href="../media/veil-review-zh-Hans.png">审查修改</a>并单独保存方案。与最新文件比较，只合入缺少的改动，以保留同事的修复。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-compare-zh-Hans.png" title="打开图片"><img alt="共享前 · 隐私报告" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-zh-Hans.png" width="1780"/></a><figcaption>共享前 · 隐私报告</figcaption></figure></div>
+</div>
+        <footer><a href="#install"><small>上一页</small><span>从一次隐私检查开始</span></a><a href="#limits"><small>下一页</small><span>限制与恢复</span></a></footer></article><article id="limits" data-nav="限制与恢复" data-category="start">
+        <div class="crumb"><span>快速入门</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">限制与恢复</h1>
+        <div class="text"><ul>
+<li>该工作流针对某次提交中的选定 Swift 和 TypeScript 文件。Git 历史记录、无关文件以及媒体文件不会被包含在掩码复制中。绝不将字典、原始对比、本地路径或未经审核的指令随同复制内容发送出去。</li>
+<li>名称可能会发生变化，而结构、数值、依赖关系和行为仍可识别。掩码代码可能无法编译。请检查恢复的代码并在本地进行测试。</li>
+<li>一个被掩码的文件夹无法将进程与 Mac 的其余部分隔离开来。当隔离至关重要时，请使用独立的虚拟机，仅授予其访问已审核副本的权限。</li>
+<li>丢失的字典可能导致无法恢复原始名称。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-policy-zh-Hans.png" title="打开图片"><img alt="脱敏策略 · 数量处理" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-zh-Hans.png" width="1120"/></a><figcaption>脱敏策略 · 数量处理</figcaption></figure></div>
+</div>
+        <footer><a href="#cases"><small>上一页</small><span>分享代码供审查</span></a><a href="#moonpost-git"><small>下一页</small><span>Moonpost · Git</span></a></footer></article><article id="moonpost-git" data-nav="Moonpost · Git" data-category="example">
+        <div class="crumb"><span>示例项目</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">Moonpost · Git</h1>
+        <div class="text"><p><a href="../examples/moonpost.zip">下载七个示例文件</a></p>
+<p>月球配送团队希望将着陆燃料储备从 5% 提高到 8%。ZIP 包含 Swift 和 TypeScript 示例代码、配置及使用保留域名的虚构联系方式，不含凭据或 Git 历史记录。</p>
+<p>在现有仓库之外新建文件夹并解压 ZIP。确保已安装 Git，在终端中进入解压后的 <code>Moonpost</code> 文件夹并运行以下命令。示例姓名和邮箱仅用于本次提交。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">git init -b flight/reserve
+git add -- Contacts.md Dispatch.ts FlightPlan.swift Payload.swift Reserve.swift Settings.json Telemetry.swift
+git -c user.name=Fixture -c user.email=test@example.invalid commit -m 'Review landing reserve'
+</code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/veil-scope-zh-Hans.png" title="打开图片"><img alt="分支与文件 · 依赖项" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-zh-Hans.png" width="2360"/></a><figcaption>分支与文件 · 依赖项</figcaption></figure></div>
+</div>
+        <footer><a href="#limits"><small>上一页</small><span>限制与恢复</span></a><a href="#moonpost"><small>下一页</small><span>尝试一次可逆编辑</span></a></footer></article><article id="moonpost" data-nav="尝试一次可逆编辑" data-category="example">
+        <div class="crumb"><span>示例项目</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">尝试一次可逆编辑</h1>
+        <div class="text"><p>任务是将 Moonpost 航班的油量储备从 5% 提高到 8%。代理仅需使用 <code>Reserve.swift</code>。联系方式和调度地址可以不包含在文档中。</p>
+<p><a href="../examples/moonpost.zip">下载七个示例文件</a> 并按照 <a href="#moonpost-git">本地 Git 配置指南</a> 进行操作。请在现有仓库之外的全新目录中进行操作。</p>
+<ol>
+<li>使用 <code>Moonpost</code> 作为自定义术语扫描 <code>flight/reserve</code>，应有七份文件中的四份被标记。</li>
+<li>打开该分支进行脱敏。<a class="picture" href="../media/veil-scope-zh-Hans.png">只选择 <code>Reserve.swift</code></a>，选择 <strong>按智能体 → Antigravity</strong> 并启用 <strong>Ultra</strong>。此操作不会启动智能体。</li>
+<li>在 Veil 中<a class="picture" href="../media/veil-compare-zh-Hans.png">比较两个版本</a>。<a class="picture" href="../media/veil-ultra-zh-Hans.png">脱敏副本</a>中不应出现 <code>landingReserve</code>、<code>usableFuel</code> 和 <code>safetyMargin</code> 这些名称。乘数应保持可见。</li>
+<li>导出到仓库外部的新文件夹中。在导出的 Swift 文件中，使用文本编辑器将 <code>0.05</code> 更改为 <code>0.08</code>。</li>
+<li>选择 <strong>检查编辑</strong>。使用原始文件名阅读差异，选中 <code>Reserve.swift</code>，然后选择 <strong>另存为…</strong>。将保存的提案与原始文件进行对比。仓库版本号仍应显示为 <code>0.05</code>。</li>
+</ol>
+<div class="screens"><figure data-steps="1–5"><a class="shot" href="../media/veil-review-zh-Hans.png" title="打开图片"><img alt="1–5 · 审查提议的变更，恢复函数名称" decoding="async" height="1592" loading="lazy" src="../media/veil-review-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–5</bdi> 审查提议的变更，恢复函数名称</figcaption></figure></div>
+</div>
+        <footer><a href="#moonpost-git"><small>上一页</small><span>Moonpost · Git</span></a><a href="#compare"><small>下一页</small><span>比较三个提案</span></a></footer></article><article id="compare" data-nav="比较三个提案" data-category="example">
+        <div class="crumb"><span>示例项目</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">比较三个提案</h1>
+        <div class="text"><p>使用 <strong>按会话</strong> 为每次会话提供一组全新的别名。选择 <strong>按代理</strong> 可为每位接收者提供独立的副本和字典。确保每个提案都拥有自己的字典。在关闭会话或转移工作前，请妥善保存字典的加密副本。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-agents-zh-Hans.png" title="打开图片"><img alt="为 Codex、Claude Code 和 Antigravity 分别提供独立副本" decoding="async" height="1360" loading="lazy" src="../media/veil-agents-zh-Hans.png" width="1780"/></a><figcaption>为 Codex、Claude Code 和 Antigravity 分别提供独立副本</figcaption></figure></div>
+<p>示例将 7% 分配给 Codex，9% 分配给 Claude Code，8% 分配给 Antigravity。这些是测试输入。将各提案与相同的起始提交进行对比。选择 8% 的变更，并在提交前运行项目的测试。</p>
+<h3 id="compare--1">Ultra 模式会减少令牌用量吗？</h3>
+<p>打开 <a class="picture" href="../media/veil-tokens-zh-Hans.png">令牌对比</a>。将 Ultra 与标准掩码 <strong>以及</strong> 原始版本进行对比。更短的别名可以降低掩码成本，但即使文件很小，其占用的令牌数仍可能超过原始文件。不同分词器和别名会导致计数有所差异。这些数值不反映服务提供商的费用或回答质量。</p>
+<p><strong>工具 → 比较智能体</strong> · <a href="#v-recipients">按智能体 · 比较智能体</a></p>
+<div class="screens"><figure><a class="shot" href="../media/veil-proposals-zh-Hans.png" title="打开图片"><img alt="比较智能体" decoding="async" height="1420" loading="lazy" src="../media/veil-proposals-zh-Hans.png" width="2080"/></a><figcaption>比较智能体</figcaption></figure></div>
+</div>
+        <footer><a href="#moonpost"><small>上一页</small><span>尝试一次可逆编辑</span></a><a href="#v-demo"><small>下一页</small><span>演示 · 脱敏与还原</span></a></footer></article><article id="v-demo" data-nav="演示 · 脱敏与还原" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">演示 · 脱敏与还原</h1>
+        <div class="text"><p>用内置演示走一遍从准备到还原的完整流程，无需模型。下载版 Moonpost 项目的练习任务不同。</p>
+<ol>
+<li><strong>演示 → 预览副本</strong> <code>Reserve.swift</code></li>
+<li><strong>查看并创建… → 对比 → 创建副本</strong> 确认预览并创建文件夹，在导出的 Swift 文件中仅将 <code>+</code> 替换为 <code>-</code>。</li>
+<li><strong>检查编辑内容 → 分开保存…</strong> 选择一个位于源文件夹和代理副本之外的可写文件夹。</li>
+<li><strong>查看结果</strong> 比较两个文件。保存的提案应只改动运算符，示例仓库里仍是 <code>+</code>。</li>
+</ol>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-home-zh-Hans.png" title="打开图片"><img alt="1–4 · Veil" decoding="async" height="1592" loading="lazy" src="../media/veil-home-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–4</bdi> Veil</figcaption></figure></div>
+</div>
+        <footer><a href="#compare"><small>上一页</small><span>比较三个提案</span></a><a href="#v-audit"><small>下一页</small><span>隐私检查 · 跳过原因</span></a></footer></article><article id="v-audit" data-nav="隐私检查 · 跳过原因" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">隐私检查 · 跳过原因</h1>
+        <div class="text"><p><strong>类别</strong> · <strong>项目排除项</strong> → <strong>应用并扫描</strong></p>
+<p>每行一条规则。所选文件夹及其分支的排除项保存在这台 Mac 上。</p>
+<p>报告用 F00001 之类的代码代替文件路径。请在本次扫描中搜索代码。重新扫描后代码可能变化。</p>
+<p><strong>使用 .gitignore 规则</strong> · 规则也适用于子文件夹和 Git 已跟踪的文件。取消勾选即可同时检查这些文件。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-exclusions-zh-Hans.png" title="打开图片"><img alt="项目排除项" decoding="async" height="1100" loading="lazy" src="../media/veil-exclusions-zh-Hans.png" width="1144"/></a><figcaption>项目排除项</figcaption></figure></div>
+<p><code>veil --no-gitignore audit ./</code></p>
+<ol>
+<li><strong>工具 → 隐私检查 → 文件夹</strong> · 按项目排除设置检查隐藏文件和本地更改。跳过 .git 元数据。</li>
+<li><strong>Git 分支</strong> 检查单个本地分支的末端，不切换分支。排除历史记录和本地修改。</li>
+<li><strong>其他名称查找</strong> 品牌、客户或内部名称，逗号分隔. <code>Moonpost, Skylark</code>。可使用最多 128 个名称，包含策略术语，每个名称最多 256 字节。</li>
+<li><strong>检查 → 请先查看</strong> 首先审查潜在的敏感信息和自定义术语的匹配项。</li>
+<li><strong>跳过</strong> 个别跳过项请单独审查。检查文件名和 UTF-8 文本（每个文件最多 1 MiB），查找密钥、密码、地址、本地路径、元数据和隐藏字符。最多检查 100,000 项和 256 MiB 的内容。</li>
+</ol>
+<p><strong>报告 · PDF / TXT</strong> 列表筛选条件不会限制报告范围。报告中使用代码和行号，不包含路径或文件内容。Veil 仅在内存中保留结果。</p>
+<p><strong>清除结果</strong> 此操作将清除结果及检查设置。文件和保存的报告将保留在磁盘上。</p>
+<p>这项检查无法提供 100% 的保证。共享前请手动检查文件。</p>
+<div class="screens"><figure data-steps="1–5"><a class="shot" href="../media/veil-audit-zh-Hans.png" title="打开图片"><img alt="1–5 · 隐私检查 · 跳过原因" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-zh-Hans.png" width="1680"/></a><figcaption><bdi dir="ltr">1–5</bdi> 隐私检查 · 跳过原因</figcaption></figure></div>
+</div>
+        <footer><a href="#v-demo"><small>上一页</small><span>演示 · 脱敏与还原</span></a><a href="#v-scope"><small>下一页</small><span>分支与文件 · 依赖项</span></a></footer></article><article id="v-scope" data-nav="分支与文件 · 依赖项" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">分支与文件 · 依赖项</h1>
+        <div class="text"><p>拖入一个 Git 文件夹或按 ⌘O。选择一个分支及来自单次提交的文件。复制内容不包含本地修改。</p>
+<ol>
+<li><strong>搜索路径</strong> · <code>Reserve.swift</code>。确认提交 ID。搜索文件不会取消先前的选择。</li>
+<li><strong>仅所选项</strong> 最多选择40个文件，总计1 MiB。对于复杂代码，建议减少选择数量。</li>
+<li><strong>工具 → 依赖项 → 起始文件 → 查找依赖项</strong> 先勾选候选文件，再指定起始文件并检查建议的子集。手动处理缺失的导入项。</li>
+<li><strong>替换选择并审核</strong> Veil 仅读取提交中选定的文件。依赖建议为近似值，请审核后运行测试。</li>
+</ol>
+<p><strong>无文件匹配这些筛选条件</strong> · <strong>显示全部文件</strong> 若无法选择某个文件，请检查扩展名和大小。空文件和超过 256 KiB 的文件会被排除。请取消选择其他文件以腾出空间。文件数量和总大小均有限制。</p>
+<p><strong>重新加载分支并清除选择</strong> 分支已更改。请刷新列表并重新选择分支。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-scope-zh-Hans.png" title="打开图片"><img alt="1–4 · 分支与文件 · 依赖项" decoding="async" height="1592" loading="lazy" src="../media/veil-scope-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–4</bdi> 分支与文件 · 依赖项</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-agents-zh-Hans.png" title="打开图片"><img alt="1–4 · 按智能体 · 比较智能体" decoding="async" height="1360" loading="lazy" src="../media/veil-agents-zh-Hans.png" width="1780"/></a><figcaption><bdi dir="ltr">1–4</bdi> 按智能体 · 比较智能体</figcaption></figure></div>
+</div>
+        <footer><a href="#v-audit"><small>上一页</small><span>隐私检查 · 跳过原因</span></a><a href="#v-numbers"><small>下一页</small><span>脱敏策略 · 数量处理</span></a></footer></article><article id="v-numbers" data-nav="脱敏策略 · 数量处理" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">脱敏策略 · 数量处理</h1>
+        <div class="text"><p>预览前设置策略。如果代码包含 <code>0.17</code> 这样的保密费率，先判断代理是否需要真实数值。</p>
+<ol>
+<li><strong>工具 → 脱敏策略</strong> “标准”保留简单数字，“严格”仅保留较短的数字，“最大值”替换全部数字。还原后请重新检查计算。</li>
+<li><strong>自定义 → 数量处理</strong> 小任务可以降低文件数上限。如果能使用编译器检查，请保持开启。</li>
+<li><strong>限制条款，每行一条</strong> <code>Moonpost</code> ↵ <code>Skylark</code>.</li>
+<li><strong>应用策略</strong> 管理员可以设置更严格的限制。这些设置在窗口关闭前持续有效。</li>
+</ol>
+<p><strong>预览副本 → 隐私报告 → 对比</strong> 代码结构和依赖关系可能识别项目。本报告仅涵盖文件。请单独查看提示内容。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-compare-zh-Hans.png" title="打开图片"><img alt="1–4 · 脱敏策略 · 数量处理" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-zh-Hans.png" width="1780"/></a><figcaption><bdi dir="ltr">1–4</bdi> 脱敏策略 · 数量处理</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-policy-zh-Hans.png" title="打开图片"><img alt="1–4 · 脱敏策略 · 数量处理" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-zh-Hans.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> 脱敏策略 · 数量处理</figcaption></figure></div>
+</div>
+        <footer><a href="#v-scope"><small>上一页</small><span>分支与文件 · 依赖项</span></a><a href="#v-rotation"><small>下一页</small><span>新别名 · 令牌估算</span></a></footer></article><article id="v-rotation" data-nav="新别名 · 令牌估算" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">新别名 · 令牌估算</h1>
+        <div class="text"><p>创建文件夹前试用另一组名称，比较两次结果。</p>
+<ol>
+<li><strong>工具 → 脱敏策略 → 高级隐私设置 → 按会话</strong> 每个会话都会获得一个全新的字典。传输至 Veil 或 Guard 时将保留该字典。</li>
+<li><strong>Ultra · 短别名</strong> 最常见的名称使用最短的别名。你的文件选择、缩进和隐私规则保持不变。短名在不同会话中重复的可能性更高。Veil 会检查当前会话中各代理副本之间的重名情况。</li>
+<li><strong>预览副本 → 新别名 → 比较副本</strong> 相似的代码结构即使在所有名称更改后仍能揭示项目。</li>
+<li><strong>隐私报告 → 概要</strong> 比较原件、标准副本和当前副本的词元数。即使缩短了名称，副本仍可能比原件消耗更多词元。仅文件内容。提示、回复、缓存及重复读取均不包含。不同模型可能对令牌计数方式不同。</li>
+</ol>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-tokens-zh-Hans.png" title="打开图片"><img alt="1–4 · 新别名 · 令牌估算" decoding="async" height="1360" loading="lazy" src="../media/veil-tokens-zh-Hans.png" width="1780"/></a><figcaption><bdi dir="ltr">1–4</bdi> 新别名 · 令牌估算</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-ultra-zh-Hans.png" title="打开图片"><img alt="1–4 · Ultra" decoding="async" height="1592" loading="lazy" src="../media/veil-ultra-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–4</bdi> Ultra</figcaption></figure></div>
+</div>
+        <footer><a href="#v-numbers"><small>上一页</small><span>脱敏策略 · 数量处理</span></a><a href="#v-export"><small>下一页</small><span>共享前 · 隐私报告</span></a></footer></article><article id="v-export" data-nav="共享前 · 隐私报告" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">共享前 · 隐私报告</h1>
+        <div class="text"><p>在本地逐一检查文件。即使改了所有函数名，导入的模块也可能暴露品牌。</p>
+<ol>
+<li><strong>双向验证通过</strong> 这表示 Veil 可以在修改前还原原件。此检查无法判断审阅者能从代码中推断出什么。</li>
+<li><strong>查看并创建… → 对比 → 显示原始文件</strong> 代码结构和依赖关系可能识别该项目。请分别审查复制内容和提示内容。本报告涵盖用于导出的文件。</li>
+<li><strong>创建副本</strong> 逐一检查文件，勾选确认框，再选择仓库外的空文件夹。本地智能体仍可能读取原始文件。如需隔离，请在 macOS 虚拟机中仅打开副本。</li>
+<li><strong>工具 → 保存字典</strong> 还原原始名称需要字典或恢复码。请将恢复码保存在工作区文件夹之外。</li>
+</ol>
+<p><strong>打开副本</strong> 仅共享生成的文件夹。保留文件名和别名。检查编辑内容并保存字典后再关闭。</p>
+<p>这项检查无法提供 100% 的保证。共享前请手动检查文件。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-compare-zh-Hans.png" title="打开图片"><img alt="1–4 · 共享前 · 隐私报告" decoding="async" height="1360" loading="lazy" src="../media/veil-compare-zh-Hans.png" width="1780"/></a><figcaption><bdi dir="ltr">1–4</bdi> 共享前 · 隐私报告</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-tokens-zh-Hans.png" title="打开图片"><img alt="1–4 · 新别名 · 令牌估算" decoding="async" height="1360" loading="lazy" src="../media/veil-tokens-zh-Hans.png" width="1780"/></a><figcaption><bdi dir="ltr">1–4</bdi> 新别名 · 令牌估算</figcaption></figure></div>
+</div>
+        <footer><a href="#v-rotation"><small>上一页</small><span>新别名 · 令牌估算</span></a><a href="#v-recipients"><small>下一页</small><span>按智能体 · 比较智能体</span></a></footer></article><article id="v-recipients" data-nav="按智能体 · 比较智能体" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">按智能体 · 比较智能体</h1>
+        <div class="text"><p class="ctas"><a class="demo" href="../media/veil-choices-zh-Hans.gif"><svg aria-hidden="true" class="i play" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><path d="M8 5v14l11-7Z"></path></svg>查看演示</a></p>
+<p>给两位审阅者提供相同的起始版本，分别使用独立词典。选择接收者并为每人创建文件夹。</p>
+<ol>
+<li><strong>工具 → 脱敏策略 → 高级隐私设置 → 按智能体</strong> 每个代理都有其独立的别名和文件夹。切换回去以获取该代理的编辑内容。</li>
+<li><strong>Codex → Claude Code → Codex</strong> 新副本使用相同的提交，拥有自己的名称和恢复代码。来自第一个代理的编辑将保留在当前会话中。</li>
+<li><strong>检查编辑内容</strong> 将修改保存到各自的副本后，为每位接收者重复检查。</li>
+<li><strong>工具 → 比较智能体</strong> · 刷新两个副本，选择两个智能体，筛选不同的编辑或仅一方修改过的文件。检查还原的名称并显示空白字符。副本缺失时无法判断是否有更改。比较为只读操作。返回所选副本，重新检查编辑，在项目计划中逐项确认更改。</li>
+</ol>
+<p><strong>结束会话</strong> 所有智能体的字典都将关闭。请保存每个副本的恢复码或字典。文件夹会保留在磁盘上。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-agents-zh-Hans.png" title="打开图片"><img alt="1–4 · 按智能体 · 比较智能体" decoding="async" height="1360" loading="lazy" src="../media/veil-agents-zh-Hans.png" width="1780"/></a><figcaption><bdi dir="ltr">1–4</bdi> 按智能体 · 比较智能体</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-proposals-zh-Hans.png" title="打开图片"><img alt="1–4 · 比较智能体" decoding="async" height="1420" loading="lazy" src="../media/veil-proposals-zh-Hans.png" width="2080"/></a><figcaption><bdi dir="ltr">1–4</bdi> 比较智能体</figcaption></figure></div>
+</div>
+        <footer><a href="#v-export"><small>上一页</small><span>共享前 · 隐私报告</span></a><a href="#v-zip"><small>下一页</small><span>其他智能体的副本 · ZIP</span></a></footer></article><article id="v-zip" data-nav="其他智能体的副本 · ZIP" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">其他智能体的副本 · ZIP</h1>
+        <div class="text"><p>对外审阅时从已有的工作文件夹开始。切勿将恢复码放进要发送的压缩包。</p>
+<ol>
+<li><strong>工具 → 其他智能体的副本… → 智能体</strong> 另一个代理将获得独立副本。</li>
+<li><strong>格式化 → ZIP 文件不含源元数据</strong> ZIP文件中仅包含预览文件。原始时间戳和Finder中的隐藏数据已被排除。该归档文件未加密。</li>
+<li><strong>我已检查新副本 → 创建副本</strong> 外部运行不会继承 Guard 保护。在 Veil 中恢复会话以启用保护。</li>
+<li><strong>私密恢复码</strong> 请单独保存此代码。仅将该副本提供给代理。要查看编辑记录，请选择相同的分支、文件和策略，然后选择“继续”。先提取 ZIP 文件。</li>
+</ol>
+<p><strong>恢复… → 选择副本 → 检查编辑内容</strong> 检查返回码、分支、提交记录、策略及所选文件。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-policy-zh-Hans.png" title="打开图片"><img alt="1–4 · 脱敏策略 · 数量处理" decoding="async" height="1040" loading="lazy" src="../media/veil-policy-zh-Hans.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> 脱敏策略 · 数量处理</figcaption></figure></div>
+</div>
+        <footer><a href="#v-recipients"><small>上一页</small><span>按智能体 · 比较智能体</span></a><a href="#v-codex"><small>下一页</small><span>提示 · Codex CLI</span></a></footer></article><article id="v-codex" data-nav="提示 · Codex CLI" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">提示 · Codex CLI</h1>
+        <div class="text"><p>要直接发起请求，请安装 Codex CLI 并使用 Codex 的专用副本。创建前检查策略。</p>
+<ol>
+<li><strong>工具 → 脱敏策略 → 允许通过 Codex 的审核请求和访客网络连接 → 应用策略</strong> Codex CLI 在此 Mac 上运行，并将任务和工作区上下文发送给服务提供商。启动前会检查命令对原始文件的访问权限。这不是虚拟机。</li>
+<li><strong>提示 → 任务或编译消息 → 预览精确请求</strong> 将客户姓名换成角色，删除编译器消息中的路径，逐行核对即将发送的文本。</li>
+<li><strong>我已检查请求和副本 → 发送到 Codex</strong> 只有在副本和消息都可以发送到这台 Mac 之外时才批准。</li>
+</ol>
+<p><strong>重写于Mac · 建议名称</strong> 本地建议需要 Apple 设备端模型。手动粘贴和直接聊天不在 Veil 范围内。</p>
+<p><strong>由于会话策略，网络请求已被禁用。</strong> 先保存词典，再检查策略，然后准备新会话。请遵守管理员的限制。</p>
+<p><strong>停止请求</strong> 请求已停止。请检查已写入的任何更改。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/veil-prompt-zh-Hans.png" title="打开图片"><img alt="1–3 · 提示 · Codex CLI" decoding="async" height="1040" loading="lazy" src="../media/veil-prompt-zh-Hans.png" width="1120"/></a><figcaption><bdi dir="ltr">1–3</bdi> 提示 · Codex CLI</figcaption></figure></div>
+</div>
+        <footer><a href="#v-zip"><small>上一页</small><span>其他智能体的副本 · ZIP</span></a><a href="#v-guard"><small>下一页</small><span>使用 Guard 保护此会话</span></a></footer></article><article id="v-guard" data-nav="使用 Guard 保护此会话" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">使用 Guard 保护此会话</h1>
+        <div class="text"><p>只将已检查的副本交给智能体。请为每个会话单独确认启用 Guard 保护。 更新后，请重启客户端或重新连接 MCP。</p>
+<p>在同一台 Mac 上打开 Guard，在 Veil 中创建文件夹。连接成功并不表示已有项目快照。</p>
+<ol>
+<li><strong>检查连接 → 使用 Guard 保护此会话</strong> Pulse 接收到计数器。Guard 在写入项目前会进行快照。</li>
+<li><strong>会话统计</strong> 在 Pulse 中核对会话 ID。批准写入前确认路径和可用空间。</li>
+<li><strong>转移至 Guard</strong> 只会转移当前使用的副本。其他智能体的字典将关闭。请先保存这些字典或对应的恢复码。</li>
+<li><strong>转移会话</strong> 字典、工作区路径和更改取回规则会转移到此 Mac 上的另一个 App。副本保留在原位置。确认后，此窗口将释放会话。应用更改前请再次检查。</li>
+</ol>
+<p><strong>尚未确认 Guard 会话保护</strong> 保护未确认。Codex 的请求和项目写入已暂停。</p>
+<p>未收到确认。请在写入前检查两个窗口。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-guard-zh-Hans.png" title="打开图片"><img alt="1–4 · 使用 Guard 保护此会话" decoding="async" height="1592" loading="lazy" src="../media/veil-guard-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–4</bdi> 使用 Guard 保护此会话</figcaption></figure></div>
+</div>
+        <footer><a href="#v-codex"><small>上一页</small><span>提示 · Codex CLI</span></a><a href="#v-guest"><small>下一页</small><span>macOS 虚拟机 · Guard</span></a></footer></article><article id="v-guest" data-nav="macOS 虚拟机 · Guard" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">macOS 虚拟机 · Guard</h1>
+        <div class="text"><p>在 Guard 的 Veil 界面启动客体系统。请使用兼容的接收者和已导出的文件夹。</p>
+<ol>
+<li><strong>Guard · Veil → 工具 → macOS 虚拟机</strong> 选择一个已准备好的干净 APFS macOS 镜像，不含个人数据。Veil 会创建克隆。未启用系统过滤。NAT 可访问本地地址。</li>
+<li><strong>智能体 → 允许通过 NAT 提供访客网络访问</strong> 本地任务请关闭网络。切勿在客体系统中挂载原始仓库。</li>
+<li><strong>选择基础目录并克隆启动</strong> 在客体系统中，将文件从 <code>Input</code> 复制到 <code>Export/Project</code>。在 <code>Export/Project</code> 中打开终端并启动代理。编辑完成后关闭客体系统。</li>
+<li><strong>导入结果</strong> 检查返回的文件，拒绝意外添加的内容。</li>
+</ol>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-guest-zh-Hans.png" title="打开图片"><img alt="1–4 · macOS 虚拟机 · Guard" decoding="async" height="1040" loading="lazy" src="../media/veil-guest-zh-Hans.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> macOS 虚拟机 · Guard</figcaption></figure></div>
+</div>
+        <footer><a href="#v-guard"><small>上一页</small><span>使用 Guard 保护此会话</span></a><a href="#v-return"><small>下一页</small><span>取回更改 · 更改取回规则</span></a></footer></article><article id="v-return" data-nav="取回更改 · 更改取回规则" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">取回更改 · 更改取回规则</h1>
+        <div class="text"><p>若新标识符或文件重命名导致无法审阅，请保留修改过的文件夹。先核对接收者和恢复码。</p>
+<ol>
+<li><strong>检查编辑内容</strong> 保留原始文件集。请检查名称、大小、链接及附加文件。</li>
+<li><strong>工具 → 更改取回规则</strong> 为新文件和重命名、删除的别名以及新符号的本地名称设置自定义路径。切勿粘贴代理提供的规则。</li>
+<li><strong>保存规则 → 检查编辑内容</strong> 例如，只有在 <code>amount</code> 未被占用时，才将新标识符 <code>extra</code> 映射到 <code>amount</code>。重新检查差异。</li>
+</ol>
+<p><code>{"create":{},"delete":[],"rename":{},"names":{"extra":"amount"}}</code></p>
+<p>未知或损坏的占位符。请通知代理保留别名和字符串分隔符。</p>
+<p>名称模糊或为新名称。请指定别名或在返回规则中添加名称。</p>
+<p><strong>已暂停取回</strong> 保留你的副本和私有恢复代码。查看上方原因。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/veil-review-zh-Hans.png" title="打开图片"><img alt="1–3 · 取回更改 · 更改取回规则" decoding="async" height="1592" loading="lazy" src="../media/veil-review-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–3</bdi> 取回更改 · 更改取回规则</figcaption></figure></div>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/veil-rules-zh-Hans.png" title="打开图片"><img alt="1–3 · 取回更改 · 更改取回规则" decoding="async" height="1040" loading="lazy" src="../media/veil-rules-zh-Hans.png" width="1120"/></a><figcaption><bdi dir="ltr">1–3</bdi> 取回更改 · 更改取回规则</figcaption></figure></div>
+</div>
+        <footer><a href="#v-guest"><small>上一页</small><span>macOS 虚拟机 · Guard</span></a><a href="#review-changes"><small>下一页</small><span>显示空白字符</span></a></footer></article><article id="review-changes" data-nav="显示空白字符" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">显示空白字符</h1>
+        <div class="text"><p><strong>检查编辑内容 → 仅显示更改</strong> · 检查编辑后，使用列表下方的箭头切换文件，使用代码上方的箭头切换更改。</p>
+<p><strong>显示空白字符</strong> · 检查缩进和行尾。如果仅空白或隐藏字符发生变化，标记会自动显示。</p>
+<p><strong>查看项目计划…</strong> · 例如，保留乘数的更改，跳过另一代码块中无关的修改。单独保存完整的还原文件。对于特定代码块、删除或重命名，请在批准前检查方案。重命名会同时选中两条路径。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-review-zh-Hans.png" title="打开图片"><img alt="显示空白字符" decoding="async" height="1592" loading="lazy" src="../media/veil-review-zh-Hans.png" width="2360"/></a><figcaption>显示空白字符</figcaption></figure></div>
+</div>
+        <footer><a href="#v-return"><small>上一页</small><span>取回更改 · 更改取回规则</span></a><a href="#v-apply"><small>下一页</small><span>查看项目计划 · 撤销</span></a></footer></article><article id="v-apply" data-nav="查看项目计划 · 撤销" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">查看项目计划 · 撤销</h1>
+        <div class="text"><p>要试用部分修复，请选择对应的代码块并检查修改计划。要单独保存提案，请选择整个文件。</p>
+<ol>
+<li><strong>检查编辑内容 → 分开保存…</strong> 保存到单独文件夹需完整文件，不可删除内容。</li>
+<li><strong>查看项目计划…</strong> 核对仓库、分支和提交。检查每一处新增、替换和删除。如果同事也改了相同的行，请停止。请先解决已暂存的Git更改再进行写入。</li>
+<li><strong>我同意所列的变更 → 写入项目</strong> Veil 会在写入前保存加密备份。撤销操作需要访问钥匙串。不会创建提交。检查 Git 变更并运行测试。</li>
+<li><strong>工具 → 加密保险库 → 备份 → 查看撤销</strong> 备份。打开对应仓库以撤销操作。</li>
+</ol>
+<p><strong>通过 Guard 写入</strong> 将本次传输转至 Guard 写入项目</p>
+<p><strong>合并非重叠编辑后再进行审核</strong> 内容已变更。请刷新预览或查看三方合并。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-rules-zh-Hans.png" title="打开图片"><img alt="1–4 · 取回更改 · 更改取回规则" decoding="async" height="1040" loading="lazy" src="../media/veil-rules-zh-Hans.png" width="1120"/></a><figcaption><bdi dir="ltr">1–4</bdi> 取回更改 · 更改取回规则</figcaption></figure></div>
+</div>
+        <footer><a href="#review-changes"><small>上一页</small><span>显示空白字符</span></a><a href="#v-recovery"><small>下一页</small><span>继续会话 · 加密保险库</span></a></footer></article><article id="v-recovery" data-nav="继续会话 · 加密保险库" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">继续会话 · 加密保险库</h1>
+        <div class="text"><p>使用已保存的会话或私密恢复码。重新复制同一分支会生成其他别名。</p>
+<ol>
+<li><strong>工具 → 加密保险库 → 设置 → 自动保存词典</strong> 适用于新工作区文件夹。Veil 会加密该 Mac 上的字典，并在中断后提供恢复功能。导出 ZIP 文件时，请单独保存返回码。</li>
+<li><strong>会话 → 打开</strong> 打开保险箱并选择已保存的副本。不会自动启动代理。</li>
+<li><strong>选择新路径…</strong> 如果路径已更改，请选择仓库并再次在保险箱中复制文件夹。</li>
+<li><strong>恢复… → 选择副本</strong> 选择相同文件并提交。输入私有代码，并选择包含修改的文件夹。</li>
+</ol>
+<p><strong>会话被拒绝。请检查分支、复制和策略。</strong> 检查返回码、分支、提交记录、策略及所选文件。</p>
+<p><strong>删除记录</strong> 工作区、返回码和备份仍可使用。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-vault-zh-Hans.png" title="打开图片"><img alt="1–4 · 管理数据 · Veil 保险库" decoding="async" height="1096" loading="lazy" src="../media/veil-vault-zh-Hans.png" width="1132"/></a><figcaption><bdi dir="ltr">1–4</bdi> 管理数据 · Veil 保险库</figcaption></figure></div>
+</div>
+        <footer><a href="#v-apply"><small>上一页</small><span>查看项目计划 · 撤销</span></a><a href="#v-vault"><small>下一页</small><span>管理数据 · Veil 保险库</span></a></footer></article><article id="v-vault" data-nav="管理数据 · Veil 保险库" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">管理数据 · Veil 保险库</h1>
+        <div class="text"><p>已保存的词典、备份和本地日志。独立运行的 Veil 和 Guard 使用不同的密钥库。</p>
+<ol>
+<li><strong>工具 → 管理数据… → 导出…</strong> 该归档包含未过期的记录。请单独移动原始项目、代理文件夹和编辑内容。过期日期保持不变。显示或复制密钥，然后将其保存到安全位置。</li>
+<li><strong>密钥已保存 → 选择文件夹并导出…</strong> 每个归档都会生成一个新密钥。你需要它来打开归档。将密钥单独保存于归档之外.</li>
+<li><strong>导入… → 选择归档… → 归档密钥 → 验证归档</strong> 导入前验证密钥并查看即将添加的记录。确认导出成功之前，请保留原来的保管库。</li>
+<li><strong>导入</strong> 仅打开您自己的归档文件。导入操作不会修改项目内容，且跳过重复记录。</li>
+</ol>
+<p><strong>清除全部…</strong> 此操作将删除该 Veil 保险库中的所有字典、备份和事件。你将无法继续这些会话，也无法使用这些备份撤销写入操作。共享文件夹和独立的 ZIP 文件将保留。仅在确定要清空整个保险库时输入所显示的词。</p>
+<p><strong>键错误、文件损坏或不兼容的归档格式。</strong> 检查对密钥和归档的访问权限。恢复前请先备份。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-vault-zh-Hans.png" title="打开图片"><img alt="1–4 · 管理数据 · Veil 保险库" decoding="async" height="1096" loading="lazy" src="../media/veil-vault-zh-Hans.png" width="1132"/></a><figcaption><bdi dir="ltr">1–4</bdi> 管理数据 · Veil 保险库</figcaption></figure></div>
+</div>
+        <footer><a href="#v-recovery"><small>上一页</small><span>继续会话 · 加密保险库</span></a><a href="#v-diagnostics"><small>下一页</small><span>健康检查 · 报告</span></a></footer></article><article id="v-diagnostics" data-nav="健康检查 · 报告" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">健康检查 · 报告</h1>
+        <div class="text"><p>开始长时间任务前检查系统状态。若未显示估算值，请先检查令牌计数器，再考虑修改脱敏策略。</p>
+<ol>
+<li><strong>健康检查</strong> 此保险箱检查最多读取一条记录。导出归档以验证所有记录。</li>
+<li><strong>诊断 JSON…</strong> 仅检查结果和数量。不包含路径、文件内容或密钥。</li>
+<li><strong>报告 → 报告内容</strong> 准备副本后打开报告，只选取需要分享的数据。简短说明可选 TXT。</li>
+<li><strong>格式化 · PDF / TXT</strong> 路径、代码和密钥已被排除。导出的文件未加密。</li>
+</ol>
+<p><strong>Veil → 提供反馈…</strong> 请描述问题，避免使用命令、代码或标记。您的反馈将发送给开发者，不会附带任何文件或日志。</p>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-audit-zh-Hans.png" title="打开图片"><img alt="1–4 · 隐私检查 · 跳过原因" decoding="async" height="1440" loading="lazy" src="../media/veil-audit-zh-Hans.png" width="1680"/></a><figcaption><bdi dir="ltr">1–4</bdi> 隐私检查 · 跳过原因</figcaption></figure></div>
+</div>
+        <footer><a href="#v-vault"><small>上一页</small><span>管理数据 · Veil 保险库</span></a><a href="#v-updates"><small>下一页</small><span>应用完整性 · Veil 更新</span></a></footer></article><article id="v-updates" data-nav="应用完整性 · Veil 更新" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">应用完整性 · Veil 更新</h1>
+        <div class="text"><p>如果旧版 Veil 无法更新，请手动安装一次最新版。先保存字典并退出 Veil，然后替换“应用程序”中的应用。重新打开并检查版本。</p>
+<p>更新前保存词典并关闭项目。请使用与已安装版本对应的检查。</p>
+<ol>
+<li><strong>Veil → 安全与隐私 → 本地验证</strong> 该版本发布后才会提供报告。有效签名并不能保证隐私性。</li>
+<li><strong>与 GitHub 对比</strong> GitHub 请求版本标签。本 Mac 上将对比校验和。</li>
+<li><strong>检查更新…</strong> Veil仅在未打开任何项目时重启。更新检查不会将文件或字典发送至GitHub。</li>
+</ol>
+<p>校验和不一致。请停止共享项目并重新安装签名版本。</p>
+<p><strong>离线模式</strong> 网络检查和反馈传输已暂停。您仍可本地验证签名。仅本应用会断开连接。代理、浏览器、系统服务及其他应用仍可正常连接。</p>
+<div class="screens"><figure data-steps="1–3"><a class="shot" href="../media/veil-privacy-zh-Hans.png" title="打开图片"><img alt="1–3 · 离线模式" decoding="async" height="1112" loading="lazy" src="../media/veil-privacy-zh-Hans.png" width="1180"/></a><figcaption><bdi dir="ltr">1–3</bdi> 离线模式</figcaption></figure></div>
+</div>
+        <footer><a href="#v-diagnostics"><small>上一页</small><span>健康检查 · 报告</span></a><a href="#connected"><small>下一页</small><span>使用 Guard 保护会话</span></a></footer></article><article id="connected" data-nav="使用 Guard 保护会话" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">使用 Guard 保护会话</h1>
+        <div class="text"><ol>
+<li>在相同的 macOS 用户环境下打开两个兼容版本的应用程序。在源代码仓库外部准备掩码副本。</li>
+<li>选择 <strong>使用 Guard 保护此会话</strong>。等待确认，并在 Agent Pulse 中匹配会话 ID。在依赖恢复之前，请检查实际的快照状态。</li>
+<li>对于一次 <a class="picture" href="../media/veil-guard-zh-Hans.png">handoff</a>，请先保存其他活动字典。选择 <strong>Transfer to Guard</strong>。接收应用将重用该副本及其别名。请再次检查您的选择。写入权限不会转移。</li>
+<li>在批准写入操作前，请检查 Guard 中的变更情况。请核实路径，并在保存前进行备份。如果空间不足或原始文件已发生更改，请停止操作并重新评估。</li>
+</ol>
+<div class="screens"><figure data-steps="1–4"><a class="shot" href="../media/veil-guard-zh-Hans.png" title="打开图片"><img alt="1–4 · 使用 Guard 保护会话" decoding="async" height="1592" loading="lazy" src="../media/veil-guard-zh-Hans.png" width="2360"/></a><figcaption><bdi dir="ltr">1–4</bdi> 使用 Guard 保护会话</figcaption></figure></div>
+</div>
+        <footer><a href="#v-updates"><small>上一页</small><span>应用完整性 · Veil 更新</span></a><a href="#recovery"><small>下一页</small><span>断开后继续</span></a></footer></article><article id="recovery" data-nav="断开后继续" data-category="guides">
+        <div class="crumb"><span>操作指南</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">断开后继续</h1>
+        <div class="text"><p>使用 <strong>Health Check</strong> 在执行长时间任务前检查 Git、本地策略、分词器和恢复情况。在 <strong>工具 → 隐私策略 → 高级隐私</strong> 中选择名称的分配方式。新建准备流程将生成新的别名。重新打开现有会话以保留其词典。</p>
+<p>在 <strong>工具 → 管理数据…</strong> 中，导出保险箱并单独保存密钥。导出归档文件后进行验证，再清除数据。如果会话被中断，请重新打开会话凭证，并检查提交记录和工作区，再导入编辑内容。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-vault-zh-Hans.png" title="打开图片"><img alt="管理数据 · Veil 保险库" decoding="async" height="1096" loading="lazy" src="../media/veil-vault-zh-Hans.png" width="1132"/></a><figcaption>管理数据 · Veil 保险库</figcaption></figure></div>
+</div>
+        <footer><a href="#connected"><small>上一页</small><span>使用 Guard 保护会话</span></a><a href="#shortcuts"><small>下一页</small><span>快捷键与偏好设置</span></a></footer></article><article id="shortcuts" data-nav="快捷键与偏好设置" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">快捷键与偏好设置</h1>
+        <div class="text"><p>在应用中使用这些快捷键前，请先关闭对话框。搜索范围为当前列表。</p>
+<ul>
+<li><code>⌘O</code> · 选择仓库</li>
+<li><code>⌘K</code> · 查找命令</li>
+<li><code>⌘F</code> · 搜索</li>
+</ul>
+<h3 id="shortcuts--1">主题</h3>
+<p>系统 · 浅色 · 深色 · MIL</p>
+<h3 id="shortcuts--2">Veil → 检查更新…</h3>
+<p>更新前请完成正在执行的任务并保存工作。从“应用程序”重新打开应用并检查版本。</p>
+<h3 id="shortcuts--3">Veil → 提供反馈…</h3>
+<p>请说明版本、操作步骤和预期结果。发送前移除私人路径、密钥和项目内容。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-home-zh-Hans.png" title="打开图片"><img alt="Veil" decoding="async" height="1592" loading="lazy" src="../media/veil-home-zh-Hans.png" width="2360"/></a><figcaption>Veil</figcaption></figure></div>
+</div>
+        <footer><a href="#recovery"><small>上一页</small><span>断开后继续</span></a><a href="#accessibility"><small>下一页</small><span>辅助功能</span></a></footer></article><article id="accessibility" data-nav="辅助功能" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">辅助功能</h1>
+        <div class="text"><p><strong>主题 → 辅助功能</strong> · 选择色觉配置或单色模式。开启形状并提高对比度。每个应用可独立设置。</p>
+<p><strong>调色板</strong></p>
+<ul>
+<li>
+<p>红色盲</p>
+</li>
+<li>
+<p>绿色盲</p>
+</li>
+<li>
+<p>蓝色盲</p>
+</li>
+<li>
+<p>单色</p>
+</li>
+<li>
+<p>使用形状和图案</p>
+</li>
+<li>
+<p>增强对比度</p>
+</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-accessibility-zh-Hans.png" title="打开图片"><img alt="辅助功能" decoding="async" height="820" loading="lazy" src="../media/veil-accessibility-zh-Hans.png" width="1100"/></a><figcaption>辅助功能</figcaption></figure></div>
+</div>
+        <footer><a href="#shortcuts"><small>上一页</small><span>快捷键与偏好设置</span></a><a href="#terminal"><small>下一页</small><span>终端和MCP</span></a></footer></article><article id="terminal" data-nav="终端和MCP" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">终端和MCP</h1>
+        <div class="text"><p>从提取的 Moonpost 文件夹中，创建 demo 分支后，运行这些本地检查。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+"$veil" connected
+"$veil" mcp-config
+</code></pre></div>
+<p>CLI 示例使用内置规则并匹配三个文件。截图中的第四个匹配项来自添加名称 <code>Moonpost</code>。</p>
+<p>使用 <code>"$veil" --help</code> 可以选择作用范围、查看加密包、审核提案、提交报告以及数据恢复。命令行界面（CLI）会单独保存会话记录，与应用程序的记录分开。基本的 MCP 配置不会授予对任意文件夹的访问权限。</p>
+<p>在 Guard 中打开 <strong>设置 → 健康检查 → 配置 MCP</strong>，为同一客户端分别配置 Guard 和 Veil。重启客户端，检查 <code>guard_status</code> 和 <code>veil_status</code>。要进行受保护的交接，请在两个服务器上启用 <strong>已保护任务需审批</strong>，重启客户端并检查 <code>guard_preflight</code> 和 <code>veil_connected</code>。</p>
+<p>对于 Antigravity、Claude Code、Gemini CLI 或 Kiro，执行 <code>veil run</code> 会创建一次性的交接。在批准前，请检查代码、接收方、掩码任务和文件。未响应的提示将在 120 秒后过期。可取消意外请求。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-prompt-zh-Hans.png" title="打开图片"><img alt="提示 · Codex CLI" decoding="async" height="1040" loading="lazy" src="../media/veil-prompt-zh-Hans.png" width="1120"/></a><figcaption>提示 · Codex CLI</figcaption></figure></div>
+</div>
+        <footer><a href="#accessibility"><small>上一页</small><span>辅助功能</span></a><a href="#cli-reference"><small>下一页</small><span>CLI 参考</span></a></footer></article><article id="cli-reference" data-nav="CLI 参考" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">CLI 参考</h1>
+        <div class="text"><p>在终端中运行示例。请将大写占位符换成实际值，包含空格的路径要用引号括起来。</p>
+<p>请在 Moonpost 仓库中运行命令。使用本地分支和相对路径。请勿分享回执、ID 或差异内容。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" --version
+"$veil" branches "$PWD"
+"$veil" files "$PWD" flight/reserve
+"$veil" --ultra preview "$PWD" flight/reserve Reserve.swift
+printf '%s' 'demo@example.invalid' | "$veil" scan
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--version</code> · <code>--help</code></td>
+<td>检查已安装的版本和支持的参数。</td>
+</tr>
+<tr>
+<td><code>scan</code></td>
+<td>从标准输入扫描最多 12,000 个 UTF-8 字节。</td>
+</tr>
+<tr>
+<td><code>audit FOLDER [LOCAL_BRANCH]</code></td>
+<td>检查文件夹或分支提交。即使成功也要查看跳过的项目。</td>
+</tr>
+<tr>
+<td><code>branches REPO</code> · <code>files REPO BRANCH</code></td>
+<td>列出分支及其提交，或查看文件是否可选。</td>
+</tr>
+<tr>
+<td><code>scope REPO BRANCH ROOT FILE...</code></td>
+<td>估算所选范围内的依赖关系。</td>
+</tr>
+<tr>
+<td><code>preview REPO BRANCH FILE...</code></td>
+<td>检查脱敏内容并比较令牌数。</td>
+</tr>
+<tr>
+<td><code>privacy REPO BRANCH FILE...</code></td>
+<td>查看风险摘要。请手动检查文件。</td>
+</tr>
+<tr>
+<td><code>report pdf NEW_FILE REPO BRANCH FILE...</code> · <code>report txt NEW_FILE REPO BRANCH FILE...</code></td>
+<td>将摘要保存到新文件。</td>
+</tr>
+<tr>
+<td><code>export REPO BRANCH PARENT FILE...</code> · <code>pack REPO BRANCH PARENT FILE...</code></td>
+<td>创建工作文件夹或未加密的 ZIP 文件。请单独保管回执。</td>
+</tr>
+<tr>
+<td><code>connected</code> · <code>run REPO BRANCH [FILE...]</code></td>
+<td>检查 Guard，再通过标准输入提交任务。批准后会直接启动 Codex。其他受支持的客户端使用一次性代码。</td>
+</tr>
+<tr>
+<td><code>check REPO BRANCH RECEIPT KIND FILE...</code></td>
+<td>本地检查需要批准，并且可能会执行项目代码。</td>
+</tr>
+<tr>
+<td><code>undo REPO BACKUP_ID</code></td>
+<td>先预览撤销操作。确认后会写入更改。</td>
+</tr>
+<tr>
+<td><code>sample PARENT WIDTH HEIGHT</code></td>
+<td>生成测试文件。</td>
+</tr>
+<tr>
+<td><code>--consent diagnostics</code></td>
+<td>经同意后显示汇总的诊断信息。</td>
+</tr>
+<tr>
+<td><code>mcp-config</code></td>
+<td>输出客户端配置。修改后重启客户端。</td>
+</tr>
+<tr>
+<td><code>mcp</code> · <code>mcp REPO BRANCH FILE...</code> · <code>--workflow mcp</code></td>
+<td>通过标准输入和输出运行的本地服务器。按 Control-D 结束手动测试。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>KIND</strong> · <code>typecheck</code>, <code>swiftTest</code>, <code>swiftBuild</code>.</p>
+<p>审计成功后会生成报告。请检查 <code>flagged</code>, <code>skipped</code>, <code>truncated</code>, <code>detailsOmitted</code>。可对比文件夹和分支，查找本地更改。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">"$veil" audit "$PWD"
+"$veil" audit "$PWD" flight/reserve
+"$veil" --ultra privacy "$PWD" flight/reserve Reserve.swift
+</code></pre></div>
+<h3 id="cli-reference--1">RECEIPT · WORKSPACE</h3>
+<p>请将选项放在命令之前。导出后应使用相同的提交、文件、设置和私密回执。如果计划有变，请重新审核。切勿自动批准。</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>review REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>restore REPO BRANCH RECEIPT WORKSPACE PARENT FILE...</code></td>
+<td>检查更改或单独保存恢复后的文件。</td>
+</tr>
+<tr>
+<td><code>plan REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>apply REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>阅读计划。只批准已核对的哈希值。应用计划会修改原件。</td>
+</tr>
+<tr>
+<td><code>prompt REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>codex REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>从标准输入读取任务。发送给 Codex 前请先预览。</td>
+</tr>
+<tr>
+<td><code>reply REPO BRANCH RECEIPT WORKSPACE FILE...</code></td>
+<td>为从标准输入读取的回复恢复原名。</td>
+</tr>
+<tr>
+<td><code>archive REPO BRANCH RECEIPT WORKSPACE FILE...</code> · <code>list</code> · <code>resume SESSION_ID</code> · <code>reconnect SESSION_ID</code> · <code>revoke SESSION_ID</code></td>
+<td>保存、列出、恢复会话或将会话移交审查。撤销权限后将无法恢复会话。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cli-reference--2">选项</h3>
+<p><code>veil [OPTIONS] COMMAND [ARGS...]</code></p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>policy JSON</code> · <code>--policy JSON</code></td>
+<td>在整个会话中使用相同的策略。</td>
+</tr>
+<tr>
+<td><code>--ultra</code> · <code>--agent NAME</code></td>
+<td>使用短别名，或为每个接收方生成独立副本。</td>
+</tr>
+<tr>
+<td><code>--compiler</code> · <code>--stub PATH</code></td>
+<td>要求编译器检查，或指定固定的依赖项桩。</td>
+</tr>
+<tr>
+<td><code>--decisions JSON</code></td>
+<td>在本地指定文件和命名处理方式。</td>
+</tr>
+<tr>
+<td><code>--pick PATH</code> · <code>--hunk PATH INDEX</code> · <code>--merge</code></td>
+<td>按路径或从零开始的编号选择更改。只合并互不重叠的修改。</td>
+</tr>
+<tr>
+<td><code>--approve DIGEST</code></td>
+<td>将批准操作与显示的哈希值绑定。</td>
+</tr>
+<tr>
+<td><code>--codex PATH</code></td>
+<td>受信任的本地 Codex 可执行文件。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>NAME</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>, <code>cursor</code>, <code>local</code>, <code>other</code>. <strong>run</strong> · <code>codex</code>, <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<h3 id="cli-reference--3">示例 · --policy</h3>
+<p>将 JSON 文件保存在项目之外，并指定其路径。设备策略可能施加更严格的限制。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-json">{
+  "version": 1,
+  "level": "strict",
+  "forbidden": ["Moonpost"],
+  "retentionDays": 7,
+  "permitModel": false,
+  "requireCompiler": false,
+  "maxFiles": 40
+}
+</code></pre></div>
+<div class="screens"><figure><a class="shot" href="../media/cli.png" title="打开图片"><img alt="veil --help" decoding="async" height="1618" loading="lazy" src="../media/cli.png" width="2340"/></a><figcaption>veil --help</figcaption></figure></div>
+</div>
+        <footer><a href="#terminal"><small>上一页</small><span>终端和MCP</span></a><a href="#mcp-tools"><small>下一页</small><span>MCP 工具</span></a></footer></article><article id="mcp-tools" data-nav="MCP 工具" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">MCP 工具</h1>
+        <div class="text"><p>客户端可能会转发结果。请勿在参数中填写机密信息。</p>
+<p>输出客户端配置。修改后重启客户端。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">veil="/Applications/Veil.app/Contents/MacOS/veil"
+"$veil" mcp-config
+</code></pre></div>
+<h3 id="mcp-tools--1">Codex · TOML</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">[mcp_servers.veil]
+command = "/Applications/Veil.app/Contents/MacOS/veil"
+args = ["mcp"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>访问权限</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_status</code></td>
+<td>查看访问级别和版本。</td>
+</tr>
+<tr>
+<td><code>veil_scan {"text":"demo@example.invalid"}</code></td>
+<td>扫描传入的文本，最多 12,000 个 UTF-8 字节。客户端已能看到该文本。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--2">veil_privacy</h3>
+<p>启动时固定选择范围。更改文件选择需重启服务器。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["mcp", "/absolute/path/to/Moonpost", "flight/reserve", "Reserve.swift"]
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_privacy</code></td>
+<td>查看风险摘要。请手动检查文件。</td>
+</tr>
+<tr>
+<td><code>veil_report {"format":"txt"}</code> · <code>veil_report {"format":"pdf"}</code></td>
+<td>文本或以 Base64 编码的 PDF。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--3">--share-masked</h3>
+<p>仅在检查内容并设置 <code>"permitModel": true</code> 后允许读取脱敏内容。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-text">veil --policy JSON --share-masked mcp REPO BRANCH FILE...
+</code></pre></div>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_files</code> · <code>veil_read {"id":"1"}</code></td>
+<td>列出别名，按 ID 读取。要继续读取，请将 <code>nextOffset</code> 作为 <code>offset</code> 传入。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mcp-tools--4">--workflow</h3>
+<div class="snippet"><pre dir="ltr"><code class="language-toml">args = ["--workflow", "mcp"]
+</code></pre></div>
+<p><code>mode</code> · <code>standard</code>, <code>ultra</code>. <code>veil_accept</code> · <code>claude</code>, <code>gemini</code>, <code>antigravity</code>, <code>kiro</code>.</p>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>MCP</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>veil_connected</code></td>
+<td>检查与 Guard 的连接。</td>
+</tr>
+<tr>
+<td><code>veil_accept {"agent":"kiro","code":"CODE"}</code> · <code>veil_start {"task":"Review 0.05","mode":"ultra"}</code></td>
+<td>在三分钟内接受移交，或从不含机密信息的任务开始。请在本机确认。</td>
+</tr>
+<tr>
+<td><code>veil_files</code> · <code>veil_read {"id":"1"}</code></td>
+<td>列出别名，按 ID 读取。要继续读取，请将 <code>nextOffset</code> 作为 <code>offset</code> 传入。</td>
+</tr>
+<tr>
+<td><code>veil_submit {"id":"1","text":"MASKED_FILE_TEXT"}</code></td>
+<td>将完整的脱敏文件提交到内存。</td>
+</tr>
+<tr>
+<td><code>veil_report {"format":"txt"}</code> · <code>veil_report {"format":"pdf"}</code></td>
+<td>文本或以 Base64 编码的 PDF。</td>
+</tr>
+<tr>
+<td><code>veil_review</code> · <code>veil_end</code></td>
+<td>送审但不应用，或放弃待处理的更改。</td>
+</tr>
+</tbody>
+</table></div>
+<p>通过 <code>veil_start</code> 或 <code>veil_accept</code> 启动。在审核之前保持同一服务器运行。闲置 15 分钟后需重新确认访问权限。进程崩溃会导致内存中的更改丢失。如果 Guard 重启，请检查快照并新建会话。</p>
+<p>这些设置只适用于此服务器。请单独检查客户端的其他文件和 Shell 权限。</p>
+<h3 id="mcp-tools--5">找不到工具时</h3>
+<p>在现有配置项中替换参数，无需添加第二台服务器。重启客户端并查看工具列表。更新后检查可执行文件路径。若要断开连接，移除该配置项并重启客户端。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-guard-zh-Hans.png" title="打开图片"><img alt="使用 Guard 保护会话" decoding="async" height="1592" loading="lazy" src="../media/veil-guard-zh-Hans.png" width="2360"/></a><figcaption>使用 Guard 保护会话</figcaption></figure></div>
+</div>
+        <footer><a href="#cli-reference"><small>上一页</small><span>CLI 参考</span></a><a href="#offline"><small>下一页</small><span>离线模式</span></a></footer></article><article id="offline" data-nav="离线模式" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">离线模式</h1>
+        <div class="text"><p>打开 <strong>Veil → 安全与隐私</strong> 可查看 Mac 上保留了哪些信息、应用连接时的时机，以及如何检查已安装的版本。开启 <strong>离线模式</strong> 可暂停更新检查、下载、远程完整性验证和反馈功能。不过仍可验证本地签名。拥有访问原始项目权限的代理仍可读取该项目。</p>
+<p>在每个应用中单独启用它。它不会隔离其他代理、浏览器或系统服务。如需接收更新，请将其关闭。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-privacy-zh-Hans.png" title="打开图片"><img alt="离线模式" decoding="async" height="1112" loading="lazy" src="../media/veil-privacy-zh-Hans.png" width="1180"/></a><figcaption>离线模式</figcaption></figure></div>
+</div>
+        <footer><a href="#mcp-tools"><small>上一页</small><span>MCP 工具</span></a><a href="#cancel"><small>下一页</small><span>控制正在运行的任务</span></a></footer></article><article id="cancel" data-nav="控制正在运行的任务" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">控制正在运行的任务</h1>
+        <div class="text"><ul>
+<li>读取仓库、扫描私有信息并准备副本时，会显示当前步骤、加载指示器及已用时。可按取消或按 Esc 退出待审状态。延迟的结果无法重新打开已关闭的面板，也无法覆盖更新的选择。</li>
+<li>CLI 和 MCP 的审查窗口会显示剩余时间。Veil 在未获得批准或其 MCP 客户端断开连接后 120 秒内会拒绝掩码上下文请求。</li>
+<li>停止代理后，请等待其进程完全退出再重新使用该文件夹。在启动另一个受保护运行前，请检查 Guard 的连接状态。</li>
+</ul>
+<div class="screens"><figure><a class="shot" href="../media/veil-vault-zh-Hans.png" title="打开图片"><img alt="管理数据 · Veil 保险库" decoding="async" height="1096" loading="lazy" src="../media/veil-vault-zh-Hans.png" width="1132"/></a><figcaption>管理数据 · Veil 保险库</figcaption></figure></div>
+</div>
+        <footer><a href="#offline"><small>上一页</small><span>离线模式</span></a><a href="#release"><small>下一页</small><span>版本说明</span></a></footer></article><article id="release" data-nav="版本说明" data-category="reference">
+        <div class="crumb"><span>参考资料</span><span>/</span><bdi>0.25.1</bdi></div>
+        <h1 tabindex="-1">版本说明</h1>
+        <div class="text"><p><a href="https://github.com/Suteki/veil/releases/tag/v0.25.1">版本说明 · v0.25.1</a></p>
+<p><a href="#v-recipients">按智能体 · 比较智能体</a> · 刷新两个副本，选择两个智能体，筛选不同的编辑或仅一方修改过的文件。检查还原的名称并显示空白字符。副本缺失时无法判断是否有更改。比较为只读操作。返回所选副本，重新检查编辑，在项目计划中逐项确认更改。</p>
+<h3 id="release--1">安装</h3>
+<p>使用带有数字签名的 DMG 文件在 Apple 芯片（Apple silicon）上运行 macOS 14 或更高版本。该应用还使用 DMG 文件实现自动更新。ZIP 文件中包含适用于手动安装的相同应用。要验证磁盘镜像，请将 <code>SHA256SUMS</code> 文件下载到同一文件夹中，并在此文件夹中运行以下命令。</p>
+<div class="snippet"><pre dir="ltr"><code class="language-sh">grep '  Veil-0.25.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+</code></pre></div>
+<p>扫描无法 100% 保证隐私安全。分享前，请亲自检查脱敏后的代码和任务说明。</p>
+<div class="screens"><figure><a class="shot" href="../media/veil-proposals-zh-Hans.png" title="打开图片"><img alt="比较智能体" decoding="async" height="1420" loading="lazy" src="../media/veil-proposals-zh-Hans.png" width="2080"/></a><figcaption>比较智能体</figcaption></figure></div>
+</div>
+        <footer><a href="#cancel"><small>上一页</small><span>控制正在运行的任务</span></a><span></span></footer></article></main>
+<aside><section><h2 id="toc-title" data-here="本页内容" data-tasks="常用操作">常用操作</h2><div id="toc"><a href="#install">从一次隐私检查开始</a><a href="#moonpost-git">Moonpost · Git</a><a href="#connected">使用 Guard 保护会话</a><a href="#terminal">终端和MCP</a><a href="#limits">限制与恢复</a></div></section>
+<section class="quick">
+<a href="https://github.com/Suteki/veil/releases/tag/v0.25.1"><svg class="i download" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>下载 Mac 版</a>
+<a href="#release"><svg class="i file" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3H5v18h14V9l-6-6v6h6M9 13h6m-6 4h4"/></svg>版本说明</a>
+<button class="print"><svg class="i print" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6ZM18 12h1"/></svg>打印手册</button>
+</section>
+<section class="quick"><h2>相关指南</h2><a class="pair" href="https://suteki.github.io/ai-integrity-guard/0.25.1/zh-Hans/#connected"><img src="../../guard.png" alt="" width="26" height="26"><bdi>AI Integrity Guard</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a><a class="pair" href="https://github.com/Suteki/gatecheck"><img src="../../gatecheck.png" alt="" width="26" height="26"><bdi>GateCheck</bdi><svg class="i external" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6m0-6L9 15M10 5H4v15h15v-6"/></svg></a></section></aside>
+</div>
+<dialog id="searchbox" aria-label="搜索手册"><div class="query"><svg class="i search" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 17l5 5M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0Z"/></svg>
+<input type="search" id="query" placeholder="搜索手册" aria-label="搜索手册" autocomplete="off" spellcheck="false" maxlength="120" aria-controls="hits">
+<button data-close aria-label="关闭"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button></div>
+<div id="hits"></div><span id="count" role="status" class="sr"></span></dialog>
+<dialog id="viewer" aria-label="打开图片"><button data-close aria-label="关闭"><svg class="i close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19L19 5"/></svg></button><img alt=""></dialog>
+<template id="copy"><svg class="i copy" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8h12v13H8zM4 16V3h12"/></svg><svg class="i check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg></template>
+</body></html>
