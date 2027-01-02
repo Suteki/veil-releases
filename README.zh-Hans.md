@@ -1,12 +1,12 @@
 # Veil
 
-[![版本 0.25.0](badges/zh-Hans/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![测试 179 项通过](badges/zh-Hans/tests.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![版本 0.25.1](badges/zh-Hans/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![测试 182 项通过](badges/zh-Hans/tests.svg)](#安全与透明度) [![已跳过 5](badges/zh-Hans/skips.svg)](#安全与透明度) [![安全与隐私 8/8](badges/zh-Hans/checks.svg)](#安全与透明度) [![macOS 已公证](badges/zh-Hans/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![报告 已签名](badges/zh-Hans/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [开发者检查与版本历史](#安全与透明度)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · **简体中文** · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[使用手册](https://suteki.github.io/veil/0.25.0/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/veil/releases) · [发行说明 · 0.25.0](NOTES.zh-Hans.md)
+**[使用手册](https://suteki.github.io/veil/0.25.1/zh-Hans/)** · [下载 Mac 版](https://github.com/Suteki/veil/releases) · [发行说明 · 0.25.1](NOTES.zh-Hans.md)
 
 **Veil** 是一款 macOS 应用，可隐藏项目中的内部名称，让你只与 AI 智能体共享它需要的代码。
 
@@ -36,6 +36,14 @@ Moonpost 的所有数据均为虚构，包括会话和卡片 ID。
 - 添加私有术语，如产品名称。打开一个发现项以本地审核。检查被跳过的文件，并在扫描未发现任何问题时仍进行限制。
 - 导出选定部分或摘要为 PDF 或 TXT 报告。在分享前请务必阅读报告。完成检查并不表示项目是安全的。
 
+**隐私检查 → 项目排除项 → 使用 .gitignore 规则**
+
+规则也适用于子文件夹和 Git 已跟踪的文件。取消勾选即可同时检查这些文件。
+
+![项目排除项](media/veil-exclusions-zh-Hans.png)
+
+`veil --no-gitignore audit ./`
+
 ![添加 Moonpost 后标记了四个文件](media/veil-audit-zh-Hans.png)
 
 ## 分享代码供审查
@@ -62,6 +70,7 @@ Moonpost 的所有数据均为虚构，包括会话和卡片 ID。
 
 | 版本 | 构建号 | 测试 · 项通过 | 已跳过 | 安全与隐私 | 报告 |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Moonpost 的所有数据均为虚构，包括会话和卡片 ID。
 
 ### 验证安装程序
 
-下载同一版本的 DMG 和 `veil-privacy-0.25.0.zip`。将 ZIP 解压至空文件夹，并将 DMG 放入其中。通过另一个可信渠道核对公钥指纹。在“终端”中进入该文件夹运行以下命令。如有任何检查失败，请停止操作。
+下载同一版本的 DMG 和 `veil-privacy-0.25.1.zip`。将 ZIP 解压至空文件夹，并将 DMG 放入其中。通过另一个可信渠道核对公钥指纹。在“终端”中进入该文件夹运行以下命令。如有任何检查失败，请停止操作。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

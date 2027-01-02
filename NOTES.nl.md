@@ -1,24 +1,23 @@
-# Veil 0.25.0
+# Veil 0.25.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/veil/0.25.0/nl/)** · [README](README.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/veil/0.25.1/nl/)** · [README](README.nl.md)
 
 Veil bereedt een kopie van geselecteerde Swift- en TypeScript-bestanden uit een Git-commit. Geef de agent de gecodeerde kopie, en bekijk daarna de bewerkingen met de oorspronkelijke namen hersteld.
 
-## Nieuw in 0.25.0
+## Nieuw in 0.25.1
 
-- **Categorieën** · **Projectuitsluitingen** → **Toepassen en scannen** · Eén regel per regel tekst. Uitsluitingen worden op deze Mac bewaard voor de gekozen map en de bijbehorende branches. Een code zoals F00001 vervangt het bestandspad in het rapport. Zoek de code in deze scan. Codes kunnen bij een nieuwe scan veranderen.
-- Deel alleen de gecontroleerde kopie met de agent. Bevestig de bescherming door Guard apart voor elke sessie. Herstart de client na de update of verbind MCP opnieuw.
-- **Hulpmiddelen → Agenten vergelijken** · Vernieuw beide kopieën, kies twee agents en filter op verschillende bewerkingen of bestanden die slechts één agent heeft gewijzigd. Bekijk de herstelde namen en toon witruimte. Een ontbrekende kopie zegt niets over wijzigingen. De vergelijking is alleen-lezen. Ga terug naar de gekozen kopie, controleer de bewerkingen opnieuw en bevestig afzonderlijke wijzigingen in het projectplan.
+- **Privacycontrole → Projectuitsluitingen → .gitignore-regels gebruiken** · De regels gelden ook voor submappen en bestanden die Git bijhoudt. Schakel deze optie uit om ook die bestanden te controleren.
+- CLI · `veil --no-gitignore audit ./`
 
 Vindt een oudere versie deze update niet? Bewaar je woordenboeken en stop Veil. Download de DMG van deze versie, vervang Veil eenmalig in Apps en open de app opnieuw. Gebruik daarna de ingebouwde updater.
 
 ## Beveiligings- en privacycontroles
 
-**Tests** · 179 geslaagd · 5 overgeslagen
+**Tests** · 182 geslaagd · 5 overgeslagen
 
-**Beveiliging en privacy** · 8/8 · `veil-privacy-0.25.0.zip`
+**Beveiliging en privacy** · 8/8 · `veil-privacy-0.25.1.zip`
 
 ## Kies wat je deelt
 
@@ -46,7 +45,7 @@ De interface, waarschuwingen, rapportages, gidsen en Moonpost-demos zijn beschik
 Gebruik de gesigneerde DMG op Apple silicon met macOS 14 of nieuwer. De app gebruikt de DMG ook voor automatische updates. De ZIP bevat dezelfde app voor handmatige installatie. Om de disk image te controleren, download `SHA256SUMS` in dezelfde map en voer dan deze opdracht uit in die map.
 
 ```sh
-grep '  Veil-0.25.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.25.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 Geen enkele scan garandeert 100% privacy. Controleer zelf de gemaskeerde code en de opdracht voordat je ze deelt.

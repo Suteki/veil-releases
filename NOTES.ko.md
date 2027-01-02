@@ -1,24 +1,23 @@
-# Veil 0.25.0
+# Veil 0.25.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · **한국어** · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[사용 설명서](https://suteki.github.io/veil/0.25.0/ko/)** · [README](README.ko.md)
+**[사용 설명서](https://suteki.github.io/veil/0.25.1/ko/)** · [README](README.ko.md)
 
 Veil는 하나의 Git 커밋에서 선택한 Swift 및 TypeScript 파일의 복사본을 준비합니다. 에이전트에게 마스크된 복사본을 제공한 후, 원래 파일 이름을 복원하여 수정 내용을 검토합니다.
 
-## 0.25.0 변경 사항
+## 0.25.1 변경 사항
 
-- **카테고리** · **프로젝트 제외 항목** → **적용 및 검사** · 한 줄에 규칙 하나를 입력하세요. 선택한 폴더와 브랜치에 대한 제외 항목은 이 Mac에 저장됩니다. 보고서에서는 파일 경로 대신 F00001 같은 코드를 사용합니다. 이번 검사에서 코드를 검색하세요. 다시 검사하면 코드가 달라질 수 있습니다.
-- 검토한 사본만 에이전트에 전달하세요. 세션마다 Guard 보호를 별도로 승인하세요. 업데이트 후 클라이언트를 다시 시작하거나 MCP에 다시 연결하세요.
-- **도구 → 에이전트 비교** · 두 복사본을 새로 고치고 에이전트 두 개를 선택하세요. 서로 다른 편집이나 한쪽만 변경한 파일을 필터링하세요. 복원된 이름을 확인하고 공백을 표시하세요. 복사본이 없으면 변경 여부를 판단할 수 없습니다. 비교는 읽기 전용입니다. 선택한 복사본으로 돌아가 편집을 다시 확인하고 프로젝트 계획에서 개별 변경을 승인하세요.
+- **개인정보 보호 검사 → 프로젝트 제외 항목 → .gitignore 규칙 적용** · 하위 폴더와 Git이 추적 중인 파일에도 적용됩니다. 해당 파일도 검사하려면 이 옵션을 해제하세요.
+- CLI · `veil --no-gitignore audit ./`
 
 이전 버전에서 업데이트를 찾지 못하면 사전을 저장하고 Veil을 종료하세요. 이번 릴리스의 DMG를 내려받아 응용 프로그램 폴더의 Veil을 교체하고 다시 여세요. 다음부터는 앱 내 업데이트를 이용하세요.
 
 ## 보안 및 개인정보 보호 검사
 
-**테스트** · 179 개 통과 · 5 건너뜀
+**테스트** · 182 개 통과 · 5 건너뜀
 
-**보안 및 개인정보 보호** · 8/8 · `veil-privacy-0.25.0.zip`
+**보안 및 개인정보 보호** · 8/8 · `veil-privacy-0.25.1.zip`
 
 ## 공유할 내용을 선택하세요
 
@@ -46,7 +45,7 @@ Veil는 하나의 Git 커밋에서 선택한 Swift 및 TypeScript 파일의 복�
 Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명된 DMG를 사용하세요. 자동 업데이트에도 DMG가 사용됩니다. 수동 설치용 ZIP에는 동일한 앱이 들어 있습니다. 디스크 이미지를 확인하려면 같은 폴더에 `SHA256SUMS`를 내려받고 해당 폴더에서 다음 명령을 실행하세요.
 
 ```sh
-grep '  Veil-0.25.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.25.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 어떤 검사도 개인정보 보호를 100% 보장할 수 없습니다. 공유하기 전에 마스킹된 코드와 작업 내용을 직접 확인하세요.

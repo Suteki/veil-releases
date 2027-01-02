@@ -1,24 +1,23 @@
-# Veil 0.25.0
+# Veil 0.25.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · **繁體中文** · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[使用手冊](https://suteki.github.io/veil/0.25.0/zh-Hant/)** · [README](README.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/veil/0.25.1/zh-Hant/)** · [README](README.zh-Hant.md)
 
 Veil 會為選取的 Swift 與 TypeScript 檔案從一個 Git 提交中製作一份複製檔。將遮罩後的複製檔提供給代理，然後以原始檔名恢復的方式審查其編輯內容。
 
-## 0.25.0 更新內容
+## 0.25.1 更新內容
 
-- **類別** · **專案排除項目** → **套用並掃描** · 每行一條規則。所選檔案夾及其分支的排除項目會儲存在這部 Mac 上。 報告會以 F00001 等代碼取代檔案路徑。請在本次掃描中搜尋代碼。重新掃描後代碼可能改變。
-- 只將已檢查的副本交給代理程式。請為每個工作階段個別確認啟用 Guard 保護。 更新後，請重新啟動用戶端或重新連接 MCP。
-- **工具 → 比較代理程式** · 重新整理兩份副本，選取兩個代理程式，篩選相異的編輯或僅一方修改過的檔案。檢查還原的名稱並顯示空白字元。缺少副本時無法判斷是否有變更。比較為唯讀操作。返回選取的副本，再次檢查編輯，並在專案計畫中逐項確認變更。
+- **隱私權檢查 → 專案排除項目 → 使用 .gitignore 規則** · 規則也適用於子資料夾和 Git 已追蹤的檔案。取消勾選即可一併檢查這些檔案。
+- CLI · `veil --no-gitignore audit ./`
 
 若舊版找不到此次更新，請儲存字典並結束 Veil。下載此版本的 DMG，取代「應用程式」中的 Veil 並重新開啟。往後可使用 App 內建的更新功能。
 
 ## 安全性與隱私權檢查
 
-**測試** · 179 項通過 · 5 已略過
+**測試** · 182 項通過 · 5 已略過
 
-**安全性與隱私權** · 8/8 · `veil-privacy-0.25.0.zip`
+**安全性與隱私權** · 8/8 · `veil-privacy-0.25.1.zip`
 
 ## 選擇要分享的內容
 
@@ -46,7 +45,7 @@ Veil 會為選取的 Swift 與 TypeScript 檔案從一個 Git 提交中製作一
 使用已簽署的 DMG 檔案於 Apple Silicon 與 macOS 14 或更新版本上。該應用程式亦會使用 DMG 檔案進行自動更新。ZIP 檔案則包含相同應用程式，供手動安裝使用。若要驗證磁碟映像，請將 `SHA256SUMS` 下載至相同資料夾內，並在該資料夾中執行下列指令。
 
 ```sh
-grep '  Veil-0.25.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.25.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 掃描無法 100% 保證隱私安全。分享前，請親自檢查遮罩後的程式碼與工作說明。

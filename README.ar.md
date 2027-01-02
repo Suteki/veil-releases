@@ -1,12 +1,12 @@
 # Veil
 
-[![الإصدار 0.25.0](badges/ar/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![الاختبارات 179 ناجحة](badges/ar/tests.svg)](#الأمان-والشفافية) [![تم تخطيها 5](badges/ar/skips.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![الإصدار 0.25.1](badges/ar/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![الاختبارات 182 ناجحة](badges/ar/tests.svg)](#الأمان-والشفافية) [![تم تخطيها 5](badges/ar/skips.svg)](#الأمان-والشفافية) [![الأمان والخصوصية 8/8](badges/ar/checks.svg)](#الأمان-والشفافية) [![macOS موثّق](badges/ar/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![التقارير موقّعة](badges/ar/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [فحوصات المطوّر وسجل الإصدارات](#الأمان-والشفافية)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · **العربية** · [Nederlands](README.nl.md)
 
-**[دليل المستخدم](https://suteki.github.io/veil/0.25.0/ar/)** · [تنزيل لجهاز Mac](https://github.com/Suteki/veil/releases) · [ملاحظات الإصدار · 0.25.0](NOTES.ar.md)
+**[دليل المستخدم](https://suteki.github.io/veil/0.25.1/ar/)** · [تنزيل لجهاز Mac](https://github.com/Suteki/veil/releases) · [ملاحظات الإصدار · 0.25.1](NOTES.ar.md)
 
 يساعدك **Veil** على macOS في إخفاء الأسماء الداخلية ومشاركة الشفرة التي يحتاج إليها وكيل الذكاء الاصطناعي فقط.
 
@@ -36,6 +36,14 @@
 - أضف مصطلحات خاصة مثل اسم المنتج. افتح تقريرًا للاختبار عليه محليًا. افحص الملفات التي تم تجاهلها وحدّد الحدود حتى لو لم يُكتشف أي شيء.
 - استيراد أقسام مختارة أو الملخص كملف PDF أو TXT. اقرؤه قبل مشاركته. لا يُعد إكمال التحقق دليلاً على أن المشروع آمن.
 
+**فحص الخصوصية → استثناءات المشروع → استخدام قواعد ‎.gitignore‎**
+
+تنطبق القواعد أيضًا على المجلدات الفرعية والملفات التي يتتبعها Git. ألغِ تحديد الخيار لفحص هذه الملفات أيضًا.
+
+![استثناءات المشروع](media/veil-exclusions-ar.png)
+
+`veil --no-gitignore audit ./`
+
 ![أربعة ملفات مُصنّفة بعد إضافة Moonpost إلى بحث الموقع المحلي](media/veil-audit-ar.png)
 
 ## مشاركة الشفرة للمراجعة
@@ -62,6 +70,7 @@
 
 | الإصدار | رقم البناء | الاختبارات · ناجحة | تم تخطيها | الأمان والخصوصية | التقارير |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@
 
 ### تحقق من مُثبت المُستخدم
 
-نزّل ملفي DMG و`veil-privacy-0.25.0.zip` من الإصدار نفسه. فكّ ضغط ملف ZIP في مجلد فارغ وضع فيه ملف DMG. تأكد من بصمة المفتاح العام عبر قناة موثوقة أخرى. نفّذ الأوامر في هذا المجلد من خلال تطبيق الوحدة الطرفية. توقّف إذا فشل أي فحص.
+نزّل ملفي DMG و`veil-privacy-0.25.1.zip` من الإصدار نفسه. فكّ ضغط ملف ZIP في مجلد فارغ وضع فيه ملف DMG. تأكد من بصمة المفتاح العام عبر قناة موثوقة أخرى. نفّذ الأوامر في هذا المجلد من خلال تطبيق الوحدة الطرفية. توقّف إذا فشل أي فحص.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

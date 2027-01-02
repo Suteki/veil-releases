@@ -1,12 +1,12 @@
 # Veil
 
-[![Versão 0.25.0](badges/pt-BR/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Testes 179 aprovados](badges/pt-BR/tests.svg)](#segurança-e-transparência) [![Ignorados 5](badges/pt-BR/skips.svg)](#segurança-e-transparência) [![Segurança e privacidade 8/8](badges/pt-BR/checks.svg)](#segurança-e-transparência) [![macOS Autenticado](badges/pt-BR/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Relatórios Assinados](badges/pt-BR/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![Versão 0.25.1](badges/pt-BR/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Testes 182 aprovados](badges/pt-BR/tests.svg)](#segurança-e-transparência) [![Ignorados 5](badges/pt-BR/skips.svg)](#segurança-e-transparência) [![Segurança e privacidade 8/8](badges/pt-BR/checks.svg)](#segurança-e-transparência) [![macOS Autenticado](badges/pt-BR/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Relatórios Assinados](badges/pt-BR/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Verificações do desenvolvedor e histórico de versões](#segurança-e-transparência)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · **Português do Brasil** · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Guia do usuário](https://suteki.github.io/veil/0.25.0/pt-BR/)** · [Baixar para Mac](https://github.com/Suteki/veil/releases) · [Notas da versão · 0.25.0](NOTES.pt-BR.md)
+**[Guia do usuário](https://suteki.github.io/veil/0.25.1/pt-BR/)** · [Baixar para Mac](https://github.com/Suteki/veil/releases) · [Notas da versão · 0.25.1](NOTES.pt-BR.md)
 
 O **Veil** para macOS ajuda a ocultar nomes internos e compartilhar apenas o código necessário para o agente de IA.
 
@@ -36,6 +36,14 @@ Se uma versão antiga não encontrar a atualização, salve os dicionários e en
 - Adicione termos privados, como o nome do produto. Abra uma análise para revisá-la localmente. Verifique arquivos pulados e limite mesmo que a varredura não tenha encontrado nada.
 - Exporte as seções selecionadas ou o resumo como um relatório em PDF ou TXT. Leia o relatório antes de compartilhá-lo. Um check concluído não certifica o projeto como seguro.
 
+**Verificação de privacidade → Exclusões do projeto → Usar regras do .gitignore**
+
+As regras valem também para subpastas e arquivos rastreados pelo Git. Desmarque a opção para verificar esses arquivos também.
+
+![Exclusões do projeto](media/veil-exclusions-pt-BR.png)
+
+`veil --no-gitignore audit ./`
+
 ![Quatro arquivos marcados após adicionar o Moonpost à pesquisa local](media/veil-audit-pt-BR.png)
 
 ## Compartilhar código para revisão
@@ -62,6 +70,7 @@ As verificações do desenvolvedor abrangem apenas as compilações e os cenári
 
 | Versão | Compilação | Testes · aprovados | Ignorados | Segurança e privacidade | Relatórios |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Habilite-o separadamente em cada aplicativo. Ele não isolará outros agentes, n
 
 ### Verifique o instalador
 
-Baixe o DMG e o `veil-privacy-0.25.0.zip` da mesma versão. Extraia o ZIP em uma pasta vazia e coloque o DMG nessa pasta. Confirme a impressão digital da chave pública por outro canal confiável. Execute os comandos nessa pasta pelo Terminal. Pare se alguma verificação falhar.
+Baixe o DMG e o `veil-privacy-0.25.1.zip` da mesma versão. Extraia o ZIP em uma pasta vazia e coloque o DMG nessa pasta. Confirme a impressão digital da chave pública por outro canal confiável. Execute os comandos nessa pasta pelo Terminal. Pare se alguma verificação falhar.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

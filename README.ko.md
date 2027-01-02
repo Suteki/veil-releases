@@ -1,12 +1,12 @@
 # Veil
 
-[![버전 0.25.0](badges/ko/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![테스트 179 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![버전 0.25.1](badges/ko/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![테스트 182 개 통과](badges/ko/tests.svg)](#보안-및-투명성) [![건너뜀 5](badges/ko/skips.svg)](#보안-및-투명성) [![보안 및 개인정보 보호 8/8](badges/ko/checks.svg)](#보안-및-투명성) [![macOS 공증 완료](badges/ko/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![보고서 서명 완료](badges/ko/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [개발자 검사 및 출시 이력](#보안-및-투명성)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · **한국어** · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[사용 설명서](https://suteki.github.io/veil/0.25.0/ko/)** · [Mac용 다운로드](https://github.com/Suteki/veil/releases) · [릴리스 노트 · 0.25.0](NOTES.ko.md)
+**[사용 설명서](https://suteki.github.io/veil/0.25.1/ko/)** · [Mac용 다운로드](https://github.com/Suteki/veil/releases) · [릴리스 노트 · 0.25.1](NOTES.ko.md)
 
 **Veil** 은 내부 이름을 가리고 AI 에이전트에 필요한 코드만 공유할 수 있도록 돕는 macOS 앱입니다.
 
@@ -36,6 +36,14 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 - 개인적인 용어(예: 제품 이름)를 추가합니다. 발견을 열어 로컬에서 검토합니다. 건너뛴 파일과 제한을 확인하여 스캔 결과가 없더라도 이를 확인합니다.
 - 선택한 섹션 또는 요약을 PDF 또는 TXT 보고서로 내보냅니다. 보고서를 공유하기 전에 반드시 읽어보십시오. 완료된 점검은 프로젝트가 안전하다고 보증하지 않습니다.
 
+**개인정보 보호 검사 → 프로젝트 제외 항목 → .gitignore 규칙 적용**
+
+하위 폴더와 Git이 추적 중인 파일에도 적용됩니다. 해당 파일도 검사하려면 이 옵션을 해제하세요.
+
+![프로젝트 제외 항목](media/veil-exclusions-ko.png)
+
+`veil --no-gitignore audit ./`
+
 ![네 가지 파일이 Moonpost를 로컬 검색에 추가한 후 표시됨](media/veil-audit-ko.png)
 
 ## 검토용 코드 공유
@@ -62,6 +70,7 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 
 | 버전 | 빌드 | 테스트 · 개 통과 | 건너뜀 | 보안 및 개인정보 보호 | 보고서 |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Apple Silicon이 탑재된 macOS 14 이상 Mac에서 서명 및 공증된 DMG를
 
 ### 설치 프로그램을 확인하세요
 
-동일한 버전의 DMG와 `veil-privacy-0.25.0.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
+동일한 버전의 DMG와 `veil-privacy-0.25.1.zip`을 다운로드하세요. 빈 폴더에 ZIP을 풀고 DMG를 같은 폴더에 넣으세요. 신뢰할 수 있는 다른 경로로 공개 키 지문을 확인하세요. 터미널에서 해당 폴더로 이동하여 명령을 실행하세요. 검사에 실패하면 중단하세요.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

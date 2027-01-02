@@ -1,12 +1,12 @@
 # Veil
 
-[![Versie 0.25.0](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Tests 179 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![Versie 0.25.1](badges/nl/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 182 geslaagd](badges/nl/tests.svg)](#beveiliging-en-transparantie) [![Overgeslagen 5](badges/nl/skips.svg)](#beveiliging-en-transparantie) [![Beveiliging en privacy 8/8](badges/nl/checks.svg)](#beveiliging-en-transparantie) [![macOS Genotariseerd](badges/nl/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Rapporten Ondertekend](badges/nl/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Controles door de ontwikkelaar en versiegeschiedenis](#beveiliging-en-transparantie)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · **Nederlands**
 
-**[Gebruikershandleiding](https://suteki.github.io/veil/0.25.0/nl/)** · [Download voor Mac](https://github.com/Suteki/veil/releases) · [Versienotities · 0.25.0](NOTES.nl.md)
+**[Gebruikershandleiding](https://suteki.github.io/veil/0.25.1/nl/)** · [Download voor Mac](https://github.com/Suteki/veil/releases) · [Versienotities · 0.25.1](NOTES.nl.md)
 
 Met **Veil** voor macOS maskeer je interne namen en deel je alleen de code die een AI-agent nodig heeft.
 
@@ -36,6 +36,14 @@ Vindt een oudere versie deze update niet? Bewaar je woordenboeken en stop Veil. 
 - Voeg privé-terms toe, zoals de productnaam. Open een finding om het lokaal te bekijken. Controleer geïgnoreerde bestanden en beperkingen, zelfs als de scan niets heeft opgevonden.
 - Exporteer geselecteerde secties of de samenvatting als PDF- of TXT-bericht. Lees het rapport voordat u het deelt. Een afgeronde controle garandeert niet dat het project veilig is.
 
+**Privacycontrole → Projectuitsluitingen → .gitignore-regels gebruiken**
+
+De regels gelden ook voor submappen en bestanden die Git bijhoudt. Schakel deze optie uit om ook die bestanden te controleren.
+
+![Projectuitsluitingen](media/veil-exclusions-nl.png)
+
+`veil --no-gitignore audit ./`
+
 ![Vier bestanden gemarkeerd na het toevoegen van Moonpost aan de lokale zoekfunctie](media/veil-audit-nl.png)
 
 ## Code delen voor beoordeling
@@ -62,6 +70,7 @@ Deze controles van de ontwikkelaar gelden alleen voor de genoemde builds en scen
 
 | Versie | Build | Tests · geslaagd | Overgeslagen | Beveiliging en privacy | Rapporten |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Schakel het per app apart in. Het isolateert andere agents, browsers of systeemd
 
 ### Installeer de installer
 
-Download de DMG en de `veil-privacy-0.25.0.zip` van dezelfde versie. Pak de ZIP uit in een lege map en zet de DMG in die map. Controleer de vingerafdruk van de openbare sleutel via een ander vertrouwd kanaal. Voer de opdrachten in die map uit in Terminal. Stop als een controle mislukt.
+Download de DMG en de `veil-privacy-0.25.1.zip` van dezelfde versie. Pak de ZIP uit in een lege map en zet de DMG in die map. Controleer de vingerafdruk van de openbare sleutel via een ander vertrouwd kanaal. Voer de opdrachten in die map uit in Terminal. Stop als een controle mislukt.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

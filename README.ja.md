@@ -1,12 +1,12 @@
 # Veil
 
-[![バージョン 0.25.0](badges/ja/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![テスト 179 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![バージョン 0.25.1](badges/ja/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![テスト 182 件合格](badges/ja/tests.svg)](#セキュリティと透明性) [![スキップ 5](badges/ja/skips.svg)](#セキュリティと透明性) [![セキュリティとプライバシー 8/8](badges/ja/checks.svg)](#セキュリティと透明性) [![macOS 公証済み](badges/ja/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![レポート 署名済み](badges/ja/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [開発者による検証とリリース履歴](#セキュリティと透明性)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · **日本語** · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[ユーザガイド](https://suteki.github.io/veil/0.25.0/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/veil/releases) · [リリースノート · 0.25.0](NOTES.ja.md)
+**[ユーザガイド](https://suteki.github.io/veil/0.25.1/ja/)** · [Mac 版をダウンロード](https://github.com/Suteki/veil/releases) · [リリースノート · 0.25.1](NOTES.ja.md)
 
 **Veil** は、プロジェクト内部の名前をマスクし、AI エージェントに必要なコードだけを共有できる macOS アプリです。
 
@@ -36,6 +36,14 @@ Apple シリコン搭載の Mac（macOS 14 以降）で、署名・公証済み�
 - プライベートな用語（商品名を含む）を追加します。問題を確認するため、ローカルでフィンドをオープンします。スキップされたファイルについても確認し、スキャン結果が何も見つからなかった場合でも制限を適用します。
 - 選択したセクションまたは要約をPDFまたはTXTレポートとしてエクスポートします。共有する前に、レポートを必ず確認してください。チェックが完了したからといってプロジェクトが安全であるとは限りません。
 
+**プライバシーチェック → プロジェクトの除外 → .gitignore のルールを適用**
+
+サブフォルダや Git で追跡中のファイルにも適用されます。これらもチェックするには、チェックを外してください。
+
+![プロジェクトの除外](media/veil-exclusions-ja.png)
+
+`veil --no-gitignore audit ./`
+
 ![4つのファイルがローカル検索にMoonpostを追加した後に検出されました](media/veil-audit-ja.png)
 
 ## レビュー用のコードを共有する
@@ -62,6 +70,7 @@ Apple シリコン搭載の Mac（macOS 14 以降）で、署名・公証済み�
 
 | バージョン | ビルド | テスト · 件合格 | スキップ | セキュリティとプライバシー | レポート |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Apple シリコン搭載の Mac（macOS 14 以降）で、署名・公証済み�
 
 ### インストーラーを確認する
 
-同じリリースの DMG と `veil-privacy-0.25.0.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
+同じリリースの DMG と `veil-privacy-0.25.1.zip` をダウンロードします。空のフォルダに ZIP を展開し、そこに DMG を置きます。公開鍵のフィンガープリントを別の信頼できる経路で確認し、ターミナルでそのフォルダを開いて次のコマンドを実行します。検証に失敗した場合は中止してください。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

@@ -1,12 +1,12 @@
 # Veil
 
-[![Release 0.25.0](badges/en/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Tests 179 passed](badges/en/tests.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![Release 0.25.1](badges/en/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 182 passed](badges/en/tests.svg)](#security-and-transparency) [![Skipped 5](badges/en/skips.svg)](#security-and-transparency) [![Security & privacy 8/8](badges/en/checks.svg)](#security-and-transparency) [![macOS Notarized](badges/en/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Reports Signed](badges/en/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Developer checks and release history](#security-and-transparency)
 
 **English** · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[User guide](https://suteki.github.io/veil/0.25.0/en/)** · [Download for Mac](https://github.com/Suteki/veil/releases) · [Release notes · 0.25.0](NOTES.md)
+**[User guide](https://suteki.github.io/veil/0.25.1/en/)** · [Download for Mac](https://github.com/Suteki/veil/releases) · [Release notes · 0.25.1](NOTES.md)
 
 **Veil** is a macOS app that helps you mask internal names and share only the code an AI agent needs.
 
@@ -36,6 +36,14 @@ If an older Veil cannot find this release, save your dictionaries and quit Veil.
 - Add private terms such as the product name. Open a finding to review it locally. Inspect skipped files and limits even if the scan found nothing.
 - Export selected sections or the summary as a PDF or TXT report. Read the report before sharing it. A completed check does not certify the project as safe.
 
+**Privacy Check → Project exclusions → Use .gitignore rules**
+
+Rules apply in subfolders, even to tracked files. Clear this option to scan those files too.
+
+![Project exclusions](media/veil-exclusions-en.png)
+
+`veil --no-gitignore audit ./`
+
 ![Four files flagged after adding Moonpost to the local search](media/veil-audit-en.png)
 
 ## Sharing code for review
@@ -62,6 +70,7 @@ These developer checks cover the listed builds and scenarios. They cannot rule o
 
 | Release | Build | Tests · passed | Skipped | Security & privacy | Reports |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Enable it separately in each app. It does not isolate other agents, browsers or 
 
 ### Verify the installer
 
-Download the DMG and `veil-privacy-0.25.0.zip` for the same release. Extract the ZIP into an empty folder and put the DMG in that folder. Confirm the public key fingerprint through a separate trusted channel. Run the commands there in Terminal. If any check fails, stop.
+Download the DMG and `veil-privacy-0.25.1.zip` for the same release. Extract the ZIP into an empty folder and put the DMG in that folder. Confirm the public key fingerprint through a separate trusted channel. Run the commands there in Terminal. If any check fails, stop.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

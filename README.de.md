@@ -1,12 +1,12 @@
 # Veil
 
-[![Version 0.25.0](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Tests 179 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![Version 0.25.1](badges/de/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Tests 182 bestanden](badges/de/tests.svg)](#sicherheit-und-transparenz) [![Übersprungen 5](badges/de/skips.svg)](#sicherheit-und-transparenz) [![Sicherheit & Datenschutz 8/8](badges/de/checks.svg)](#sicherheit-und-transparenz) [![macOS Notarisiert](badges/de/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Berichte Signiert](badges/de/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Entwicklertests und Versionsverlauf](#sicherheit-und-transparenz)
 
 [English](README.md) · [Українська](README.uk.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Benutzerhandbuch](https://suteki.github.io/veil/0.25.0/de/)** · [Für Mac laden](https://github.com/Suteki/veil/releases) · [Versionshinweise zu 0.25.0](NOTES.de.md)
+**[Benutzerhandbuch](https://suteki.github.io/veil/0.25.1/de/)** · [Für Mac laden](https://github.com/Suteki/veil/releases) · [Versionshinweise zu 0.25.1](NOTES.de.md)
 
 **Veil** ist eine macOS-App, mit der du interne Namen in deinem Code maskierst und nur die Dateien weitergibst, die ein KI-Agent für seine Aufgabe braucht.
 
@@ -36,6 +36,14 @@ Falls eine ältere Version dieses Update nicht findet, sichere die Wörterbüche
 - Füge interne Begriffe wie den Produktnamen hinzu. Öffne die Treffer zur Prüfung auf deinem Mac. Prüfe auch bei einer leeren Trefferliste, welche Dateien übersprungen wurden und welche Grenzen für die Suche galten.
 - Exportiere ausgewählte Abschnitte oder die Zusammenfassung als PDF oder TXT. Lies den Bericht vor der Weitergabe. Eine abgeschlossene Prüfung ist kein Sicherheitsnachweis.
 
+**Datenschutzprüfung → Projektausschlüsse → .gitignore berücksichtigen**
+
+Die Regeln gelten auch in Unterordnern und für versionierte Dateien. Deaktiviere die Option, um diese Dateien ebenfalls zu prüfen.
+
+![Projektausschlüsse](media/veil-exclusions-de.png)
+
+`veil --no-gitignore audit ./`
+
 ![Vier markierte Dateien nach der Suche nach Moonpost](media/veil-audit-de.png)
 
 ## Code zur Prüfung weitergeben
@@ -62,6 +70,7 @@ Die Entwicklertests gelten für die aufgeführten Builds und Szenarien. Sie prü
 
 | Version | Build | Tests · bestanden | Übersprungen | Sicherheit & Datenschutz | Berichte |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Aktiviere den Modus in jeder App einzeln. Er isoliert andere Agenten, Browser un
 
 ### Installationsdatei prüfen
 
-Lade DMG und `veil-privacy-0.25.0.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
+Lade DMG und `veil-privacy-0.25.1.zip` derselben Version herunter. Entpacke die ZIP-Datei in einen leeren Ordner und lege die DMG-Datei dort ab. Prüfe den Fingerabdruck des öffentlichen Schlüssels über einen zweiten vertrauenswürdigen Kanal. Führe die Befehle in diesem Ordner im Terminal aus. Brich bei einem Fehler ab.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

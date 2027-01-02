@@ -1,12 +1,12 @@
 # Veil
 
-[![Sürüm 0.25.0](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Testler 179 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![Sürüm 0.25.1](badges/tr/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Testler 182 başarılı](badges/tr/tests.svg)](#güvenlik-ve-şeffaflık) [![Atlanan 5](badges/tr/skips.svg)](#güvenlik-ve-şeffaflık) [![Güvenlik ve gizlilik 8/8](badges/tr/checks.svg)](#güvenlik-ve-şeffaflık) [![macOS Onaylandı](badges/tr/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Raporlar İmzalı](badges/tr/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Geliştirici denetimleri ve sürüm geçmişi](#güvenlik-ve-şeffaflık)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · **Türkçe** · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Kullanım kılavuzu](https://suteki.github.io/veil/0.25.0/tr/)** · [Mac için indir](https://github.com/Suteki/veil/releases) · [Sürüm notları · 0.25.0](NOTES.tr.md)
+**[Kullanım kılavuzu](https://suteki.github.io/veil/0.25.1/tr/)** · [Mac için indir](https://github.com/Suteki/veil/releases) · [Sürüm notları · 0.25.1](NOTES.tr.md)
 
 **Veil**, dahili adları maskelemenize ve yalnızca yapay zekâ ajanının ihtiyaç duyduğu kodu paylaşmanıza yardımcı olan bir macOS uygulamasıdır.
 
@@ -36,6 +36,14 @@ Eski bir sürüm bu güncellemeyi bulamazsa sözlükleri kaydedip Veil’den ç�
 - Özel terimler ekleyin, örneğin ürün adı. Bir bulgu açın ve bunu yerel olarak inceleyin. Atlanan dosyaları kontrol edin ve tarama hiçbir şey bulmamış olmasına rağmen sınırlarını kontrol edin.
 - Seçilen bölümler veya özetin PDF veya TXT rapor olarak dışa aktarılabilir. Raporu paylaşmadan önce okunmalıdır. Tamamlanmış bir kontrol, projeyi güvenli olarak tanımlamaz.
 
+**Gizlilik denetimi → Proje istisnaları → .gitignore kurallarını uygula**
+
+Kurallar alt klasörler ve Git’in izlediği dosyalar için de geçerlidir. Bu dosyaları da denetlemek için işareti kaldır.
+
+![Proje istisnaları](media/veil-exclusions-tr.png)
+
+`veil --no-gitignore audit ./`
+
 ![Dört dosya, Moonpost'u yerel aramaya ekledikten sonra işaretlendi](media/veil-audit-tr.png)
 
 ## İnceleme için kod paylaşma
@@ -62,6 +70,7 @@ Geliştirici denetimleri yalnızca belirtilen derlemeleri ve senaryoları kapsar
 
 | Sürüm | Derleme | Testler · başarılı | Atlanan | Güvenlik ve gizlilik | Raporlar |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Her uygulamada ayrı ayrı etkinleştirin. Diğer agent'ler, tarayıcılar veya 
 
 ### Yükleme dosyasını doğrulayın
 
-Aynı sürüme ait DMG ve `veil-privacy-0.25.0.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
+Aynı sürüme ait DMG ve `veil-privacy-0.25.1.zip` dosyalarını indirin. ZIP dosyasını boş bir klasöre çıkarın ve DMG dosyasını bu klasöre koyun. Açık anahtarın parmak izini başka bir güvenilir kanaldan doğrulayın. Terminal’de bu klasöre geçip komutları çalıştırın. Herhangi bir kontrol başarısız olursa durun.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

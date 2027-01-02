@@ -1,12 +1,12 @@
 # Veil
 
-[![Версія 0.25.0](badges/uk/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Тести 179 пройдено](badges/uk/tests.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![Версія 0.25.1](badges/uk/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Тести 182 пройдено](badges/uk/tests.svg)](#безпека-та-прозорість) [![Пропущено 5](badges/uk/skips.svg)](#безпека-та-прозорість) [![Безпека й приватність 8/8](badges/uk/checks.svg)](#безпека-та-прозорість) [![macOS Нотаризовано](badges/uk/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![Звіти Підписано](badges/uk/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [Перевірки розробника та історія релізів](#безпека-та-прозорість)
 
 [English](README.md) · **Українська** · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [繁體中文](README.zh-Hant.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[Посібник користувача](https://suteki.github.io/veil/0.25.0/uk/)** · [Завантажити для Mac](https://github.com/Suteki/veil/releases) · [Про випуск 0.25.0](NOTES.uk.md)
+**[Посібник користувача](https://suteki.github.io/veil/0.25.1/uk/)** · [Завантажити для Mac](https://github.com/Suteki/veil/releases) · [Про випуск 0.25.1](NOTES.uk.md)
 
 **Veil** для macOS допомагає приховати внутрішні назви проєкту й передати ШІ-агенту лише потрібну частину коду.
 
@@ -36,6 +36,14 @@ Veil працює самостійно. [AI Integrity Guard](https://github.com/
 - Додай власні терміни, наприклад назву продукту. Відкрий збіг, щоб переглянути його локально. Навіть якщо збігів немає, перевір пропущені файли й обмеження.
 - Збережи обрані розділи або зведений звіт у PDF чи TXT. Перед надсиланням прочитай його. Завершення перевірки не засвідчує безпечність проєкту.
 
+**Перевірка приватності → Винятки проєкту → Враховувати .gitignore**
+
+Правила діють і у вкладених папках, навіть для файлів під контролем Git. Зніми позначку, щоб перевірити й ці файли.
+
+![Винятки проєкту](media/veil-exclusions-uk.png)
+
+`veil --no-gitignore audit ./`
+
 ![Після додавання слова Moonpost перевірка позначила чотири файли](media/veil-audit-uk.png)
 
 ## Як передати код на перевірку
@@ -62,6 +70,7 @@ Veil працює самостійно. [AI Integrity Guard](https://github.com/
 
 | Версія | Збірка | Тести · пройдено | Пропущено | Безпека й приватність | Звіти |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Veil працює самостійно. [AI Integrity Guard](https://github.com/
 
 ### Як перевірити інсталятор
 
-Завантаж DMG і `veil-privacy-0.25.0.zip` одного релізу. Розпакуй ZIP у порожню папку й поклади туди DMG. Звір відбиток публічного ключа через окремий довірений канал. Відкрий цю папку в Терміналі та виконай команди. Якщо будь-яка перевірка не пройде, зупинися.
+Завантаж DMG і `veil-privacy-0.25.1.zip` одного релізу. Розпакуй ZIP у порожню папку й поклади туди DMG. Звір відбиток публічного ключа через окремий довірений канал. Відкрий цю папку в Терміналі та виконай команди. Якщо будь-яка перевірка не пройде, зупинися.
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&

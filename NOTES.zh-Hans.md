@@ -1,24 +1,23 @@
-# Veil 0.25.0
+# Veil 0.25.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · [Français](NOTES.fr.md) · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · **简体中文** · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[使用手册](https://suteki.github.io/veil/0.25.0/zh-Hans/)** · [README](README.zh-Hans.md)
+**[使用手册](https://suteki.github.io/veil/0.25.1/zh-Hans/)** · [README](README.zh-Hans.md)
 
 Veil 为选定的 Swift 和 TypeScript 文件从一个 Git 提交中准备一份副本。向代理提供掩码版本，然后使用原始文件名恢复，审查其修改内容。
 
-## 0.25.0 更新内容
+## 0.25.1 更新内容
 
-- **类别** · **项目排除项** → **应用并扫描** · 每行一条规则。所选文件夹及其分支的排除项保存在这台 Mac 上。 报告用 F00001 之类的代码代替文件路径。请在本次扫描中搜索代码。重新扫描后代码可能变化。
-- 只将已检查的副本交给智能体。请为每个会话单独确认启用 Guard 保护。 更新后，请重启客户端或重新连接 MCP。
-- **工具 → 比较智能体** · 刷新两个副本，选择两个智能体，筛选不同的编辑或仅一方修改过的文件。检查还原的名称并显示空白字符。副本缺失时无法判断是否有更改。比较为只读操作。返回所选副本，重新检查编辑，在项目计划中逐项确认更改。
+- **隐私检查 → 项目排除项 → 使用 .gitignore 规则** · 规则也适用于子文件夹和 Git 已跟踪的文件。取消勾选即可同时检查这些文件。
+- CLI · `veil --no-gitignore audit ./`
 
 如果旧版找不到此次更新，请保存词典并退出 Veil。下载此版本的 DMG，替换“应用程序”中的 Veil 并重新打开。以后可使用应用内更新功能。
 
 ## 安全与隐私检查
 
-**测试** · 179 项通过 · 5 已跳过
+**测试** · 182 项通过 · 5 已跳过
 
-**安全与隐私** · 8/8 · `veil-privacy-0.25.0.zip`
+**安全与隐私** · 8/8 · `veil-privacy-0.25.1.zip`
 
 ## 选择要分享的内容
 
@@ -46,7 +45,7 @@ Veil 为选定的 Swift 和 TypeScript 文件从一个 Git 提交中准备一份
 使用带有数字签名的 DMG 文件在 Apple 芯片（Apple silicon）上运行 macOS 14 或更高版本。该应用还使用 DMG 文件实现自动更新。ZIP 文件中包含适用于手动安装的相同应用。要验证磁盘镜像，请将 `SHA256SUMS` 文件下载到同一文件夹中，并在此文件夹中运行以下命令。
 
 ```sh
-grep '  Veil-0.25.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.25.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 扫描无法 100% 保证隐私安全。分享前，请亲自检查脱敏后的代码和任务说明。

@@ -1,24 +1,23 @@
-# Veil 0.25.0
+# Veil 0.25.1
 
 [English](NOTES.md) · [Українська](NOTES.uk.md) · [Deutsch](NOTES.de.md) · [Español](NOTES.es.md) · **Français** · [日本語](NOTES.ja.md) · [Português do Brasil](NOTES.pt-BR.md) · [简体中文](NOTES.zh-Hans.md) · [한국어](NOTES.ko.md) · [Italiano](NOTES.it.md) · [Polski](NOTES.pl.md) · [繁體中文](NOTES.zh-Hant.md) · [Türkçe](NOTES.tr.md) · [العربية](NOTES.ar.md) · [Nederlands](NOTES.nl.md)
 
-**[Guide d’utilisation](https://suteki.github.io/veil/0.25.0/fr/)** · [README](README.fr.md)
+**[Guide d’utilisation](https://suteki.github.io/veil/0.25.1/fr/)** · [README](README.fr.md)
 
 Veil prépare une copie masquée de fichiers Swift et TypeScript sélectionnés à partir d'un commit Git. Il fournit à un agent cette copie masquée, puis permet de revérifier les modifications avec les noms d'origine restaurés.
 
-## Nouveautés de la version 0.25.0
+## Nouveautés de la version 0.25.1
 
-- **Catégories** · **Exclusions du projet** → **Appliquer et analyser** · Une règle par ligne. Les exclusions sont enregistrées sur ce Mac pour le dossier choisi et ses branches. Un code comme F00001 remplace le chemin dans le rapport. Recherchez-le dans cette analyse. Les codes peuvent changer à la prochaine analyse.
-- Transmettez uniquement la copie vérifiée à l’agent. Confirmez la protection de Guard pour chaque session séparément. Après la mise à jour, redémarrez le client ou reconnectez MCP.
-- **Outils → Comparer les agents** · Actualise les deux copies, choisis deux agents et filtre les modifications différentes ou les fichiers modifiés par un seul agent. Vérifie les noms restaurés et affiche les espaces. Une copie manquante ne prouve pas l’absence de changements. La comparaison est en lecture seule. Reviens à la copie choisie, vérifie les modifications et confirme celles à garder dans le plan du projet.
+- **Contrôle de confidentialité → Exclusions du projet → Utiliser les règles .gitignore** · Les règles s’appliquent aux sous-dossiers et même aux fichiers suivis. Décoche cette option pour vérifier aussi ces fichiers.
+- CLI · `veil --no-gitignore audit ./`
 
 Si une ancienne version ne trouve pas cette mise à jour, enregistrez les dictionnaires et quittez Veil. Téléchargez le DMG de cette version, remplacez Veil dans Applications et rouvrez-le. Cette opération manuelle ne sera nécessaire qu’une fois.
 
 ## Vérifications de sécurité et de confidentialité
 
-**Tests** · 179 réussis · 5 ignorés
+**Tests** · 182 réussis · 5 ignorés
 
-**Sécurité et confidentialité** · 8/8 · `veil-privacy-0.25.0.zip`
+**Sécurité et confidentialité** · 8/8 · `veil-privacy-0.25.1.zip`
 
 ## Sélectionnez ce que vous souhaitez partager
 
@@ -46,7 +45,7 @@ L'interface, les avertissements, les rapports, les guides et les démos de Moonp
 Utilisez le DMG signé sur Apple Silicon avec macOS 14 ou une version ultérieure. L'application utilise également le DMG pour les mises à jour automatiques. Le ZIP contient la même application pour une installation manuelle. Pour vérifier l'image de disque, téléchargez `SHA256SUMS` dans le même dossier et exécutez cette commande depuis ce dossier.
 
 ```sh
-grep '  Veil-0.25.0-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
+grep '  Veil-0.25.1-macOS-arm64\.dmg$' SHA256SUMS | shasum -a 256 -c -
 ```
 
 Aucune analyse ne garantit une confidentialité à 100 %. Relisez vous-même le code masqué et la consigne avant de les partager.

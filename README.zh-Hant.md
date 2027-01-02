@@ -1,12 +1,12 @@
 # Veil
 
-[![版本 0.25.0](badges/zh-Hant/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![測試 179 項通過](badges/zh-Hant/tests.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.0) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip)
+[![版本 0.25.1](badges/zh-Hant/release.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![測試 182 項通過](badges/zh-Hant/tests.svg)](#安全性與透明度) [![已略過 5](badges/zh-Hant/skips.svg)](#安全性與透明度) [![安全性與隱私權 8/8](badges/zh-Hant/checks.svg)](#安全性與透明度) [![macOS 已公證](badges/zh-Hant/apple.svg)](https://github.com/Suteki/veil/releases/tag/v0.25.1) [![報告 已簽署](badges/zh-Hant/reports.svg)](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip)
 
 [開發者檢查與版本記錄](#安全性與透明度)
 
 [English](README.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [Português do Brasil](README.pt-BR.md) · [简体中文](README.zh-Hans.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · **繁體中文** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [Nederlands](README.nl.md)
 
-**[使用手冊](https://suteki.github.io/veil/0.25.0/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/veil/releases) · [版本說明 · 0.25.0](NOTES.zh-Hant.md)
+**[使用手冊](https://suteki.github.io/veil/0.25.1/zh-Hant/)** · [下載 Mac 版](https://github.com/Suteki/veil/releases) · [版本說明 · 0.25.1](NOTES.zh-Hant.md)
 
 **Veil** 是一款 macOS 應用程式，可遮罩專案中的內部名稱，讓你只與 AI 代理分享必要的程式碼。
 
@@ -36,6 +36,14 @@ Moonpost 的所有資料均為虛構，包括工作階段和卡片 ID。
 - 新增私人項目，例如產品名稱。開啟一個檢測項目以當地審查。檢查已跳過的檔案，並確認即使掃描未發現任何問題，仍會有相關限制。
 - 導出所選區段或摘要為 PDF 或 TXT 報告。分享前請先閱讀報告。完成檢查並不代表該專案已安全。
 
+**隱私權檢查 → 專案排除項目 → 使用 .gitignore 規則**
+
+規則也適用於子資料夾和 Git 已追蹤的檔案。取消勾選即可一併檢查這些檔案。
+
+![專案排除項目](media/veil-exclusions-zh-Hant.png)
+
+`veil --no-gitignore audit ./`
+
 ![四個檔案被標記為已偵測到加入 Moonpost 至本地搜尋](media/veil-audit-zh-Hant.png)
 
 ## 分享程式碼以供審查
@@ -62,6 +70,7 @@ Moonpost 的所有資料均為虛構，包括工作階段和卡片 ID。
 
 | 版本 | 建置版本 | 測試 · 項通過 | 已略過 | 安全性與隱私權 | 報告 |
 |---|---:|---:|---:|---:|---|
+| [0.25.1](https://github.com/Suteki/veil/releases/tag/v0.25.1) | 73 | 182 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.1/veil-privacy-0.25.1.zip) |
 | [0.25.0](https://github.com/Suteki/veil/releases/tag/v0.25.0) | 72 | 179 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.25.0/veil-privacy-0.25.0.zip) |
 | [0.24.2.1](https://github.com/Suteki/veil/releases/tag/v0.24.2.1) | 61 | 165 | 5 | 8/8 | [ZIP](https://github.com/Suteki/veil/releases/download/v0.24.2.1/veil-privacy-0.24.2.1.zip) |
 
@@ -75,7 +84,7 @@ Moonpost 的所有資料均為虛構，包括工作階段和卡片 ID。
 
 ### 確認安裝程式
 
-下載同一版本的 DMG 和 `veil-privacy-0.25.0.zip`。將 ZIP 解壓縮至空白檔案夾，並將 DMG 放入其中。透過另一個可信管道核對公開金鑰指紋。在「終端機」中進入該檔案夾並執行下列指令。如有任何檢查失敗，請停止操作。
+下載同一版本的 DMG 和 `veil-privacy-0.25.1.zip`。將 ZIP 解壓縮至空白檔案夾，並將 DMG 放入其中。透過另一個可信管道核對公開金鑰指紋。在「終端機」中進入該檔案夾並執行下列指令。如有任何檢查失敗，請停止操作。
 
 ```sh
 printf '%s  public.pem\n' 70f05bfb3cfa498c35670783a370cc116f269df56aa7a1775878a423a0be71a5 | shasum -a 256 -c - &&
